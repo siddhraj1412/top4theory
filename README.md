@@ -29,23 +29,22 @@ Top 4 Theory is built for fun and is approximate. **Level** and **Tier** are ind
 
 ### Cloudflare Pages Setup
 
-Note: Cloudflare recommends **Workers with Static Assets** for new full-stack projects, but this repo supports **Cloudflare Pages** directly via `/functions` and `wrangler.toml`:
+Note: Cloudflare recommends **Workers with Static Assets** for new full-stack projects, but this repo supports **Cloudflare Pages** directly via `/functions` and `wrangler.toml`. The Pages Functions directory and `pages_build_output_dir = "public"` are configured in the repository. There is no build step.
 
 1. **Connect Repository** in Cloudflare Pages with:
+   - Project name: `top4theory` (or another available name)
    - Framework preset: `None`
-   - Build command: `none` (leave empty)
+   - Build command: leave blank (no build step)
    - Build output directory: `public`
    - Root directory: `/`
-2. **Environment Variables** (Settings -> Environment variables):
-   - `TMDB_API_KEY` (Secret)
-   - `SITE_URL` (e.g. `https://top4theory.pages.dev` or your custom domain)
-3. **KV Namespace Binding**:
-   - Create a KV namespace in Cloudflare Dashboard (`wrangler kv namespace create CACHE`)
-   - Bind it in Pages Settings -> Functions -> KV namespace bindings as `CACHE`
-4. **Compatibility Flag**:
-   - Add `nodejs_compat` under Settings -> Functions -> Compatibility flags (already set in `wrangler.toml`)
-5. **Custom Domain**: Add your domain under Custom domains and update `SITE_URL` to match.
-6. **Local Cloudflare Dev**:
+2. **Environment Variables** (Settings -> Variables and Secrets), for Production and Preview as needed:
+   - `TMDB_API_KEY` (Secret; required for search and film analysis)
+   - `SITE_URL` (e.g. `https://top4theory.pages.dev`; set to your custom domain after adding one)
+3. **Optional KV cache and rate-limit binding**:
+   - The site deploys and works without KV. Without it, TMDB responses and analysis are not cached between requests, and the best-effort KV rate limiter allows requests without tracking counts.
+   - To enable those features, create a KV namespace in Cloudflare and bind it in Pages Settings -> Functions -> KV namespace bindings with variable name `CACHE`. Configure bindings separately for Production and Preview. Do not add placeholder IDs to `wrangler.toml`.
+4. **Custom Domain**: Add your domain under Custom domains and update `SITE_URL` to match.
+5. **Local Cloudflare Dev**:
    - Copy `.dev.vars.example` to `.dev.vars` and set `TMDB_API_KEY`
    - Run `npm run dev:cf` (`wrangler pages dev public --kv CACHE`)
 

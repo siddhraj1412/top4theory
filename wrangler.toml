@@ -3,7 +3,5 @@ pages_build_output_dir = "public"
 compatibility_date = "2026-12-01"
 compatibility_flags = ["nodejs_compat"]
 
-[[kv_namespaces]]
-binding = "CACHE"
-id = "REPLACE_WITH_KV_NAMESPACE_ID"
-preview_id = "REPLACE_WITH_PREVIEW_KV_NAMESPACE_ID"
+# CACHE is optional. Bind a real KV namespace in the Cloudflare Pages dashboard
+# if you want cross-request caching and KV-backed best-effort rate limiting.

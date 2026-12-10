@@ -2482,21 +2482,6 @@ function analyzeTop4(movies, model = DEFAULT_MODEL, options = {}) {
       } : null,
       featurePath: levelMethod === 'Source-pattern feature tree' ? levelTrace : []
     },
-    depthScoreBreakdown: computeTasteDepthBreakdown(f, model.weights).map(part => ({
-      label: part.label,
-      points: Number(part.points.toFixed(1)),
-      note: part.note
-    })),
-    levelCalculation: {
-      method: levelMethod,
-      scoreThresholds: levelMethod === 'Taste Depth score thresholds' ? {
-        currentScore: depthScore,
-        nextLevel: level < 9 ? level + 1 : null,
-        minimumScore: level < 9 ? model.levelThresholds[level - 1] : null,
-        pointsNeeded: level < 9 ? Math.max(0, model.levelThresholds[level - 1] - depthScore) : null
-      } : null,
-      featurePath: levelMethod === 'Source-pattern feature tree' ? levelTrace : []
-    },
     tier: tierResult.tier,
     tierLabel: canon.tierDefinitions[tierResult.tier].label,
     tierColor: canon.tierDefinitions[tierResult.tier].color,
