@@ -10,6 +10,12 @@ let currentResult = null;
 let searchItems = [];
 let highlightedIndex = -1;
 let toastTimer = null;
+const searchResponseCache = new Map();
+const analysisResponseCache = new Map();
+const SEARCH_CACHE_LIMIT = 80;
+const ANALYSIS_CACHE_LIMIT = 20;
+const CLIENT_CACHE_KEY = 'top4theory_responses_v1';
+const CLIENT_CACHE_TTL = 6 * 60 * 60 * 1000;
 
 function escapeHtml(str) {
     return String(str || '')
@@ -41,20 +47,38 @@ function loadPicksFromStorage() {
 }
 
 function trackViewNote(placement) {
+    // Analytics is intentionally client-only here: the Pages endpoint has no
+    // backing store, so a request would invoke a Worker without recording data.
+}
+
+function cacheRecent(map, key, value, limit) {
+    map.delete(key);
+    map.set(key, value);
+    if (map.size > limit) map.delete(map.keys().next().value);
+}
+
+function readClientCache(kind, key) {
     try {
-        const payload = JSON.stringify({ placement });
-        if (navigator.sendBeacon) {
-            navigator.sendBeacon('/api/track', new Blob([payload], { type: 'application/json' }));
-        } else {
-            fetch('/api/track', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: payload,
-                keepalive: true
-            }).catch(() => {});
-        }
+        const cache = JSON.parse(sessionStorage.getItem(CLIENT_CACHE_KEY) || '{}');
+        const entry = cache[kind]?.[key];
+        if (!entry || Date.now() - entry.savedAt > CLIENT_CACHE_TTL) return null;
+        return entry.value;
     } catch {
-        // Non-fatal
+        return null;
+    }
+}
+
+function writeClientCache(kind, key, value) {
+    try {
+        const cache = JSON.parse(sessionStorage.getItem(CLIENT_CACHE_KEY) || '{}');
+        const bucket = cache[kind] || {};
+        bucket[key] = { savedAt: Date.now(), value };
+        const entries = Object.entries(bucket).sort((a, b) => b[1].savedAt - a[1].savedAt);
+        const maxEntries = kind === 'search' ? SEARCH_CACHE_LIMIT : ANALYSIS_CACHE_LIMIT;
+        cache[kind] = Object.fromEntries(entries.slice(0, maxEntries));
+        sessionStorage.setItem(CLIENT_CACHE_KEY, JSON.stringify(cache));
+    } catch {
+        // Session storage may be disabled or full; in-memory cache still works.
     }
 }
 
@@ -206,15 +230,24 @@ async function analyzeTop4() {
 
     try {
         const movieIds = movies.map(m => m.id);
-        const fetchPromise = fetch('/api/analyze', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ movieIds })
-        }).then(async res => {
-            const data = await res.json();
-            if (!res.ok) throw new Error(data.message || data.error || 'Failed to analyze movies');
-            return data;
-        });
+        const key = [...movieIds].sort((a, b) => Number(a) - Number(b)).join('-');
+        const storedAnalysis = readClientCache('analysis', key);
+        const fetchPromise = analysisResponseCache.has(key)
+            ? Promise.resolve(analysisResponseCache.get(key))
+            : storedAnalysis
+                ? Promise.resolve(storedAnalysis)
+            : fetch('/api/analyze', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ movieIds })
+            }).then(async res => {
+                const data = await res.json();
+                if (!res.ok) throw new Error(data.message || data.error || 'Failed to analyze movies');
+                cacheRecent(analysisResponseCache, key, data, ANALYSIS_CACHE_LIMIT);
+                writeClientCache('analysis', key, data);
+                return data;
+            });
+        fetchPromise.then(data => cacheRecent(analysisResponseCache, key, data, ANALYSIS_CACHE_LIMIT));
 
         const minWaitPromise = new Promise(resolve => setTimeout(resolve, 3000));
         const [data] = await Promise.all([fetchPromise, minWaitPromise]);
@@ -595,9 +628,10 @@ function loadProxyImage(posterPath) {
     return new Promise(resolve => {
         if (!posterPath) return resolve(null);
         const img = new Image();
+        img.crossOrigin = 'anonymous';
         img.onload = () => resolve(img);
         img.onerror = () => resolve(null);
-        img.src = `/api/poster?path=${encodeURIComponent(posterPath)}`;
+        img.src = `https://image.tmdb.org/t/p/w342${posterPath}`;
     });
 }
 
@@ -810,8 +844,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
         searchTimeout = setTimeout(async () => {
             try {
-                const res = await fetch(`/api/search?q=${encodeURIComponent(query)}`);
-                const movies = await res.json();
+                const cacheKey = query.toLocaleLowerCase();
+                let movies = searchResponseCache.get(cacheKey) || readClientCache('search', cacheKey);
+                if (!movies) {
+                    const res = await fetch(`/api/search?q=${encodeURIComponent(query)}`);
+                    movies = await res.json();
+                    if (Array.isArray(movies)) {
+                        cacheRecent(searchResponseCache, cacheKey, movies, SEARCH_CACHE_LIMIT);
+                        writeClientCache('search', cacheKey, movies);
+                    }
+                }
 
                 if (!Array.isArray(movies) || movies.length === 0) {
                     resultsContainer.innerHTML = '<div class="no-results">No movies found. Try a different title.</div>';
