@@ -29,9 +29,16 @@ export async function onRequestGet(context) {
         'Cache-Control': 'public, s-maxage=3600, stale-while-revalidate=86400'
       }
     });
-  } catch (_) {
-    return new Response(JSON.stringify({ error: 'Search failed.' }), {
-      status: 502,
+  } catch (err) {
+    const missingSecret = err?.code === 'TMDB_SECRET_MISSING';
+    const invalidCredential = err?.status === 401 || err?.status === 403;
+    const message = missingSecret
+      ? 'TMDB_API_KEY is missing from this Pages deployment. Add it as an encrypted secret for Production, then redeploy.'
+      : invalidCredential
+        ? 'TMDB rejected the credential. Check that TMDB_API_KEY contains a valid v3 API key or v4 API Read Access Token.'
+        : 'TMDB search is temporarily unavailable. Please retry in a moment.';
+    return new Response(JSON.stringify({ error: message }), {
+      status: missingSecret ? 500 : 502,
       headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }
     });
   }

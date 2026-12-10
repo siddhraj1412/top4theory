@@ -849,6 +849,9 @@ document.addEventListener('DOMContentLoaded', () => {
                 if (!movies) {
                     const res = await fetch(`/api/search?q=${encodeURIComponent(query)}`);
                     movies = await res.json();
+                    if (!res.ok || !Array.isArray(movies)) {
+                        throw new Error(movies?.error || 'Search failed. Please try again.');
+                    }
                     if (Array.isArray(movies)) {
                         cacheRecent(searchResponseCache, cacheKey, movies, SEARCH_CACHE_LIMIT);
                         writeClientCache('search', cacheKey, movies);

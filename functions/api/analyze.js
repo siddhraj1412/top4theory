@@ -69,7 +69,13 @@ export async function onRequestPost(context) {
         await env.CACHE.put(cacheKey, JSON.stringify(result), { expirationTtl: 24 * 3600 });
       }
     } catch (err) {
-      return jsonResponse({ error: 'Failed to fetch film details from TMDB.' }, 502, 'no-store');
+      if (err?.code === 'TMDB_SECRET_MISSING') {
+        return jsonResponse({ error: 'TMDB_API_KEY is missing from this Pages deployment. Add it as an encrypted secret for Production, then redeploy.' }, 500, 'no-store');
+      }
+      if (err?.status === 401 || err?.status === 403) {
+        return jsonResponse({ error: 'TMDB rejected the credential. Check that TMDB_API_KEY contains a valid v3 API key or v4 API Read Access Token.' }, 502, 'no-store');
+      }
+      return jsonResponse({ error: 'Failed to fetch film details from TMDB. Please retry in a moment.' }, 502, 'no-store');
     }
   }
 

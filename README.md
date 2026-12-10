@@ -39,7 +39,7 @@ Note: Cloudflare recommends **Workers with Static Assets** for new full-stack pr
    - Build output directory: `public`
    - Root directory: `/`
 2. **Environment Variables** (Settings -> Variables and Secrets), for Production and Preview as needed:
-   - `TMDB_API_KEY` (Secret; required for search and film analysis)
+   - `TMDB_API_KEY` (Secret; required for search and film analysis; accepts either TMDB's v3 API key or v4 API Read Access Token)
    - `SITE_URL` (e.g. `https://top4theory.pages.dev`; set to your custom domain after adding one)
 3. **Optional KV cache and rate-limit binding**:
    - The site deploys and works without KV. Without it, TMDB responses and analysis are not cached between requests, and the best-effort KV rate limiter allows requests without tracking counts.
