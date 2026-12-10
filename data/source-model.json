@@ -1,0 +1,516 @@
+{
+  "level": [
+    "boomerCount",
+    2,
+    [
+      "dadCount",
+      2,
+      [
+        "starterPackCount",
+        3,
+        [
+          "familyCount",
+          3,
+          [
+            "pre1980Count",
+            2,
+            [
+              "recent8YrCount",
+              3,
+              [
+                "franchiseCount",
+                1,
+                [
+                  "anyAuteurCount",
+                  3,
+                  4,
+                  [
+                    "decadeCount",
+                    3,
+                    [
+                      "genreCount",
+                      10,
+                      5,
+                      2
+                    ],
+                    7
+                  ]
+                ],
+                [
+                  "midEraCount",
+                  4,
+                  [
+                    "psychedelicCount",
+                    1,
+                    [
+                      "genreCount",
+                      6,
+                      9,
+                      [
+                        "directorCount",
+                        4,
+                        9,
+                        5
+                      ]
+                    ],
+                    [
+                      "millennialCount",
+                      1,
+                      6,
+                      [
+                        "pre1980Count",
+                        1,
+                        6,
+                        5
+                      ]
+                    ]
+                  ],
+                  6
+                ]
+              ],
+              [
+                "decadeCount",
+                3,
+                3,
+                2
+              ]
+            ],
+            [
+              "comedyCount",
+              1,
+              5,
+              [
+                "countryCount",
+                2,
+                4,
+                [
+                  "filmBroCount",
+                  3,
+                  8,
+                  5
+                ]
+              ]
+            ]
+          ],
+          [
+            "midEraCount",
+            1,
+            [
+              "genreCount",
+              7,
+              9,
+              1
+            ],
+            4
+          ]
+        ],
+        4
+      ],
+      [
+        "decadeCount",
+        4,
+        [
+          "directorCount",
+          5,
+          3,
+          2
+        ],
+        [
+          "genreCount",
+          6,
+          9,
+          1
+        ]
+      ]
+    ],
+    [
+      "franchiseCount",
+      2,
+      7,
+      8
+    ]
+  ],
+  "tier": [
+    "deepAuteurCount",
+    2,
+    [
+      "scifiFantasyCount",
+      3,
+      [
+        "maxCollectionCount",
+        3,
+        [
+          "pre1990Count",
+          2,
+          [
+            "genreCount",
+            9,
+            [
+              "starterPackCount",
+              1,
+              [
+                "midEraCount",
+                2,
+                "B",
+                [
+                  "nonEnglishCount",
+                  1,
+                  "C",
+                  "B"
+                ]
+              ],
+              [
+                "recent8YrCount",
+                3,
+                [
+                  "comfortCount",
+                  2,
+                  "B",
+                  "A"
+                ],
+                "C"
+              ]
+            ],
+            [
+              "countryCount",
+              3,
+              "C",
+              "A"
+            ]
+          ],
+          [
+            "arthouseCount",
+            1,
+            [
+              "countryCount",
+              3,
+              "B",
+              "A"
+            ],
+            [
+              "genreCount",
+              6,
+              [
+                "decadeCount",
+                3,
+                "C",
+                "B"
+              ],
+              [
+                "familyAnimCount",
+                2,
+                "A",
+                "F"
+              ]
+            ]
+          ]
+        ],
+        "F"
+      ],
+      [
+        "familyCount",
+        1,
+        [
+          "decadeCount",
+          3,
+          "S",
+          "A"
+        ],
+        "C"
+      ]
+    ],
+    [
+      "arthouseCount",
+      3,
+      [
+        "directorCount",
+        4,
+        "S",
+        [
+          "momCount",
+          1,
+          "A",
+          "S"
+        ]
+      ],
+      [
+        "filmBroCount",
+        2,
+        [
+          "biopicCount",
+          2,
+          "S",
+          "C"
+        ],
+        "B"
+      ]
+    ]
+  ],
+  "build": [
+    "recent8YrCount",
+    3,
+    [
+      "starWarsCount",
+      1,
+      [
+        "dadCount",
+        2,
+        [
+          "deepAuteurCount",
+          3,
+          [
+            "directorCount",
+            5,
+            [
+              "quirkyDirCount",
+              1,
+              [
+                "anyAuteurCount",
+                1,
+                [
+                  "decadeCount",
+                  3,
+                  [
+                    "decadeCount",
+                    2,
+                    "Single Franchise",
+                    [
+                      "genreCount",
+                      7,
+                      "80s Fantasy",
+                      [
+                        "genreCount",
+                        8,
+                        [
+                          "directorCount",
+                          3,
+                          "Unironic Brain Rot",
+                          "Tutorial Franchise"
+                        ],
+                        [
+                          "countryCount",
+                          2,
+                          "Jock",
+                          "Action Connoisseur"
+                        ]
+                      ]
+                    ]
+                  ],
+                  [
+                    "familyAnimCount",
+                    2,
+                    "Guilty Pleasure",
+                    "Childhood Nostalgia"
+                  ]
+                ],
+                [
+                  "decadeCount",
+                  4,
+                  [
+                    "decadeCount",
+                    3,
+                    [
+                      "decadeCount",
+                      2,
+                      [
+                        "genreCount",
+                        5,
+                        "Old Head 1950s Purist",
+                        "Edgelord"
+                      ],
+                      [
+                        "genreCount",
+                        8,
+                        "Psychedelic",
+                        [
+                          "genreCount",
+                          9,
+                          "Boomer Nostalgia Fantasy Hybrid",
+                          "Cinephile"
+                        ]
+                      ]
+                    ],
+                    [
+                      "genreCount",
+                      5,
+                      "Cinephile with Universal Classic",
+                      [
+                        "genreCount",
+                        8,
+                        [
+                          "genreCount",
+                          6,
+                          "Comfort Watch",
+                          [
+                            "genreCount",
+                            7,
+                            [
+                              "countryCount",
+                              2,
+                              "Modded Starter Pack",
+                              [
+                                "deepAuteurCount",
+                                2,
+                                "Millennial Nostalgia",
+                                "Horror Romance Hybrid"
+                              ]
+                            ],
+                            [
+                              "countryCount",
+                              3,
+                              "Film School",
+                              "Legendary Directors"
+                            ]
+                          ]
+                        ],
+                        [
+                          "genreCount",
+                          9,
+                          [
+                            "countryCount",
+                            4,
+                            "Advanced Casual",
+                            "Blockbuster Connoisseur"
+                          ],
+                          "Gothic Frat"
+                        ]
+                      ]
+                    ]
+                  ],
+                  [
+                    "genreCount",
+                    6,
+                    "Boomer Nostalgia Hangout",
+                    [
+                      "genreCount",
+                      8,
+                      [
+                        "countryCount",
+                        3,
+                        "Jack of All Trades Hybrid",
+                        [
+                          "countryCount",
+                          4,
+                          "Biopic Merchant",
+                          "Old Head"
+                        ]
+                      ],
+                      "Film Connoisseur"
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "comfortCount",
+                1,
+                [
+                  "decadeCount",
+                  3,
+                  "Animation Enthusiast",
+                  [
+                    "decadeCount",
+                    4,
+                    "Zoomer",
+                    "Self-Credit Pattern"
+                  ]
+                ],
+                "Quirky"
+              ]
+            ],
+            [
+              "genreCount",
+              8,
+              [
+                "directorCount",
+                6,
+                "Comedy Connoisseur",
+                "Single Franchise Meme"
+              ],
+              [
+                "decadeCount",
+                4,
+                [
+                  "genreCount",
+                  10,
+                  "Psychedelic Nerd",
+                  "Fantasy Enthusiast"
+                ],
+                "Cinephile"
+              ]
+            ]
+          ],
+          [
+            "pre1975Count",
+            2,
+            [
+              "decadeCount",
+              4,
+              [
+                "genreCount",
+                5,
+                "Enlightened",
+                "Edgelord Cinephile Hybrid"
+              ],
+              "Art Connoisseur"
+            ],
+            [
+              "genreCount",
+              4,
+              "Psychedelic Film Bro",
+              "Cinephile with Shield"
+            ]
+          ]
+        ],
+        [
+          "decadeCount",
+          4,
+          [
+            "genreCount",
+            6,
+            "IMDb Starter Pack",
+            [
+              "genreCount",
+              9,
+              "Film Bro Swords and Sandals",
+              [
+                "genreCount",
+                10,
+                "Cinephile Dad",
+                "Dad Movie"
+              ]
+            ]
+          ],
+          "Film Bro"
+        ]
+      ],
+      [
+        "pre1970Count",
+        1,
+        [
+          "starterPackCount",
+          4,
+          [
+            "decadeCount",
+            3,
+            [
+              "countryCount",
+              2,
+              "Arthouse Nerd Hybrid",
+              "Director Fanboy"
+            ],
+            "Star Wars Fanboy"
+          ],
+          "Casual"
+        ],
+        "Nerd"
+      ]
+    ],
+    [
+      "genreCount",
+      6,
+      "Red Flag",
+      "Recency Bias"
+    ]
+  ],
+  "maxEpicCountForLevel": 2
+}

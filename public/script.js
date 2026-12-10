@@ -1,165 +1,171 @@
 // =====================================================
-// MOVIE SELECTION STATE
+// STATE & LOCAL STORAGE
 // =====================================================
-const selectedMovies = {
-    1: null,
-    2: null,
-    3: null,
-    4: null
-};
+const STORAGE_KEY = 'top4theory_picks_v1';
+const selectedMovies = { 1: null, 2: null, 3: null, 4: null };
 
 let searchTimeout = null;
 let activeSlot = null;
+let currentResult = null;
+let searchItems = [];
+let highlightedIndex = -1;
+let toastTimer = null;
+
+function escapeHtml(str) {
+    return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+}
+
+function showToast(msg) {
+    const box = document.getElementById('toastBox');
+    if (!box) return;
+    box.textContent = msg;
+    box.classList.remove('hidden');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => box.classList.add('hidden'), 3200);
+}
+
+function savePicksToStorage() {
+    try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(selectedMovies));
+    } catch {
+        // Ignore storage errors
+    }
+}
+
+function loadPicksFromStorage() {
+    // Empty start: pickers always start empty unless opened from /r/:ids
+}
+
+function trackViewNote(placement) {
+    try {
+        const payload = JSON.stringify({ placement });
+        if (navigator.sendBeacon) {
+            navigator.sendBeacon('/api/track', new Blob([payload], { type: 'application/json' }));
+        } else {
+            fetch('/api/track', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: payload,
+                keepalive: true
+            }).catch(() => {});
+        }
+    } catch {
+        // Non-fatal
+    }
+}
 
 // =====================================================
 // SEARCH MODAL FUNCTIONS
 // =====================================================
 function openSearch(slotNum) {
-    // Don't open if already has a movie
+    const allFilled = Object.values(selectedMovies).every(Boolean);
+    if (allFilled && selectedMovies[slotNum]) {
+        showToast('5th-film cheat code detected. Nice try, Top 4 stays 4.');
+        return;
+    }
     if (selectedMovies[slotNum]) {
         return;
     }
-    
+
     activeSlot = slotNum;
-    
+    searchItems = [];
+    highlightedIndex = -1;
+
     const overlay = document.getElementById('searchOverlay');
     const modal = document.getElementById('searchModal');
     const input = document.getElementById('movieSearchInput');
     const results = document.getElementById('searchResults');
-    
-    // Clear previous search
+
     input.value = '';
     results.innerHTML = '';
-    
-    // Show modal
+
     overlay.classList.add('active');
     modal.classList.add('active');
-    
-    // Focus input
-    setTimeout(() => input.focus(), 100);
+
+    setTimeout(() => input.focus(), 50);
 }
 
 function closeSearch() {
     const overlay = document.getElementById('searchOverlay');
     const modal = document.getElementById('searchModal');
-    
+
     overlay.classList.remove('active');
     modal.classList.remove('active');
     activeSlot = null;
+    searchItems = [];
+    highlightedIndex = -1;
 }
 
-// =====================================================
-// SEARCH INPUT HANDLER
-// =====================================================
-document.addEventListener('DOMContentLoaded', () => {
-    const input = document.getElementById('movieSearchInput');
-    
-    input.addEventListener('input', (e) => {
-        clearTimeout(searchTimeout);
-        const query = e.target.value.trim();
-        
-        const resultsContainer = document.getElementById('searchResults');
-        
-        if (query.length < 2) {
-            resultsContainer.innerHTML = '';
-            return;
-        }
-        
-        resultsContainer.innerHTML = '<div class="search-loading">🔍 Searching...</div>';
-        
-        // Debounce search
-        searchTimeout = setTimeout(async () => {
-            try {
-                const res = await fetch(`/api/search?q=${encodeURIComponent(query)}`);
-                const movies = await res.json();
-                
-                if (movies.length === 0) {
-                    resultsContainer.innerHTML = '<div class="no-results">No movies found. Try a different search.</div>';
-                    return;
-                }
-                
-                resultsContainer.innerHTML = movies.slice(0, 8).map(movie => `
-                    <div class="search-result-item" onclick='selectMovieFromSearch(${JSON.stringify(movie).replace(/'/g, "&#39;")})'>
-                        <img class="result-poster" src="${movie.poster || 'https://via.placeholder.com/50x75?text=No+Poster'}" alt="${movie.title}" onerror="this.src='https://via.placeholder.com/50x75?text=No+Poster'">
-                        <div class="result-info">
-                            <div class="result-title">${movie.title}</div>
-                            <div class="result-year">${movie.year || 'Year unknown'}${movie.director ? ' • Directed by ' + movie.director : ''}</div>
-                        </div>
-                    </div>
-                `).join('');
-                
-            } catch (error) {
-                resultsContainer.innerHTML = '<div class="search-error">Search failed. Please try again.</div>';
-            }
-        }, 300);
-    });
-    
-    // Close modal on Escape key
-    document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') {
-            closeSearch();
-        }
-    });
-});
+function applyMovieToSlot(slotNum, movie, persist = true) {
+    selectedMovies[slotNum] = movie;
 
-// =====================================================
-// MOVIE SELECTION
-// =====================================================
+    const slot = document.getElementById(`slot-${slotNum}`);
+    slot.classList.remove('empty');
+    slot.classList.add('filled');
+
+    const emptyState = slot.querySelector('.empty-state');
+    const selectedDisplay = slot.querySelector('.selected-movie');
+
+    emptyState.style.display = 'none';
+    selectedDisplay.style.display = 'flex';
+    selectedDisplay.querySelector('.selected-poster').src = movie.poster || 'https://via.placeholder.com/60x90?text=No+Poster';
+    selectedDisplay.querySelector('.selected-poster').alt = `${movie.title} poster`;
+    selectedDisplay.querySelector('.selected-title').textContent = movie.title;
+    selectedDisplay.querySelector('.selected-year').textContent = movie.year || '';
+
+    if (persist) savePicksToStorage();
+}
+
 function selectMovieFromSearch(movie) {
     if (!activeSlot) return;
-    
-    // Check if movie is already selected in another slot
+
     for (let i = 1; i <= 4; i++) {
         if (selectedMovies[i] && selectedMovies[i].id === movie.id) {
-            alert(`"${movie.title}" is already in slot ${i}`);
+            showToast(`"${movie.title}" is already in slot ${i}.`);
             return;
         }
     }
-    
-    selectedMovies[activeSlot] = movie;
-    
-    const slot = document.getElementById(`slot-${activeSlot}`);
-    slot.classList.remove('empty');
-    slot.classList.add('filled');
-    
-    // Hide empty state, show selected movie
-    const emptyState = slot.querySelector('.empty-state');
-    const selectedDisplay = slot.querySelector('.selected-movie');
-    
-    emptyState.style.display = 'none';
-    
-    // Show selected movie
-    selectedDisplay.style.display = 'flex';
-    selectedDisplay.querySelector('.selected-poster').src = movie.poster || 'https://via.placeholder.com/60x90?text=No+Poster';
-    selectedDisplay.querySelector('.selected-title').textContent = movie.title;
-    selectedDisplay.querySelector('.selected-year').textContent = movie.year || '';
-    
-    // Close search modal
+
+    applyMovieToSlot(activeSlot, movie, true);
     closeSearch();
-    
     updateCounter();
 }
 
 function removeMovie(slotNum) {
     selectedMovies[slotNum] = null;
-    
+
     const slot = document.getElementById(`slot-${slotNum}`);
     slot.classList.add('empty');
     slot.classList.remove('filled');
-    
+
     const emptyState = slot.querySelector('.empty-state');
     const selectedDisplay = slot.querySelector('.selected-movie');
-    
+
     emptyState.style.display = '';
     selectedDisplay.style.display = 'none';
-    
+
+    savePicksToStorage();
     updateCounter();
+}
+
+function clearAllPicks() {
+    for (let i = 1; i <= 4; i++) {
+        if (selectedMovies[i]) removeMovie(i);
+    }
 }
 
 function updateCounter() {
     const count = Object.values(selectedMovies).filter(m => m !== null).length;
     document.getElementById('selectedCount').textContent = count;
     document.getElementById('analyzeBtn').disabled = count < 4;
+    const clearBtn = document.getElementById('clearPicksBtn');
+    if (clearBtn) {
+        clearBtn.classList.toggle('hidden', count === 0);
+    }
 }
 
 // =====================================================
@@ -167,391 +173,576 @@ function updateCounter() {
 // =====================================================
 async function analyzeTop4() {
     const movies = Object.values(selectedMovies).filter(m => m !== null);
-    
     if (movies.length < 4) {
-        showError("Please select 4 movies");
+        showError('Please select 4 movies.');
         return;
     }
-    
-    // Show loading state
+
     const btn = document.getElementById('analyzeBtn');
-    const btnText = btn.querySelector('.btn-text');
-    const btnLoader = btn.querySelector('.btn-loader');
-    
-    btnText.classList.add('hidden');
-    btnLoader.classList.remove('hidden');
     btn.disabled = true;
-    
+
     hideError();
     document.getElementById('result').classList.add('hidden');
-    
+    const skel = document.getElementById('skeletonResult');
+    skel.classList.remove('hidden');
+    const statusEl = skel.querySelector('.loading-copy');
+    const barEl = skel.querySelector('.analysis-progress-fill');
+    const steps = [
+        'Reading your four films',
+        'Matching items and perks',
+        'Checking enemy factions',
+        'Working out your Level and Tier'
+    ];
+    let stepIdx = 0;
+    if (statusEl) statusEl.textContent = steps[0];
+    if (barEl) {
+        barEl.style.width = '0%';
+        requestAnimationFrame(() => { barEl.style.width = '100%'; });
+    }
+    const stepTimer = setInterval(() => {
+        stepIdx = Math.min(steps.length - 1, stepIdx + 1);
+        if (statusEl) statusEl.textContent = steps[stepIdx];
+    }, 750);
+
     try {
         const movieIds = movies.map(m => m.id);
-        
-        const res = await fetch('/api/analyze', {
+        const fetchPromise = fetch('/api/analyze', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ movieIds })
+        }).then(async res => {
+            const data = await res.json();
+            if (!res.ok) throw new Error(data.message || data.error || 'Failed to analyze movies');
+            return data;
         });
-        
-        const data = await res.json();
-        
-        if (!res.ok) {
-            throw new Error(data.message || data.error || "Failed to analyze movies");
-        }
-        
+
+        const minWaitPromise = new Promise(resolve => setTimeout(resolve, 3000));
+        const [data] = await Promise.all([fetchPromise, minWaitPromise]);
+
         displayResults(data);
-        
     } catch (error) {
         showError(error.message);
     } finally {
-        btnText.classList.remove('hidden');
-        btnLoader.classList.add('hidden');
+        clearInterval(stepTimer);
+        skel.classList.add('hidden');
+        if (barEl) barEl.style.width = '0%';
         btn.disabled = false;
     }
 }
 
 // =====================================================
-// DISPLAY RESULTS
+// DISPLAY RESULTS (Video-order reveal, calm rendering)
 // =====================================================
 function displayResults(data) {
-    // Set tier info
-    document.getElementById('levelVal').innerText = data.level;
-    document.getElementById('tierName').innerText = data.tierName;
-    document.getElementById('tierIcon').innerText = data.tierIcon;
-    document.getElementById('tierDescription').innerText = data.tierDescription;
-    
-    // Set scores
-    document.getElementById('scoreVal').innerText = data.score;
-    
-    // Display average rating as stars
-    const avgRatingNum = parseFloat(data.avgRating) || 0;
-    document.getElementById('avgRating').innerText = getStarDisplay(avgRatingNum) + ` (${data.avgRating})`;
-    
-    // Apply tier color styling
-    const rankCard = document.getElementById('rankCard');
-    rankCard.style.setProperty('--tier-color', data.tierColor);
-    rankCard.style.setProperty('--tier-color-glow', data.tierColor + '40');
-    
-    const tierBadge = document.getElementById('tierBadge');
-    tierBadge.style.borderColor = data.tierColor;
-    tierBadge.style.boxShadow = `0 0 40px ${data.tierColor}40`;
-    
-    document.getElementById('tierName').style.color = data.tierColor;
-    
-    // Display analysis grid
-    const analysisGrid = document.getElementById('analysisGrid');
-    analysisGrid.innerHTML = '';
-    
-    if (data.analysis) {
-        const analysisItems = [
-            { label: 'Genres', value: data.analysis.genreCount || 0 },
-            { label: 'Avg Year Gap', value: (data.analysis.avgYearGap || 0) + ' yrs', tooltip: 'Average years between your films' },
-            { label: 'Oldest Film', value: data.analysis.oldestFilm || 'N/A' },
-            { label: 'Newest Film', value: data.analysis.newestFilm || 'N/A' },
-            { label: 'Rarity Avg', value: data.analysis.avgRarity || 0 },
-            { label: 'Famous Directors', value: data.analysis.auteurCount || 0, tooltip: 'Films by well-known directors' }
-        ];
-        
-        analysisItems.forEach(item => {
-            const div = document.createElement('div');
-            div.className = 'analysis-item';
-            if (item.tooltip) {
-                div.title = item.tooltip;
-                div.style.cursor = 'help';
-            }
-            div.innerHTML = `
-                <div class="analysis-value">${item.value}</div>
-                <div class="analysis-label">${item.label}</div>
-            `;
-            analysisGrid.appendChild(div);
-        });
-        
-        // Add special badges
-        if (data.analysis.hasForeign) addAnalysisItem(analysisGrid, '🌍', 'Foreign Film');
-        if (data.analysis.hasClassic) addAnalysisItem(analysisGrid, '🎞️', 'Classic Era');
-        if (data.analysis.hasSilentOrBW) addAnalysisItem(analysisGrid, '⬛', 'B&W/Silent');
-    }
-    
-    // Display reasons
-    const reasonsList = document.getElementById('reasonsList');
-    reasonsList.innerHTML = '';
-    if (data.reasons && data.reasons.length > 0) {
-        data.reasons.forEach(reason => {
-            const li = document.createElement('li');
-            li.textContent = reason;
-            reasonsList.appendChild(li);
-        });
-    }
-    
-    // Display movies with clickable titles
+    currentResult = data;
+    const analysis = data.analysis;
+
+    // Top compact summary strip
+    document.getElementById('summaryStripText').textContent =
+        `${analysis.levelLabel || `Level ${analysis.level}`}: ${(analysis.build.displayName || analysis.build.name)}, Tier ${analysis.tier}`;
+
+    // 1. Equipped Items in exact slot order
     const movieGrid = document.getElementById('movieGrid');
     movieGrid.innerHTML = '';
-    if (data.movies && data.movies.length > 0) {
-        data.movies.forEach(movie => {
-            const movieCard = document.createElement('div');
-            movieCard.className = 'movie-card';
-            const posterUrl = movie.poster_path || 'https://via.placeholder.com/200x300?text=No+Poster';
-            // Create Letterboxd URL from movie title and year
-            const letterboxdSlug = movie.title.toLowerCase()
-                .replace(/[^a-z0-9\s-]/g, '')
-                .replace(/\s+/g, '-')
-                .replace(/-+/g, '-');
-            const letterboxdUrl = `https://letterboxd.com/film/${letterboxdSlug}/`;
-            
-            movieCard.innerHTML = `
-                <a href="${letterboxdUrl}" target="_blank" class="poster-link">
-                    <div class="poster-container">
-                        <img class="movie-poster" src="${posterUrl}" alt="${movie.title}" onerror="this.src='https://via.placeholder.com/200x300?text=No+Poster'">
-                    </div>
+    const roleMap = new Map((analysis.filmRoles || []).map(r => [Number(r.tmdb_id), r]));
+
+    (data.movies || []).forEach((movie, idx) => {
+        const movieCard = document.createElement('div');
+        movieCard.className = 'movie-card';
+        const posterUrl = movie.poster_url || 'https://via.placeholder.com/200x300?text=No+Poster';
+        const letterboxdSlug = movie.title.toLowerCase()
+            .replace(/[^a-z0-9\s-]/g, '')
+            .replace(/\s+/g, '-')
+            .replace(/-+/g, '-');
+        const letterboxdUrl = `https://letterboxd.com/film/${letterboxdSlug}/`;
+        const roleInfo = roleMap.get(Number(movie.id));
+        const stars = getStarDisplay((parseFloat(movie.rating) || 0) / 2);
+        const lang = (movie.original_language || 'en').toUpperCase();
+        const itemTypes = roleInfo?.itemTypes || [];
+
+        movieCard.innerHTML = `
+            <a href="${letterboxdUrl}" target="_blank" rel="noopener noreferrer" class="poster-link">
+                <div class="poster-container">
+                    <span class="slot-badge-top">${idx + 1}</span>
+                    <img class="movie-poster" src="${posterUrl}" alt="${escapeHtml(movie.title)}" width="342" height="513" loading="lazy" onerror="this.src='https://via.placeholder.com/200x300?text=No+Poster'">
+                </div>
+            </a>
+            <div class="movie-info">
+                <a href="${letterboxdUrl}" target="_blank" rel="noopener noreferrer" class="movie-title-link">
+                    ${escapeHtml(movie.title)}
                 </a>
-                <div class="movie-info">
-                    <a href="${letterboxdUrl}" target="_blank" class="movie-title-link">
-                        ${movie.title}
-                    </a>
-                    <div class="movie-year">${movie.release_year || 'N/A'}</div>
-                    <div class="movie-genres">${(movie.genres || []).slice(0, 3).join(', ')}</div>
-                    ${movie.directors && movie.directors.length > 0 ? `<div class="movie-director">🎬 ${movie.directors.join(', ')}</div>` : ''}
-                </div>
-            `;
-            movieGrid.appendChild(movieCard);
-        });
-    }
-    
-    // Display tier explanation with factors and progress bar
-    const tierExplanation = document.getElementById('tierExplanation');
-    if (tierExplanation) {
-        tierExplanation.textContent = getTierExplanation(data.level, data.score, data.analysis);
-    }
-    
-    // Display tier factors (bullet points)
-    const tierFactors = document.getElementById('tierFactors');
-    if (tierFactors && data.analysis) {
-        const analysis = data.analysis;
-        let factorsHTML = '';
-        
-        // Genre Diversity
-        const genreText = analysis.genreCount >= 7 ? 'excellent variety' : 
-                         analysis.genreCount >= 5 ? 'decent variety' : 'limited variety';
-        factorsHTML += `<li><span class="factor-icon">🎬</span> <strong>Genre Diversity:</strong> ${analysis.genreCount} genres - ${genreText}</li>`;
-        
-        // Era Span
-        const eraText = analysis.yearSpread >= 50 ? 'impressive range across eras' :
-                       analysis.yearSpread >= 25 ? 'good exploration of different periods' :
-                       `Only ${analysis.yearSpread} years - consider exploring different eras`;
-        factorsHTML += `<li><span class="factor-icon">📅</span> <strong>Era Span:</strong> ${eraText}</li>`;
-        
-        // International Cinema
-        if (analysis.hasForeign) {
-            factorsHTML += `<li><span class="factor-icon">✅</span> <strong>International Cinema:</strong> ${analysis.auteurCount > 0 ? 'Multiple' : '1'} non-English film - you explore world cinema!</li>`;
-        }
-        
-        // Famous Directors
-        if (analysis.auteurCount > 0) {
-            factorsHTML += `<li><span class="factor-icon">🎥</span> <strong>Famous Directors:</strong> ${analysis.auteurCount} renowned filmmaker${analysis.auteurCount > 1 ? 's' : ''} in your picks</li>`;
-        }
-        
-        // Classic Cinema
-        if (analysis.hasClassic) {
-            factorsHTML += `<li><span class="factor-icon">🎞️</span> <strong>Classic Cinema:</strong> Includes pre-1970s films - you appreciate film history!</li>`;
-        }
-        
-        tierFactors.innerHTML = factorsHTML;
-    }
-    
-    // Display level progress bar
-    const levelProgressFill = document.getElementById('levelProgressFill');
-    const levelScoreDisplay = document.getElementById('levelScoreDisplay');
-    if (levelProgressFill && levelScoreDisplay) {
-        const scorePercent = Math.min(100, Math.max(0, data.score));
-        levelProgressFill.style.width = `${scorePercent}%`;
-        levelScoreDisplay.textContent = `Score: ${data.score}/100`;
-    }
-    
-    // Display taste profile
-    const tasteDescription = document.getElementById('tasteDescription');
-    const tasteStats = document.getElementById('tasteStats');
-    if (tasteDescription && tasteStats && data.analysis && data.movies) {
-        // Get top genres
-        const allGenres = data.movies.flatMap(m => m.genres || []);
-        const genreCounts = {};
-        allGenres.forEach(g => genreCounts[g] = (genreCounts[g] || 0) + 1);
-        const topGenres = Object.entries(genreCounts)
-            .sort((a, b) => b[1] - a[1])
-            .slice(0, 3)
-            .map(([g]) => g);
-        
-        // Determine era preference
-        const avgYear = data.movies.reduce((sum, m) => sum + (m.release_year || 2000), 0) / data.movies.length;
-        let eraPreference = avgYear >= 2010 ? '2010s+ contemporary' :
-                          avgYear >= 2000 ? '2000s modern classics' :
-                          avgYear >= 1990 ? '90s cinema' :
-                          avgYear >= 1980 ? '80s films' :
-                          avgYear >= 1970 ? '70s New Hollywood' : 'Classic cinema';
-        
-        // Cultural scope
-        const culturalScope = data.analysis.hasForeign ? 'International curious' : 'Hollywood focused';
-        
-        // Build description
-        const genreList = topGenres.length > 0 ? topGenres.join(', ') : 'various genres';
-        let description = `Your favorites center around <strong>${genreList}</strong>.`;
-        if (data.analysis.hasForeign) {
-            description += ` You're open to international films, which shows cultural curiosity.`;
-        }
-        tasteDescription.innerHTML = description;
-        
-        // Build stats cards
-        const primaryGenre = topGenres[0] || 'Mixed';
-        const genreCount = genreCounts[primaryGenre] || 0;
-        
-        tasteStats.innerHTML = `
-            <div class="taste-stat">
-                <span class="taste-stat-icon">🎭</span>
-                <span class="taste-stat-label">Primary Genre</span>
-                <span class="taste-stat-value">${primaryGenre} (${genreCount}/4 films)</span>
-            </div>
-            <div class="taste-stat">
-                <span class="taste-stat-icon">⏰</span>
-                <span class="taste-stat-label">Era Preference</span>
-                <span class="taste-stat-value">${eraPreference}</span>
-            </div>
-            <div class="taste-stat">
-                <span class="taste-stat-icon">🌍</span>
-                <span class="taste-stat-label">Cultural Scope</span>
-                <span class="taste-stat-value">${culturalScope}</span>
+                <div class="movie-year">${movie.release_year || 'N/A'}${movie.runtime ? ` | ${movie.runtime}m` : ''} | ${escapeHtml(lang)} | ${stars}</div>
+                <div class="movie-genres">${escapeHtml((movie.genres || []).slice(0, 3).join(', '))}</div>
+                ${movie.directors && movie.directors.length > 0 ? `<div class="movie-director">🎬 ${escapeHtml(movie.directors.join(', '))}</div>` : ''}
+                ${itemTypes.length > 0 ? `<div class="item-types-row">${[...itemTypes.filter(t => /Rare Drop|Legendary/i.test(t)), ...itemTypes.filter(t => !/Rare Drop|Legendary/i.test(t))].map(t => { const cls = /Rare Drop|Legendary|Future Legendary/i.test(t) ? 'source-rarity' : /Mod item/i.test(t) ? 'source-mod' : /DLC item/i.test(t) ? 'source-dlc' : /Wild Card|Generalist|Versatility|Shield|Starter Pack|Mid-Game|Tutorial|Consumable|Custom-Crafted|Core \/ Signature|OP item/i.test(t) ? 'source-functional' : ''; return `<span class="item-type-chip ${cls}">${escapeHtml(t)}</span>`; }).join('')}</div>` : ''}
+                ${roleInfo?.boostsLine ? `<div class="film-boosts-line">${escapeHtml(roleInfo.boostsLine)}</div>` : ''}
+                ${roleInfo?.role ? `<div class="film-role-line"><strong>${escapeHtml(roleInfo.role)}:</strong> ${escapeHtml(roleInfo.insight)}</div>` : ''}
             </div>
         `;
+        movieGrid.appendChild(movieCard);
+    });
+
+    // 2. Level Reveal
+    document.getElementById('levelVal').textContent = analysis.levelIsSourceNumbered === false ? '—' : String(analysis.level);
+    document.getElementById('levelTitle').textContent = analysis.levelTitle;
+    document.getElementById('scoreVal').textContent = analysis.depthScore;
+
+    const l10Note = document.getElementById('customL10Note');
+    if (analysis.isCustomLevel10) {
+        l10Note.textContent = `${analysis.customLevel10Subclass}: ${analysis.customLevel10Note}`;
+        l10Note.classList.remove('hidden');
+    } else {
+        l10Note.classList.add('hidden');
     }
-    
-    // Display score breakdown with progress bars
-    const breakdownContainer = document.getElementById('scoreBreakdown');
-    if (breakdownContainer && data.scoreBreakdown) {
-        const sb = data.scoreBreakdown;
-        const analysis = data.analysis || {};
-        
-        // Build descriptive subtitles for each category
-        const ratingSubtitle = `${(parseFloat(data.avgRating) * 2).toFixed(1)} avg rating`;
-        const genreSubtitle = `${analysis.genreCount || 0} unique genres`;
-        const raritySubtitle = sb.rarity >= 10 ? 'Beyond mainstream picks' : 'Popular selections';
-        const eraSubtitle = `${analysis.yearSpread || 0} year span`;
-        
-        // Build cinephile traits subtitle
-        let traitsDetails = [];
-        if (analysis.hasForeign) traitsDetails.push('foreign');
-        if (analysis.hasClassic) traitsDetails.push('classic');
-        if (analysis.auteurCount > 0) traitsDetails.push(`${analysis.auteurCount} famous director${analysis.auteurCount > 1 ? 's' : ''}`);
-        const traitsSubtitle = traitsDetails.length > 0 ? traitsDetails.join(', ') : 'No special traits';
-        
-        breakdownContainer.innerHTML = `
+
+    const lifted = analysis.whyLevel?.lifted || [];
+    const heldDown = analysis.whyLevel?.heldDown || [];
+    document.getElementById('whyLiftedList').innerHTML = lifted.length
+        ? lifted.map(lf => `
             <div class="breakdown-row">
                 <div class="breakdown-header">
-                    <span class="breakdown-label">Film Quality</span>
-                    <span class="breakdown-points">+${sb.rating || 0} pts</span>
+                    <span class="breakdown-label">${escapeHtml(lf.label)}</span>
+                    <span class="breakdown-points">${lf.value}%</span>
                 </div>
-                <div class="progress-bar">
-                    <div class="progress-fill" style="width: ${(sb.rating / 20) * 100}%"></div>
-                </div>
-                <span class="breakdown-subtitle">${ratingSubtitle}</span>
+                <div class="progress-bar"><div class="progress-fill" style="width:${lf.value}%"></div></div>
+                <span class="breakdown-subtitle">${escapeHtml(lf.reason)}</span>
             </div>
-            
+        `).join('')
+        : '<p class="breakdown-subtitle">Standard baseline depth.</p>';
+
+    document.getElementById('whyHeldDownList').innerHTML = heldDown.length
+        ? heldDown.map(hd => `
             <div class="breakdown-row">
                 <div class="breakdown-header">
-                    <span class="breakdown-label">Genre Diversity</span>
-                    <span class="breakdown-points">+${sb.genre || 0} pts</span>
+                    <span class="breakdown-label">${escapeHtml(hd.label)}</span>
+                    <span class="breakdown-points">${hd.value}%</span>
                 </div>
-                <div class="progress-bar">
-                    <div class="progress-fill" style="width: ${(sb.genre / 20) * 100}%"></div>
-                </div>
-                <span class="breakdown-subtitle">${genreSubtitle}</span>
+                <div class="progress-bar"><div class="progress-fill" style="width:${hd.value}%"></div></div>
+                <span class="breakdown-subtitle">${escapeHtml(hd.reason)}</span>
             </div>
-            
-            <div class="breakdown-row">
+        `).join('')
+        : '<p class="breakdown-subtitle">No major depth penalties detected.</p>';
+    const levelExplanation = document.getElementById('levelExplanation');
+    levelExplanation.textContent = [analysis.whyLevel?.explanation, analysis.whyLevel?.nextStep].filter(Boolean).join(' ');
+    const calculation = analysis.levelCalculation || {};
+    document.getElementById('levelMethodText').textContent = `Level ${analysis.level} came from: ${calculation.method || 'the level rules'}.`;
+    document.getElementById('depthScoreBreakdown').innerHTML = (analysis.depthScoreBreakdown || []).map(part => `
+        <div class="depth-score-part">
+            <strong>${escapeHtml(part.label)} <span>${part.points > 0 ? '+' : ''}${part.points}</span></strong>
+            <small>${escapeHtml(part.note)}</small>
+        </div>
+    `).join('');
+    const thresholdText = calculation.scoreThresholds;
+    document.getElementById('levelThresholdText').textContent = thresholdText
+        ? thresholdText.nextLevel
+            ? `Score ${thresholdText.currentScore}. Level ${thresholdText.nextLevel} starts at ${thresholdText.minimumScore}; ${thresholdText.pointsNeeded} more point${thresholdText.pointsNeeded === 1 ? '' : 's'} needed.`
+            : 'Level 9 is the highest numbered level in the system.'
+        : calculation.featurePath?.length
+            ? `Feature path: ${calculation.featurePath.map(step => `${step.feature} ${step.branch} ${step.threshold} (your value: ${step.observed})`).join(' → ')}.`
+            : 'A source-defined build rule sets the level directly.';
+    const recommendationBox = document.getElementById('levelRecommendations');
+    const levelRecommendations = analysis.levelRecommendations || [];
+    recommendationBox.innerHTML = levelRecommendations.length
+        ? `<h4>Want a higher Level?</h4><p>These are one-film swaps from the source-tagged movie pool. They show the projected Level and Tier before you change a pick.</p>${levelRecommendations.map(item => `<div class="level-recommendation"><strong>Slot ${item.slot}: ${escapeHtml(item.replaceTitle)} → ${escapeHtml(item.swapInTitle)}</strong><span>Level ${analysis.level} → ${item.projectedLevel} · Tier ${analysis.tier} → ${item.projectedTier}</span><small>${escapeHtml(item.reason)}</small></div>`).join('')}`
+        : '';
+    recommendationBox.classList.toggle('hidden', levelRecommendations.length === 0);
+
+    // 3. Build Reveal
+    document.getElementById('buildName').textContent = (analysis.build.displayName || analysis.build.name);
+    document.getElementById('buildDescription').textContent = analysis.build.description;
+    document.getElementById('buildUnlockedBy').textContent = `Unlocked by: ${analysis.build.unlockedBy || 'Balanced signal mix'}`;
+
+    const personalRead = analysis.personalRead;
+    if (personalRead) {
+        document.getElementById('personalReadHeadline').textContent = personalRead.headline;
+        document.getElementById('personalReadInsight').textContent = personalRead.insight;
+        const readPicks = [personalRead.signaturePick, personalRead.counterpoint].filter(Boolean);
+        document.getElementById('personalReadPicks').innerHTML = readPicks.map((pick, index) => `
+            <span class="personal-read-pick ${index === 0 ? 'signature' : 'counterpoint'}">
+                <strong>${index === 0 ? 'Signature pick' : 'Counterpoint'}</strong>
+                <span>${escapeHtml(pick.title)}</span>
+                <small>${escapeHtml(pick.role)}</small>
+            </span>
+        `).join('');
+    }
+
+    const buildPathEl = document.getElementById('buildPathLine');
+    if (analysis.build.buildPath) {
+        buildPathEl.textContent = `Build path: ${analysis.build.buildPath}`;
+        buildPathEl.classList.remove('hidden');
+    } else {
+        buildPathEl.classList.add('hidden');
+    }
+
+    // 4. Stats (final widths immediately)
+    const avgRatingNum = parseFloat(analysis.summary.avgRating) || 0;
+    document.getElementById('avgRating').textContent = getStarDisplay(avgRatingNum) + ` (${analysis.summary.avgRating})`;
+
+    document.getElementById('statsBreakdown').innerHTML = (analysis.stats || []).map(st => {
+        const isStrongest = st.key === analysis.strongestStat;
+        return `
+            <div class="breakdown-row ${isStrongest ? 'strongest-stat' : ''}">
                 <div class="breakdown-header">
-                    <span class="breakdown-label">Hidden Gems</span>
-                    <span class="breakdown-points">+${sb.rarity || 0} pts</span>
+                    <span class="breakdown-label">${escapeHtml(st.label)}${isStrongest ? '<span class="strongest-tag">Strongest</span>' : ''}</span>
+                    <span class="breakdown-points">${st.value} / 100</span>
                 </div>
-                <div class="progress-bar">
-                    <div class="progress-fill" style="width: ${(sb.rarity / 20) * 100}%"></div>
+                <div class="progress-bar" role="progressbar" aria-valuenow="${st.value}" aria-valuemin="0" aria-valuemax="100" aria-label="${escapeHtml(st.label)}">
+                    <div class="progress-fill" style="width: ${st.value}%"></div>
                 </div>
-                <span class="breakdown-subtitle">${raritySubtitle}</span>
-            </div>
-            
-            <div class="breakdown-row">
-                <div class="breakdown-header">
-                    <span class="breakdown-label">Era Range</span>
-                    <span class="breakdown-points">+${sb.era || 0} pts</span>
-                </div>
-                <div class="progress-bar">
-                    <div class="progress-fill" style="width: ${(sb.era / 20) * 100}%"></div>
-                </div>
-                <span class="breakdown-subtitle">${eraSubtitle}</span>
-            </div>
-            
-            <div class="breakdown-row">
-                <div class="breakdown-header">
-                    <span class="breakdown-label">Cinephile Traits</span>
-                    <span class="breakdown-points">+${sb.traits || 0} pts</span>
-                </div>
-                <div class="progress-bar">
-                    <div class="progress-fill" style="width: ${(sb.traits / 20) * 100}%"></div>
-                </div>
-                <span class="breakdown-subtitle">${traitsSubtitle}</span>
-            </div>
-            
-            ${sb.penalty > 0 ? `
-            <div class="breakdown-row penalty">
-                <div class="breakdown-header">
-                    <span class="breakdown-label">Franchise Penalty</span>
-                    <span class="breakdown-points penalty-text">-${sb.penalty} pts</span>
-                </div>
-                <div class="progress-bar penalty-bar">
-                    <div class="progress-fill penalty-fill" style="width: ${(sb.penalty / 12) * 100}%"></div>
-                </div>
-                <span class="breakdown-subtitle">Multiple franchise films</span>
-            </div>
-            ` : ''}
-            
-            <div class="breakdown-total-row">
-                <span class="total-label">Total Score</span>
-                <span class="total-value">${sb.finalScore || 0} / 100</span>
+                <span class="breakdown-subtitle">${escapeHtml(st.meaning || '')}</span>
             </div>
         `;
+    }).join('');
+
+    const deWrap = document.getElementById('doubleEdgedWrap');
+    const doubleEdged = analysis.doubleEdged || [];
+    if (doubleEdged.length > 0) {
+        deWrap.innerHTML = doubleEdged.map(d => `
+            <div class="double-edged-card">
+                <strong>${escapeHtml(d.label)}</strong>
+                <div class="de-plus">+ ${escapeHtml(d.plus)}</div>
+                <div class="de-minus">- ${escapeHtml(d.minus)}</div>
+            </div>
+        `).join('');
+        deWrap.classList.remove('hidden');
+    } else {
+        deWrap.classList.add('hidden');
     }
-    
-    // Show results
-    document.getElementById('result').classList.remove('hidden');
-    document.getElementById('result').scrollIntoView({ behavior: 'smooth' });
-}
 
-// Get tier explanation based on level
-function getTierExplanation(level, score, analysis) {
-    const explanations = {
-        1: "Your Top 4 consists mostly of mainstream popular films. There's a whole world of cinema waiting to be explored!",
-        2: "You enjoy popular movies and have started developing your taste. Keep exploring different genres and eras!",
-        3: "Your taste shows solid foundations with some variety. You're on your way to becoming a true cinephile.",
-        4: "You appreciate variety across genres and eras. Your Top 4 shows you're willing to explore beyond the mainstream.",
-        5: "You dig deeper than most viewers. Your selections show genuine appreciation for quality filmmaking.",
-        6: "Your taste is sharp and intentional. You've clearly developed an eye for quality cinema.",
-        7: "You have excellent, well-rounded taste. Your Top 4 demonstrates deep appreciation for the art of film.",
-        8: "Your picks show deep film appreciation. You understand what makes cinema truly special.",
-        9: "You see cinema on another level. Your selections reveal a sophisticated understanding of film as art.",
-        10: "Your taste is legendary. Your Top 4 represents the pinnacle of cinematic appreciation."
-    };
-    return explanations[level] || explanations[1];
-}
+    // 5. Perks, Rare Drops, Quote Spam, Special Pairs
+    const perksSec = document.getElementById('sec-perks');
+    const perksChips = document.getElementById('perksChips');
+    const specialList = document.getElementById('specialPairsList');
+    const perks = analysis.perks || [];
+    const rareDrops = analysis.rareDrops || [];
+    const quoteSpam = analysis.quoteSpamItems || [];
+    const specialPairs = analysis.specialPairs || [];
 
-function addAnalysisItem(grid, icon, label) {
-    const div = document.createElement('div');
-    div.className = 'analysis-item badge';
-    div.innerHTML = `
-        <div class="analysis-value">${icon}</div>
-        <div class="analysis-label">${label}</div>
+    if (perks.length === 0 && rareDrops.length === 0 && quoteSpam.length === 0 && specialPairs.length === 0) {
+        perksSec.classList.add('hidden');
+    } else {
+        const perkHtml = perks.map(p => `
+            <div class="perk-chip" tabindex="0">
+                <strong>${escapeHtml(p.name)}</strong>
+                <div class="perk-chip-desc">Unlocked by: ${escapeHtml(p.unlockedBy || p.description)}</div>
+                ${p.unlockedBy && p.description ? `<div class="perk-chip-desc">${escapeHtml(p.description)}</div>` : ''}
+            </div>
+        `).join('');
+        const rareHtml = rareDrops.map(r => `
+            <div class="rare-chip" tabindex="0">
+                <strong>Rare Drop: ${escapeHtml(r.title)}</strong>
+                <div class="perk-chip-desc">${escapeHtml(r.reason)}</div>
+            </div>
+        `).join('');
+        const quoteHtml = quoteSpam.length > 0
+            ? `<div class="perk-chip" tabindex="0"><strong>Quote Spam Ability</strong><div class="perk-chip-desc">High-quotability items: ${escapeHtml(quoteSpam.join(', '))}</div></div>`
+            : '';
+        perksChips.innerHTML = perkHtml + rareHtml + quoteHtml;
+
+        if (specialPairs.length > 0) {
+            specialList.innerHTML = specialPairs.map(sp => `<div>• ${escapeHtml(sp)}</div>`).join('');
+            specialList.classList.remove('hidden');
+        } else {
+            specialList.classList.add('hidden');
+        }
+        perksSec.classList.remove('hidden');
+    }
+
+    // 6. Enemy Factions
+    const enemiesList = document.getElementById('enemiesList');
+    const noEnemiesLine = document.getElementById('noEnemiesLine');
+    const enemies = (analysis.enemies || []).slice(0, 3);
+    if (enemies.length === 0) {
+        enemiesList.innerHTML = '';
+        noEnemiesLine.classList.remove('hidden');
+    } else {
+        noEnemiesLine.classList.add('hidden');
+        enemiesList.innerHTML = enemies.map(e => `
+            <li>
+                <strong>${escapeHtml(e.faction)}</strong> (${escapeHtml(e.attack)})
+                <span class="severity-badge sev-${escapeHtml(e.severity)}">${escapeHtml(e.severity)}</span>:
+                ${escapeHtml(e.reason)}
+                ${e.defenders && e.defenders.length > 0 ? `<div class="enemy-defenders">Defended by: ${escapeHtml(e.defenders.join(', '))}</div>` : ''}
+                <div class="enemy-counter-tip">Counter tip: ${escapeHtml(e.counterTip)}</div>
+            </li>
+        `).join('');
+    }
+
+    const serverEl = document.getElementById('bestServerLine');
+    if (analysis.bestServer) {
+        serverEl.textContent = `Best server: ${analysis.bestServer}`;
+        serverEl.classList.remove('hidden');
+    } else {
+        serverEl.classList.add('hidden');
+    }
+
+    const bossEl = document.getElementById('secretBossLine');
+    if (analysis.secretBossNote) {
+        bossEl.textContent = analysis.secretBossNote;
+        bossEl.classList.remove('hidden');
+    } else {
+        bossEl.classList.add('hidden');
+    }
+
+    // 7. Tier Verdict (LAST among core reveal)
+    document.getElementById('tierLetter').textContent = analysis.tier;
+    document.getElementById('tierHeadline').textContent = `${analysis.tier} Tier`;
+    document.getElementById('tierDescription').textContent = analysis.tierDescription;
+
+    const tierColor = analysis.tierColor || '#00c030';
+    const tierSection = document.getElementById('sec-tier');
+    tierSection.style.setProperty('--tier-color', tierColor);
+    document.getElementById('tierBadge').style.borderColor = tierColor;
+    document.getElementById('tierHeadline').style.color = tierColor;
+
+    const unrankedEl = document.getElementById('unrankedVerdict');
+    if (analysis.unrankedVerdict) {
+        unrankedEl.textContent = analysis.unrankedVerdict;
+        unrankedEl.classList.remove('hidden');
+    } else {
+        unrankedEl.classList.add('hidden');
+    }
+
+    const tb = analysis.tierBreakdown || { versatility: 0, defense: 0, synergy: 0 };
+    document.getElementById('whyTierList').innerHTML = [
+        { label: 'Versatility', value: tb.versatility, note: 'Genre, decade, country, and rating spread.' },
+        { label: 'Defense', value: tb.defense, note: 'Resistance against enemy faction counters.' },
+        { label: 'Synergy', value: tb.synergy, note: 'Perks, shields, and director/studio combos.' }
+    ].map(row => `
+        <div class="breakdown-row">
+            <div class="breakdown-header">
+                <span class="breakdown-label">${row.label}</span>
+                <span class="breakdown-points">${row.value}%</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width:${row.value}%"></div></div>
+            <span class="breakdown-subtitle">${row.note}</span>
+        </div>
+    `).join('');
+
+    const capEl = document.getElementById('tierCapNote');
+    if (tb.capReason) {
+        capEl.textContent = tb.capReason;
+        capEl.classList.remove('hidden');
+    } else {
+        capEl.classList.add('hidden');
+    }
+
+    // Builds Near Yours
+    const compSec = document.getElementById('compareSection');
+    const compGrid = document.getElementById('compareGrid');
+    const near = analysis.compareWith || [];
+    if (near.length === 0) {
+        compSec.classList.add('hidden');
+    } else {
+        compGrid.innerHTML = near.map(c => `
+            <div class="compare-card">
+                <strong>${escapeHtml(c.name)} (Typical Level ${c.typicalLevel})</strong>
+                <p class="perk-chip-desc">${escapeHtml(c.note)}</p>
+            </div>
+        `).join('');
+        compSec.classList.remove('hidden');
+    }
+
+    // Taste Profile
+    const tp = analysis.tasteProfile;
+    document.getElementById('tasteStats').innerHTML = `
+        <div class="taste-stat-item"><strong>Primary Genre:</strong> ${escapeHtml(tp.primaryGenre)}</div>
+        <div class="taste-stat-item"><strong>Era Lean:</strong> ${escapeHtml(tp.eraPreference)}</div>
+        <div class="taste-stat-item"><strong>Cultural Scope:</strong> ${escapeHtml(tp.culturalScope)}</div>
+        <div class="taste-stat-item"><strong>Avg Runtime:</strong> ${tp.avgRuntime} min</div>
     `;
-    grid.appendChild(div);
+
+    const sortedFilmsByYear = [...(data.movies || [])].sort((a, b) => (a.release_year || 0) - (b.release_year || 0));
+    document.getElementById('decadesTimeline').innerHTML = `
+        <div class="breakdown-subtitle">Timeline across ${(tp.decadesCovered || []).length} decade(s):</div>
+        <div class="timeline-strip">
+            ${sortedFilmsByYear.map(m => `<div class="timeline-node"><strong>${m.release_year || 'N/A'}</strong>${escapeHtml(m.title)}</div>`).join('')}
+        </div>
+    `;
+
+    const segColors = ['#00c030', '#40bcf4', '#ee7000', '#99aabb', '#678'];
+    const genreMix = tp.genreMix || [];
+    document.getElementById('genreMixBar').innerHTML = `
+        <div class="breakdown-subtitle">Genre mix:</div>
+        <div class="genre-segmented-bar">
+            ${genreMix.map((g, i) => `<div class="genre-seg" style="width:${g.pct}%; background:${segColors[i % segColors.length]}" title="${escapeHtml(g.name)} (${g.pct}%)"></div>`).join('')}
+        </div>
+        <div class="genre-legend">
+            ${genreMix.map((g, i) => `<span><span style="color:${segColors[i % segColors.length]}">●</span> ${escapeHtml(g.name)} (${g.pct}%)</span>`).join('')}
+        </div>
+    `;
+
+    // Highlight active level (1-10) & tier (S-F)
+    document.querySelectorAll('#levelsLadderGrid .tier-item').forEach(el => {
+        el.classList.toggle('active-ladder', Number(el.dataset.level) === analysis.level);
+    });
+    document.querySelectorAll('#tierLadderGrid .tier-ladder-chip').forEach(el => {
+        el.classList.toggle('active-ladder', el.dataset.tier === analysis.tier);
+    });
+
+    if (navigator.share) {
+        document.getElementById('webShareBtn').classList.remove('hidden');
+    }
+
+    document.getElementById('result').classList.remove('hidden');
+    document.getElementById('result').scrollIntoView({ behavior: 'auto' });
 }
 
 // =====================================================
-// UTILITY FUNCTIONS
+// SIMPLE SHARE CARD PNG GENERATOR (1080x1350 & 1080x1920)
+// =====================================================
+function loadProxyImage(posterPath) {
+    return new Promise(resolve => {
+        if (!posterPath) return resolve(null);
+        const img = new Image();
+        img.onload = () => resolve(img);
+        img.onerror = () => resolve(null);
+        img.src = `/api/poster?path=${encodeURIComponent(posterPath)}`;
+    });
+}
+
+async function downloadShareCard(width, height) {
+    if (!currentResult) return;
+    trackViewNote('share_card');
+
+    const { analysis, movies, orderedKey } = currentResult;
+    const canvas = document.createElement('canvas');
+    canvas.width = width;
+    canvas.height = height;
+    const ctx = canvas.getContext('2d');
+
+    ctx.fillStyle = '#14181c';
+    ctx.fillRect(0, 0, width, height);
+
+    ctx.fillStyle = '#1b2127';
+    ctx.strokeStyle = '#2d3840';
+    ctx.lineWidth = 3;
+    ctx.fillRect(40, 40, width - 80, height - 80);
+    ctx.strokeRect(40, 40, width - 80, height - 80);
+
+    ctx.fillStyle = '#99aabb';
+    ctx.font = '700 22px Inter, Arial, sans-serif';
+    ctx.fillText('TOP 4 THEORY', 84, 108);
+
+    const imgs = await Promise.all((movies || []).slice(0, 4).map(m => loadProxyImage(m.poster_path)));
+    const posterW = 210;
+    const posterH = 315;
+    const gap = 24;
+    const rowW = posterW * 4 + gap * 3;
+    const startX = Math.round((width - rowW) / 2);
+    const posterY = height > 1500 ? 220 : 160;
+
+    (movies || []).slice(0, 4).forEach((m, i) => {
+        const px = startX + i * (posterW + gap);
+        ctx.fillStyle = '#242c34';
+        ctx.fillRect(px, posterY, posterW, posterH);
+        if (imgs[i]) {
+            ctx.drawImage(imgs[i], px, posterY, posterW, posterH);
+        } else {
+            ctx.fillStyle = '#99aabb';
+            ctx.font = '600 18px Inter, Arial, sans-serif';
+            ctx.fillText(m.title, px + 10, posterY + 160, posterW - 20);
+        }
+        ctx.strokeStyle = '#2d3840';
+        ctx.lineWidth = 2;
+        ctx.strokeRect(px, posterY, posterW, posterH);
+        const itemTypes = analysis.filmRoles?.find(role => Number(role.tmdb_id) === Number(m.id))?.itemTypes || [];
+        const relevantTag = t => /Rare Drop|Legendary|Future Legendary|DLC item|Mod item|Wild Card|OP item|Versatility|Generalist|Shield|Starter Pack|Mid-Game|Tutorial|Custom-Crafted|Guilty Pleasure Shield/i.test(t);
+        const badges = [...itemTypes.filter(relevantTag), ...itemTypes.filter(t => !relevantTag(t))];
+        if (badges.length) {
+            ctx.fillStyle = 'rgba(20,24,28,0.9)';
+            const shown = badges.slice(0, 3);
+            ctx.fillRect(px, posterY + posterH - 48, posterW, 48);
+            ctx.font = '700 14px Inter, Arial, sans-serif';
+            shown.forEach((badge, tagIndex) => {
+                ctx.fillStyle = /Rare Drop|Legendary|Future Legendary/i.test(badge) ? '#f2c75c' : /DLC item/i.test(badge) ? '#40bcf4' : /Mod item/i.test(badge) ? '#c5a3ff' : '#9ad49a';
+                ctx.fillText(badge, px + 7, posterY + posterH - 34 + tagIndex * 15, posterW - 14);
+            });
+        }
+    });
+
+    const infoY = posterY + posterH + (height > 1500 ? 150 : 110);
+    ctx.fillStyle = '#e1e3e5';
+    ctx.font = '800 50px Inter, Arial, sans-serif';
+    ctx.fillText(`${analysis.levelLabel || `Level ${analysis.level}`}: ${analysis.levelTitle}`, 84, infoY);
+
+    const badgeW = 190;
+    const badgeH = 74;
+    const badgeX = width - 84 - badgeW;
+    const badgeY = infoY - 54;
+    ctx.fillStyle = '#00c030';
+    ctx.fillRect(badgeX, badgeY, badgeW, badgeH);
+    ctx.fillStyle = '#14181c';
+    ctx.font = '900 34px Inter, Arial, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText(`${analysis.tier} TIER`, badgeX + badgeW / 2, badgeY + 49);
+    ctx.textAlign = 'left';
+
+    ctx.fillStyle = '#00c030';
+    ctx.font = '700 36px Inter, Arial, sans-serif';
+    ctx.fillText((analysis.build.displayName || analysis.build.name), 84, infoY + 66, width - 168);
+
+    const story = height > 1500;
+    const rankedStats = [...analysis.stats].sort((a, b) => b.value - a.value);
+    let y = infoY + 150;
+    for (const stat of rankedStats.slice(0, story ? 6 : 3)) {
+        ctx.font = '600 26px Inter, Arial, sans-serif';
+        ctx.fillStyle = '#e1e3e5';
+        ctx.fillText(stat.label + '   ' + stat.value + '/100', 84, y);
+        ctx.fillStyle = '#34404a';
+        ctx.fillRect(84, y + 14, width - 168, 10);
+        ctx.fillStyle = '#40bcf4';
+        ctx.fillRect(84, y + 14, (width - 168) * stat.value / 100, 10);
+        y += story ? 89 : 70;
+    }
+    for (const role of (story ? analysis.filmRoles || [] : (analysis.filmRoles || []).filter(r => (r.itemTypes || []).some(type => /Rare Drop|Legendary|Future Legendary|DLC item|Mod item|Wild Card/i.test(type))))) {
+        const movie = (movies || []).find(m => Number(m.id) === Number(role.tmdb_id));
+        const rare = (role.itemTypes || []).filter(type => /Rare Drop|Legendary/i.test(type));
+        if (!movie || !rare.length) continue;
+        const line = `${rare.join(' · ')}: ${movie.title}`;
+        ctx.fillStyle = '#f2c75c';
+        ctx.font = '700 22px Inter, Arial, sans-serif';
+        ctx.fillText(line, 84, y + 18, width - 168);
+        y += story ? 48 : 42;
+    }
+    const details = [
+        ...(analysis.rareDrops || []).map(drop => `Rare Drop: ${drop.title}`),
+        ...(analysis.specialPairs || []),
+        ...(analysis.quoteSpamItems?.length ? [`Quote ability: ${analysis.quoteSpamItems.join(', ')}`] : []),
+        ...(analysis.perks || []).map(perk => `Perk: ${perk.name}`)
+    ];
+    const signature = details[0] || analysis.build.unlockedBy;
+    const threat = analysis.secretBossNote || (analysis.enemies?.length ? 'Watch out for ' + analysis.enemies[0].attack : 'No active faction counters');
+    for (const line of [...details.slice(1, story ? 6 : 2), threat].filter(Boolean)) {
+        ctx.fillStyle = '#e1e3e5';
+        ctx.font = '600 25px Inter, Arial, sans-serif';
+        ctx.fillText(line, 84, y + 18, width - 168);
+        y += 52;
+    }
+
+    const years = movies.map(m => Number(m.release_year)).filter(year => year > 1880);
+    const decades = new Set(years.map(year => Math.floor(year / 10)));
+    if (years.length === 4) {
+        ctx.fillStyle = '#99aabb';
+        ctx.font = '600 23px Inter, Arial, sans-serif';
+        const span = Math.max(...years) - Math.min(...years);
+        ctx.fillText(span ? span + ' years of cinema · ' + decades.size + (decades.size === 1 ? ' decade' : ' decades') : 'All four films released in ' + years[0], 84, y + 28);
+    }
+    ctx.fillStyle = '#678';
+    ctx.font = '600 20px Inter, Arial, sans-serif';
+    ctx.fillText('top4theory.vercel.app', 84, height - 76);
+    ctx.textAlign = 'right';
+    ctx.fillText('by ViewNote', width - 84, height - 76);
+    ctx.textAlign = 'left';
+
+    const link = document.createElement('a');
+    link.download = `top4theory-${orderedKey || 'build'}-${width}x${height}.png`;
+    link.href = canvas.toDataURL('image/png');
+    link.click();
+}
+
+// =====================================================
+// UTILITY & INIT
 // =====================================================
 function getStarDisplay(rating) {
     const fullStars = Math.floor(rating);
@@ -573,52 +764,154 @@ function hideError() {
     document.getElementById('error').classList.add('hidden');
 }
 
-// =====================================================
-// SCREENSHOT FUNCTION
-// =====================================================
-async function takeScreenshot() {
-    const shareableContent = document.getElementById('shareableContent');
-    const btn = document.querySelector('.screenshot-btn');
-    const originalText = btn.innerHTML;
-    
-    try {
-        btn.innerHTML = '⏳ Generating...';
-        btn.disabled = true;
-        
-        // Add screenshot mode class for styling
-        shareableContent.classList.add('screenshot-mode');
-        
-        // Use html2canvas to capture
-        const canvas = await html2canvas(shareableContent, {
-            backgroundColor: '#14181c',
-            scale: 2,
-            useCORS: true,
-            allowTaint: true,
-            logging: false
-        });
-        
-        // Remove screenshot mode
-        shareableContent.classList.remove('screenshot-mode');
-        
-        // Convert to image and download
-        const link = document.createElement('a');
-        link.download = 'my-top4-theory.png';
-        link.href = canvas.toDataURL('image/png');
-        link.click();
-        
-        btn.innerHTML = '✅ Saved!';
-        setTimeout(() => {
-            btn.innerHTML = originalText;
-            btn.disabled = false;
-        }, 2000);
-        
-    } catch (error) {
-        console.error('Screenshot error:', error);
-        shareableContent.classList.remove('screenshot-mode');
-        btn.innerHTML = '❌ Failed';
-        setTimeout(() => {
-            btn.innerHTML = originalText;
-            btn.disabled = false;
-        }, 2000);
+function updateKeyboardHighlight(resultsContainer) {
+    const items = resultsContainer.querySelectorAll('.search-result-item');
+    items.forEach((el, idx) => {
+        el.classList.toggle('active-item', idx === highlightedIndex);
+    });
+    if (highlightedIndex >= 0 && items[highlightedIndex]) {
+        items[highlightedIndex].scrollIntoView({ block: 'nearest' });
     }
 }
+
+document.addEventListener('DOMContentLoaded', () => {
+    if (window.__PRELOADED_RESULT__) {
+        displayResults(window.__PRELOADED_RESULT__);
+    } else {
+        loadPicksFromStorage();
+    }
+
+    document.querySelectorAll('.movie-slot').forEach(slotEl => {
+        slotEl.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                openSearch(Number(slotEl.dataset.slot));
+            }
+        });
+    });
+
+    document.getElementById('clearPicksBtn').addEventListener('click', clearAllPicks);
+
+    const movieSearchInput = document.getElementById('movieSearchInput');
+    const resultsContainer = document.getElementById('searchResults');
+
+    movieSearchInput.addEventListener('input', (e) => {
+        clearTimeout(searchTimeout);
+        const query = e.target.value.trim();
+
+        if (query.length < 2) {
+            resultsContainer.innerHTML = '';
+            searchItems = [];
+            highlightedIndex = -1;
+            return;
+        }
+
+        resultsContainer.innerHTML = '<div class="search-loading">Searching...</div>';
+
+        searchTimeout = setTimeout(async () => {
+            try {
+                const res = await fetch(`/api/search?q=${encodeURIComponent(query)}`);
+                const movies = await res.json();
+
+                if (!Array.isArray(movies) || movies.length === 0) {
+                    resultsContainer.innerHTML = '<div class="no-results">No movies found. Try a different title.</div>';
+                    searchItems = [];
+                    highlightedIndex = -1;
+                    return;
+                }
+
+                searchItems = movies.slice(0, 8);
+                highlightedIndex = 0;
+
+                resultsContainer.innerHTML = searchItems.map((movie, idx) => `
+                    <div class="search-result-item ${idx === 0 ? 'active-item' : ''}" role="option" tabindex="-1" data-idx="${idx}">
+                        <img class="result-poster" src="${movie.poster || 'https://via.placeholder.com/50x75?text=No+Poster'}" alt="${escapeHtml(movie.title)}" width="50" height="75" onerror="this.src='https://via.placeholder.com/50x75?text=No+Poster'">
+                        <div class="result-info">
+                            <div class="result-title">${escapeHtml(movie.title)}</div>
+                            <div class="result-year">${movie.year || 'Year unknown'}</div>
+                        </div>
+                    </div>
+                `).join('');
+
+                resultsContainer.querySelectorAll('.search-result-item').forEach(el => {
+                    el.addEventListener('click', () => {
+                        const idx = Number(el.dataset.idx);
+                        if (searchItems[idx]) selectMovieFromSearch(searchItems[idx]);
+                    });
+                });
+            } catch {
+                resultsContainer.innerHTML = '<div class="search-error">Search failed. Please try again.</div>';
+            }
+        }, 280);
+    });
+
+    movieSearchInput.addEventListener('keydown', (e) => {
+        if (searchItems.length === 0) return;
+        if (e.key === 'ArrowDown') {
+            e.preventDefault();
+            highlightedIndex = (highlightedIndex + 1) % searchItems.length;
+            updateKeyboardHighlight(resultsContainer);
+        } else if (e.key === 'ArrowUp') {
+            e.preventDefault();
+            highlightedIndex = (highlightedIndex - 1 + searchItems.length) % searchItems.length;
+            updateKeyboardHighlight(resultsContainer);
+        } else if (e.key === 'Enter' && highlightedIndex >= 0 && searchItems[highlightedIndex]) {
+            e.preventDefault();
+            selectMovieFromSearch(searchItems[highlightedIndex]);
+        }
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+            closeSearch();
+        }
+    });
+
+    document.getElementById('copyLinkBtn').addEventListener('click', async () => {
+        const shareUrl = currentResult?.orderedKey
+            ? `${window.location.origin}/r/${currentResult.orderedKey}`
+            : window.location.href;
+        try {
+            await navigator.clipboard.writeText(shareUrl);
+            const btn = document.getElementById('copyLinkBtn');
+            btn.textContent = 'Copied!';
+            setTimeout(() => { btn.textContent = 'Copy Link'; }, 1800);
+        } catch {
+            showError(`Share URL: ${shareUrl}`);
+        }
+    });
+
+    document.getElementById('webShareBtn').addEventListener('click', async () => {
+        if (!navigator.share || !currentResult) return;
+        const shareUrl = currentResult?.orderedKey
+            ? `${window.location.origin}/r/${currentResult.orderedKey}`
+            : window.location.href;
+        try {
+            await navigator.share({
+                title: `Top 4 Theory - Level ${currentResult.analysis.level} ${currentResult.analysis.tier} Tier`,
+                text: `${(currentResult.analysis.build.displayName || currentResult.analysis.build.name)}: ${currentResult.analysis.build.description}`,
+                url: shareUrl
+            });
+        } catch {
+            // Cancelled
+        }
+    });
+
+    document.getElementById('downloadCardBtn').addEventListener('click', () => downloadShareCard(1080, 1350));
+    document.getElementById('downloadStoryBtn').addEventListener('click', () => downloadShareCard(1080, 1920));
+
+    const tryAnother = () => {
+        document.getElementById('pickerSection').scrollIntoView({ behavior: 'auto' });
+    };
+    document.getElementById('tryAnotherBtn').addEventListener('click', tryAnother);
+    document.getElementById('stickyTryAnotherBtn').addEventListener('click', tryAnother);
+
+    const stickyBar = document.getElementById('stickyBar');
+    window.addEventListener('scroll', () => {
+        stickyBar.classList.toggle('hidden', window.scrollY < 260);
+    }, { passive: true });
+
+    document.querySelectorAll('[data-vn-placement]').forEach(el => {
+        el.addEventListener('click', () => trackViewNote(el.dataset.vnPlacement));
+    });
+});

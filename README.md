@@ -1,190 +1,88 @@
-# 🎬 Top 4 Theory
+# Top 4 Theory
 
-> Discover your Cinema Level based on your Letterboxd Top 4
+Pick your 4 favorite films and turn them into a **Level (1-10)** and **Tier (S-F)** cinema build with **6 stats**, **dynamic perks**, **rare drops**, **enemy factions**, and **Respec ideas**.
 
-A free web tool that analyzes your Letterboxd profile's Top 4 favorite films and calculates a "Cinema Level" score from 1-10, revealing what your movie taste says about you.
-
-🌐 **Live Demo:** [top4theory.vercel.app](https://top4theory.vercel.app)
-
-![Top 4 Theory Screenshot](https://img.shields.io/badge/Status-Live-brightgreen) ![License](https://img.shields.io/badge/License-MIT-blue)
+Live at [top4theory.vercel.app](https://top4theory.vercel.app) | Built by [@SiddhrajThakor](https://letterboxd.com/SiddhrajThakor/) | Creator of [ViewNote](https://viewnote.online/?utm_source=top4theory&utm_medium=readme&utm_campaign=level_system)
 
 ---
 
-## ✨ Features
+## How the System Works
 
-- **Instant Analysis** - Just enter any Letterboxd username
-- **10-Level Ranking System** - From "Casual Viewer" to "Cinema Deity"
-- **5-Factor Scoring Algorithm:**
-  - 📊 Rating Quality (TMDB scores)
-  - 🎭 Genre Diversity
-  - 💎 Rarity & Obscurity
-  - 📅 Era Diversity (classic to modern)
-  - 🎬 Cinephile Traits (auteur recognition, foreign films, etc.)
-- **Beautiful UI** - Letterboxd-inspired dark theme
-- **No Login Required** - Works with any public Letterboxd profile
-- **Shareable Results** - Show off your Cinema Level
+Top 4 Theory is built for fun and is approximate. **Level** and **Tier** are independent:
+
+- **Level (1-10)** measures *taste depth* (TMDB vote-count obscurity, canon auteur presence, era depth, international reach, long-runtime attention span, and surrealist signals, minus a mainstream/franchise penalty).
+  - `1` Fresh Spawn, `2` Rookie, `3` Regular, `4` Specialist, `5` Adept, `6` Veteran, `7` Elite, `8` Master, `9` Endgame, `10` Grandmaster (custom meta-breaker level beyond the 9 in the source system)
+  - **Full-Circle Rule**: 4 low-acclaim camp/franchise films loop to Level 9 (`Unironic Brain Rot (irony not detectable)`, Tier S).
+- **Tier (S, A, B, C, F)** measures *ranked survivability* against enemy factions (versatility across genres/decades/countries/ratings, defense, and perk synergies).
+- **6 Stats (0-100)**: Film Criticism, Film History, Happiness, Attention Span, Psychedelic Damage, Quirkiness.
+- **Item Registry & Dynamic Perks**: `data/items.json` defines item types, stat boosts, and shields; dynamic rules generate `{Director} Fanboy/Devotee`, `{Actor} Stan`, `Studio Loyalist: {Company}`, `{Collection} Loyalist`, `Auteur Trifecta`, `{Decade}s Purist`, `Epic Era Subclass`, `Server Combo`, `Rare Drop`, `Universal Beloved Classic`.
+- **Respec ideas**: Unbiased local swap suggestions computed against the stratified `data/respec_pool.json` with zero extra TMDB calls.
 
 ---
 
-## 🏆 The 10 Cinema Levels
+## Architecture & TMDB Optimization
 
-| Level | Title                   | Description                              |
-| ----- | ----------------------- | ---------------------------------------- |
-| 1     | The Casual Viewer       | You watch movies to pass the time        |
-| 2     | The Popcorn Enthusiast  | You enjoy the movie-going experience     |
-| 3     | The Avid Watcher        | You have solid taste and watch regularly |
-| 4     | The Eclectic Explorer   | You appreciate variety across genres     |
-| 5     | The Dedicated Cinephile | You dig deeper than most viewers         |
-| 6     | The Refined Curator     | Your taste is sharp and intentional      |
-| 7     | The Cinema Connoisseur  | You have excellent, well-rounded taste   |
-| 8     | The Elite Cinephile     | Your picks show deep film appreciation   |
-| 9     | The Master Curator      | You see cinema on another level          |
-| 10    | The Cinema Deity        | Your taste is legendary. Absolute peak.  |
+- **Single-Call TMDB Fetch**: `GET /movie/{id}?append_to_response=credits,keywords` for each of the 4 films in parallel (`Promise.all`, 4s `AbortController` timeout, 1 retry on `429`/`5xx` honoring `Retry-After`, keep-alive agent, gzip).
+- **Two-Layer Cache**: Framework-free in-memory LRU (`services/cache.js`) plus pluggable L2 adapter (`services/fileCacheAdapter.js` for `/tmp` file fallback or optional PostgreSQL via `config/schema.sql`). Movie details TTL 7 days, analysis TTL 24h, in-flight request deduplication.
+- **Static Canon Data**: Auteur tiers, starter-pack titles, studio/keyword lists, fitted model weights, and the Respec Lab pool ship in `data/canon.json`, `data/model.json`, and `data/respec_pool.json`.
+- **Shareable `/r/:id1-:id2-:id3-:id4` & OG Cards**: Canonical sorted TMDB IDs with server-rendered OG/Twitter tags, cached `1200x630` PNG previews (`/r/:ids/og.png` via `sharp`), same-origin `/api/poster` proxy, and client-side `1080x1350` / `1080x1920` PNG downloads.
+
+### Cloudflare Pages Setup
+
+Note: Cloudflare recommends **Workers with Static Assets** for new full-stack projects, but this repo supports **Cloudflare Pages** directly via `/functions` and `wrangler.toml`:
+
+1. **Connect Repository** in Cloudflare Pages with:
+   - Framework preset: `None`
+   - Build command: `none` (leave empty)
+   - Build output directory: `public`
+   - Root directory: `/`
+2. **Environment Variables** (Settings -> Environment variables):
+   - `TMDB_API_KEY` (Secret)
+   - `SITE_URL` (e.g. `https://top4theory.pages.dev` or your custom domain)
+3. **KV Namespace Binding**:
+   - Create a KV namespace in Cloudflare Dashboard (`wrangler kv namespace create CACHE`)
+   - Bind it in Pages Settings -> Functions -> KV namespace bindings as `CACHE`
+4. **Compatibility Flag**:
+   - Add `nodejs_compat` under Settings -> Functions -> Compatibility flags (already set in `wrangler.toml`)
+5. **Custom Domain**: Add your domain under Custom domains and update `SITE_URL` to match.
+6. **Local Cloudflare Dev**:
+   - Copy `.dev.vars.example` to `.dev.vars` and set `TMDB_API_KEY`
+   - Run `npm run dev:cf` (`wrangler pages dev public --kv CACHE`)
+
+### Differences from Vercel
+- **Runtime**: Vercel runs Node/Express (`server.js` + `routes/api.js`); Cloudflare Pages runs `/functions` on the V8 edge runtime with global `fetch` and `CACHE` KV.
+- **OG Image**: Vercel generates dynamic `1200x630` PNGs via `sharp` (`services/ogImage.js`); Cloudflare Pages serves `public/og-default.png` via Cache API (`functions/r/[ids]/og.png.js`) to stay within Worker bundle size limits.
+- **Rate Limiting**: Vercel uses in-memory sliding windows; Cloudflare Pages uses best-effort KV counters in `functions/_lib/rateLimit.js` (or Cloudflare WAF rate-limiting rules).
 
 ---
 
-## 🛠️ Tech Stack
+## Local Setup
 
-- **Backend:** Node.js, Express.js
-- **Scraping:** Cheerio
-- **Movie Data:** TMDB API
-- **Frontend:** Vanilla HTML, CSS, JavaScript
-- **Hosting:** Vercel
-- **Database:** PostgreSQL (optional caching)
-
----
-
-## 🚀 Getting Started
-
-### Prerequisites
-
-- Node.js (v16+)
-- TMDB API Key ([Get one free](https://www.themoviedb.org/settings/api))
-
-### Installation
-
-1. **Clone the repository**
-
-   ```bash
-   git clone https://github.com/siddhraj1412/top4theory.git
-   cd top4theory
-   ```
-
-2. **Install dependencies**
-
+1. Install dependencies:
    ```bash
    npm install
    ```
-
-3. **Set up environment variables**
-
-   Create a `.env` file in the root directory:
-
-   ```env
-   TMDB_API_KEY=your_tmdb_api_key_here
-   PORT=3000
+2. Copy `.env.example` to `.env` and add your `TMDB_API_KEY`:
+   ```bash
+   cp .env.example .env
    ```
-
-4. **Run the server**
-
+3. Start the server:
    ```bash
    npm start
    ```
+   Open `http://localhost:3000`.
 
-5. **Open in browser**
-   ```
-   http://localhost:3000
-   ```
+### Scripts
 
----
-
-## 📁 Project Structure
-
-```
-top4theory/
-├── server.js              # Express server entry point
-├── package.json
-├── .env                   # Environment variables (not in repo)
-├── config/
-│   ├── db.js              # Database configuration
-│   └── schema.sql         # Database schema
-├── routes/
-│   └── api.js             # API endpoints
-├── services/
-│   ├── letterboxdScraper.js   # Letterboxd profile scraper
-│   └── movieService.js        # TMDB integration & scoring algorithm
-└── public/
-    ├── index.html         # Main HTML
-    ├── style.css          # Letterboxd-inspired styling
-    └── script.js          # Frontend logic
-```
+- `node scripts/build_data_assets.js` - Builds `data/items.json`, `data/respec_pool.json`, and `dev/anchors_resolved.json` (62 anchors) via TMDB.
+- `node scripts/fit_calibration.js` - Fits Level/Tier weights and thresholds into `data/model.json`.
+- `node scripts/audit_bias.js` - Runs single-swap sensitivity, respec diversity, 5,000-build distribution, group parity, and 20x 70/30 held-out split audits.
+- `node scripts/test_suite.js` - Runs TMDB ID regression, order/permutation/Level 10 tests, dynamic perk tests, 1,000-combination audit, `/r/:ids` SSR + OG PNG tests, and em/en dash scan.
 
 ---
 
-## ⚙️ Scoring Algorithm
+## Credits
 
-The algorithm evaluates Top 4 picks across 5 equally-weighted factors (20 points each, 100 total):
-
-1. **Rating Quality (20 pts)** - Average TMDB rating of your picks
-2. **Genre Diversity (20 pts)** - Variety of genres across your Top 4
-3. **Rarity Score (20 pts)** - How obscure/underrated your picks are
-4. **Era Diversity (20 pts)** - Mix of classic and modern films
-5. **Cinephile Traits (20 pts)** - Auteur directors, foreign films, B&W, silent era
-
-**Score to Level Mapping:**
-
-- Level 1: 0-9 pts
-- Level 2: 10-19 pts
-- Level 3: 20-29 pts
-- ...
-- Level 10: 90-100 pts
-
----
-
-## 🌐 Deployment (Vercel)
-
-1. Push code to GitHub
-2. Import project to [Vercel](https://vercel.com)
-3. Add environment variable:
-   - `TMDB_API_KEY` = your API key
-4. Deploy!
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome! Feel free to:
-
-- Report bugs
-- Suggest new features
-- Submit pull requests
-
----
-
-## 📜 License
-
-This project is open source under the [MIT License](LICENSE).
-
----
-
-## 🙏 Acknowledgments
-
-- [Letterboxd](https://letterboxd.com) - The social network for film lovers
-- [TMDB](https://www.themoviedb.org) - Movie database API
-- Inspired by the Letterboxd community's love for Top 4s
-
----
-
-## 📬 Contact
-
-**Creator:** [@SiddhrajThakor](https://letterboxd.com/SiddhrajThakor/)
-
-Got feedback? [Send it here](https://forms.gle/2arhuQwDaCs94Rn59)
-
-Like the project? [Buy me a coffee ☕](https://buymeacoffee.com/siddhrajthakor)
-
----
-
-<p align="center">
-  Made with ❤️ for film lovers everywhere
-</p>
+- Level system inspired by [JangoDisc's Letterboxd Top 4 videos](https://www.youtube.com/@JangoDisc). Not affiliated.
+- Film metadata & posters from [TMDB](https://www.themoviedb.org/).
+- Built by [@SiddhrajThakor](https://letterboxd.com/SiddhrajThakor/) | [ViewNote](https://viewnote.online/?utm_source=top4theory&utm_medium=readme&utm_campaign=level_system).

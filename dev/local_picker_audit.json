@@ -1,0 +1,1782 @@
+[
+  {
+    "person": 1,
+    "films": [
+      "How to Train Your Dragon",
+      "How to Train Your Dragon 2",
+      "How to Train Your Dragon: The Hidden World",
+      "Almost Famous"
+    ],
+    "expected": {
+      "level": 1,
+      "tier": "F",
+      "build": "Tutorial"
+    },
+    "actual": {
+      "level": 1,
+      "tier": "F",
+      "build": "Tutorial"
+    },
+    "match": true,
+    "perks": [
+      "Dean DeBlois Devotee",
+      "Jay Baruchel Stan",
+      "Gerard Butler Stan",
+      "Craig Ferguson Stan",
+      "America Ferrera Stan",
+      "Cate Blanchett Stan",
+      "How to Train Your Dragon Loyalist"
+    ],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": [
+      "Basic Attack",
+      "Recency Bias Attack",
+      "Sub-Only Attack",
+      "Meme Check"
+    ]
+  },
+  {
+    "person": 2,
+    "films": [
+      "Goodfellas",
+      "Coming to America",
+      "Gladiator",
+      "The Godfather Part II"
+    ],
+    "expected": {
+      "level": 1,
+      "tier": "B",
+      "build": "Film Bro"
+    },
+    "actual": {
+      "level": 1,
+      "tier": "B",
+      "build": "Film Bro"
+    },
+    "match": true,
+    "perks": [
+      "Robert De Niro Stan",
+      "Epic Era Subclass"
+    ],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": [
+      "Basic Attack",
+      "Toxic Attack"
+    ]
+  },
+  {
+    "person": 3,
+    "films": [
+      "The Odyssey (2026)",
+      "The Wild Robot",
+      "Avengers: Infinity War",
+      "Avatar"
+    ],
+    "expected": {
+      "level": 2,
+      "tier": "C",
+      "build": "Recency Bias"
+    },
+    "actual": {
+      "level": 2,
+      "tier": "C",
+      "build": "Recency Bias"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": [
+      "Basic Attack",
+      "Recency Bias Attack",
+      "Not Enough Explosions For You"
+    ]
+  },
+  {
+    "person": 4,
+    "films": [
+      "Sinners (2025)",
+      "Catch Me If You Can",
+      "Fantastic Mr. Fox",
+      "Ratatouille"
+    ],
+    "expected": {
+      "level": 2,
+      "tier": "C",
+      "build": "Quirky"
+    },
+    "actual": {
+      "level": 2,
+      "tier": "C",
+      "build": "Quirky"
+    },
+    "match": true,
+    "perks": [
+      "Quirky Unlock"
+    ],
+    "rareDrops": [],
+    "specials": [
+      "Sinners: Music Appreciation boost (2025 DLC).",
+      "Wes Anderson + Pixar unlocks Quirky."
+    ],
+    "enemies": [
+      "Basic Attack",
+      "Recency Bias Attack",
+      "Sub-Only Attack"
+    ]
+  },
+  {
+    "person": 5,
+    "films": [
+      "The Shawshank Redemption",
+      "The Matrix",
+      "Saving Private Ryan",
+      "Star Wars"
+    ],
+    "expected": {
+      "level": 2,
+      "tier": "B",
+      "build": "Casual"
+    },
+    "actual": {
+      "level": 2,
+      "tier": "B",
+      "build": "Casual"
+    },
+    "match": true,
+    "perks": [
+      "Epic Era Subclass",
+      "Universal Beloved Classic"
+    ],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": [
+      "Basic Attack"
+    ]
+  },
+  {
+    "person": 6,
+    "films": [
+      "Fight Club",
+      "Marty Supreme",
+      "Superman (2025)",
+      "Everything Everywhere All at Once"
+    ],
+    "expected": {
+      "level": 3,
+      "tier": "C",
+      "build": "Red Flag"
+    },
+    "actual": {
+      "level": 3,
+      "tier": "C",
+      "build": "Red Flag"
+    },
+    "match": true,
+    "perks": [
+      "Epic Era Subclass"
+    ],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": [
+      "Basic Attack",
+      "Recency Bias Attack",
+      "Toxic Attack"
+    ]
+  },
+  {
+    "person": 7,
+    "films": [
+      "Sinners (2025)",
+      "Nosferatu (2024)",
+      "Spider-Man: Into the Spider-Verse",
+      "Spider-Man: Across the Spider-Verse"
+    ],
+    "expected": {
+      "level": 3,
+      "tier": "C",
+      "build": "Recency Bias"
+    },
+    "actual": {
+      "level": 3,
+      "tier": "C",
+      "build": "Recency Bias"
+    },
+    "match": true,
+    "perks": [
+      "Hailee Steinfeld Stan",
+      "Shameik Moore Stan",
+      "Brian Tyree Henry Stan",
+      "Spider-Man: Spider-Verse Loyalist"
+    ],
+    "rareDrops": [],
+    "specials": [
+      "Sinners: Music Appreciation boost (2025 DLC)."
+    ],
+    "enemies": [
+      "Basic Attack",
+      "Recency Bias Attack",
+      "Sub-Only Attack",
+      "Not Enough Explosions For You",
+      "Arrogant and Self-Centered Attack"
+    ]
+  },
+  {
+    "person": 8,
+    "films": [
+      "The Wolf of Wall Street",
+      "Gladiator",
+      "Troy",
+      "Home Alone"
+    ],
+    "expected": {
+      "level": 3,
+      "tier": "B",
+      "build": "Film Bro / Swords & Sandals Bro"
+    },
+    "actual": {
+      "level": 3,
+      "tier": "B",
+      "build": "Film Bro / Swords & Sandals Bro"
+    },
+    "match": true,
+    "perks": [
+      "Epic Era Subclass: Maximus Mentality"
+    ],
+    "rareDrops": [],
+    "specials": [
+      "Swords and Sandals Bro: Gladiator + Troy unlock Maximus Mentality and the Achilles move set."
+    ],
+    "enemies": [
+      "Basic Attack",
+      "Toxic Attack"
+    ]
+  },
+  {
+    "person": 9,
+    "films": [
+      "Star Wars",
+      "The Godfather",
+      "Jaws",
+      "Schindler's List"
+    ],
+    "expected": {
+      "level": 3,
+      "tier": "B",
+      "build": "Casual"
+    },
+    "actual": {
+      "level": 3,
+      "tier": "B",
+      "build": "Casual"
+    },
+    "match": true,
+    "perks": [
+      "Steven Spielberg Fanboy",
+      "Universal Beloved Classic"
+    ],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": [
+      "Basic Attack"
+    ]
+  },
+  {
+    "person": 10,
+    "films": [
+      "The Godfather",
+      "The Godfather Part II",
+      "The Shawshank Redemption",
+      "Citizen Kane"
+    ],
+    "expected": {
+      "level": 3,
+      "tier": "B",
+      "build": "IMDb Starter Pack"
+    },
+    "actual": {
+      "level": 3,
+      "tier": "B",
+      "build": "IMDb Starter Pack"
+    },
+    "match": true,
+    "perks": [
+      "Francis Ford Coppola Fanboy",
+      "Al Pacino Stan",
+      "Robert Duvall Stan",
+      "The Godfather Loyalist",
+      "IMDb Wild Card",
+      "Universal Beloved Classic"
+    ],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": [
+      "Basic Attack"
+    ]
+  },
+  {
+    "person": 11,
+    "films": [
+      "The Social Network",
+      "Oppenheimer",
+      "The Prestige",
+      "Seven Samurai"
+    ],
+    "expected": {
+      "level": 4,
+      "tier": "B",
+      "build": "Biopic Merchant"
+    },
+    "actual": {
+      "level": 4,
+      "tier": "B",
+      "build": "Biopic Merchant"
+    },
+    "match": true,
+    "perks": [
+      "Christopher Nolan Fanboy",
+      "Server Combo: Tech Bro and History Nerd",
+      "Epic Era Subclass"
+    ],
+    "rareDrops": [],
+    "specials": [
+      "Oppenheimer + The Prestige: Nolan Fanboy perks.",
+      "Mark Zuckerberg / J. Robert Oppenheimer Combo."
+    ],
+    "enemies": [
+      "Basic Attack"
+    ]
+  },
+  {
+    "person": 12,
+    "films": [
+      "Freaky Friday (2003)",
+      "Before I Fall",
+      "School of Rock",
+      "Mrs. Doubtfire"
+    ],
+    "expected": {
+      "level": 4,
+      "tier": "B",
+      "build": "Comfort Watch"
+    },
+    "actual": {
+      "level": 4,
+      "tier": "B",
+      "build": "Comfort Watch"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [
+      "Before I Fall"
+    ],
+    "specials": [
+      "School of Rock: Rock Appreciation and Theory."
+    ],
+    "enemies": [
+      "Arrogant and Self-Centered Attack"
+    ]
+  },
+  {
+    "person": 13,
+    "films": [
+      "Blade Runner 2049",
+      "The Dark Knight",
+      "The Lord of the Rings: The Return of the King",
+      "Pulp Fiction"
+    ],
+    "expected": {
+      "level": 4,
+      "tier": "B",
+      "build": "Blockbuster Connoisseur"
+    },
+    "actual": {
+      "level": 4,
+      "tier": "B",
+      "build": "Blockbuster Connoisseur"
+    },
+    "match": true,
+    "perks": [
+      "Film Bro Trifecta"
+    ],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": [
+      "Basic Attack",
+      "Toxic Attack"
+    ]
+  },
+  {
+    "person": 14,
+    "films": [
+      "Princess Mononoke",
+      "Shrek 2",
+      "Sinners (2025)",
+      "Gladiator"
+    ],
+    "expected": {
+      "level": 4,
+      "tier": "A",
+      "build": "Fantasy Enthusiast"
+    },
+    "actual": {
+      "level": 4,
+      "tier": "A",
+      "build": "Fantasy Enthusiast"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [],
+    "specials": [
+      "Sinners: Music Appreciation boost (2025 DLC)."
+    ],
+    "enemies": [
+      "Basic Attack"
+    ]
+  },
+  {
+    "person": 15,
+    "films": [
+      "Rushmore",
+      "Valley Girl (1983)",
+      "Blades of Glory",
+      "Sixteen Candles"
+    ],
+    "expected": {
+      "level": 4,
+      "tier": "B",
+      "build": "Comedy Connoisseur"
+    },
+    "actual": {
+      "level": 4,
+      "tier": "B",
+      "build": "Comedy Connoisseur"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": []
+  },
+  {
+    "person": 16,
+    "films": [
+      "Star Wars",
+      "Star Trek II: The Wrath of Khan",
+      "Back to the Future",
+      "The Wizard of Oz"
+    ],
+    "expected": {
+      "level": 4,
+      "tier": "C",
+      "build": "Nerd"
+    },
+    "actual": {
+      "level": 4,
+      "tier": "C",
+      "build": "Nerd"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": [
+      "Basic Attack"
+    ]
+  },
+  {
+    "person": 17,
+    "films": [
+      "The Incredibles",
+      "Fantastic Mr. Fox",
+      "Robin Hood (1973)",
+      "Willy Wonka & the Chocolate Factory"
+    ],
+    "expected": {
+      "level": 4,
+      "tier": "B",
+      "build": "Animation Enthusiast"
+    },
+    "actual": {
+      "level": 4,
+      "tier": "B",
+      "build": "Animation Enthusiast"
+    },
+    "match": true,
+    "perks": [
+      "Quirky Unlock"
+    ],
+    "rareDrops": [],
+    "specials": [
+      "Wes Anderson + Pixar unlocks Quirky."
+    ],
+    "enemies": [
+      "Sub-Only Attack"
+    ]
+  },
+  {
+    "person": 18,
+    "films": [
+      "Labyrinth",
+      "The NeverEnding Story",
+      "The Princess Bride",
+      "It's a Wonderful Life"
+    ],
+    "expected": {
+      "level": 4,
+      "tier": "C",
+      "build": "80s Fantasy Enthusiast"
+    },
+    "actual": {
+      "level": 4,
+      "tier": "C",
+      "build": "80s Fantasy Enthusiast"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": []
+  },
+  {
+    "person": 19,
+    "films": [
+      "Rudy",
+      "Bull Durham",
+      "Mrs. Doubtfire",
+      "Armageddon"
+    ],
+    "expected": {
+      "level": 4,
+      "tier": "C",
+      "build": "Jock"
+    },
+    "actual": {
+      "level": 4,
+      "tier": "C",
+      "build": "Jock"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [],
+    "specials": [
+      "Rudy + Bull Durham defend against the Theater Kid Attack."
+    ],
+    "enemies": [
+      "Trivia Check"
+    ]
+  },
+  {
+    "person": 20,
+    "films": [
+      "Donnie Darko",
+      "Jennifer's Body",
+      "The Perks of Being a Wallflower",
+      "The Shining"
+    ],
+    "expected": {
+      "level": 5,
+      "tier": "B",
+      "build": "Millennial Nostalgia"
+    },
+    "actual": {
+      "level": 5,
+      "tier": "B",
+      "build": "Millennial Nostalgia"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": [
+      "Basic Attack",
+      "Toxic Attack"
+    ]
+  },
+  {
+    "person": 21,
+    "films": [
+      "Total Recall (1990)",
+      "Challengers",
+      "Glengarry Glen Ross",
+      "Dawn of the Planet of the Apes"
+    ],
+    "expected": {
+      "level": 5,
+      "tier": "C",
+      "build": "Advanced Casual"
+    },
+    "actual": {
+      "level": 5,
+      "tier": "C",
+      "build": "Advanced Casual"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": []
+  },
+  {
+    "person": 22,
+    "films": [
+      "Clerks",
+      "Return of the Jedi",
+      "Looney Tunes: Back in Action",
+      "Fanboys"
+    ],
+    "expected": {
+      "level": 5,
+      "tier": "C",
+      "build": "Star Wars Fanboy"
+    },
+    "actual": {
+      "level": 5,
+      "tier": "C",
+      "build": "Star Wars Fanboy"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": [
+      "Basic Attack",
+      "Canon War"
+    ]
+  },
+  {
+    "person": 23,
+    "films": [
+      "The Matrix",
+      "Fear and Loathing in Las Vegas",
+      "The NeverEnding Story",
+      "The Good, the Bad and the Ugly"
+    ],
+    "expected": {
+      "level": 5,
+      "tier": "A",
+      "build": "Psychedelic Nerd"
+    },
+    "actual": {
+      "level": 5,
+      "tier": "A",
+      "build": "Psychedelic Nerd"
+    },
+    "match": true,
+    "perks": [
+      "Universal Beloved Classic"
+    ],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": [
+      "Basic Attack"
+    ]
+  },
+  {
+    "person": 24,
+    "films": [
+      "The Shawshank Redemption",
+      "Forrest Gump",
+      "Vertigo",
+      "St. Elmo's Fire"
+    ],
+    "expected": {
+      "level": 5,
+      "tier": "A",
+      "build": "Modded IMDb Starter Pack"
+    },
+    "actual": {
+      "level": 5,
+      "tier": "A",
+      "build": "Modded IMDb Starter Pack"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [],
+    "specials": [
+      "BFI Sight & Sound Mod: Vertigo modifies the IMDb starter pack."
+    ],
+    "enemies": [
+      "Basic Attack"
+    ]
+  },
+  {
+    "person": 25,
+    "films": [
+      "Girls Just Want to Have Fun",
+      "The Princess Bride",
+      "Zoolander",
+      "Romy and Michele's High School Reunion"
+    ],
+    "expected": {
+      "level": 5,
+      "tier": "B",
+      "build": "Guilty Pleasure"
+    },
+    "actual": {
+      "level": 5,
+      "tier": "B",
+      "build": "Guilty Pleasure"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": [
+      "Basic Attack"
+    ]
+  },
+  {
+    "person": 26,
+    "films": [
+      "Gone Girl",
+      "Lady Bird",
+      "The Worst Person in the World",
+      "Twilight"
+    ],
+    "expected": {
+      "level": 5,
+      "tier": "B",
+      "build": "Zoomer"
+    },
+    "actual": {
+      "level": 5,
+      "tier": "B",
+      "build": "Zoomer"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": [
+      "Recency Bias Attack"
+    ]
+  },
+  {
+    "person": 27,
+    "films": [
+      "Almost Famous",
+      "Forrest Gump",
+      "Hook",
+      "Interview with the Vampire"
+    ],
+    "expected": {
+      "level": 5,
+      "tier": "A",
+      "build": "Boomer Nostalgia"
+    },
+    "actual": {
+      "level": 5,
+      "tier": "A",
+      "build": "Boomer Nostalgia"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [],
+    "specials": [
+      "Forrest Gump + Interview with the Vampire: Boomer Nostalgia and Fantasy."
+    ],
+    "enemies": []
+  },
+  {
+    "person": 28,
+    "films": [
+      "Pulp Fiction",
+      "The Birdcage",
+      "The Deer Hunter",
+      "Princess Mononoke"
+    ],
+    "expected": {
+      "level": 5,
+      "tier": "A",
+      "build": "Cinephile"
+    },
+    "actual": {
+      "level": 5,
+      "tier": "A",
+      "build": "Cinephile"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": [
+      "Basic Attack"
+    ]
+  },
+  {
+    "person": 29,
+    "films": [
+      "Rosemary's Baby",
+      "Boogie Nights",
+      "The Shining",
+      "Pulp Fiction"
+    ],
+    "expected": {
+      "level": 5,
+      "tier": "A",
+      "build": "Edgelord Cinephile Hybrid"
+    },
+    "actual": {
+      "level": 5,
+      "tier": "A",
+      "build": "Edgelord Cinephile Hybrid"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": [
+      "Basic Attack",
+      "Pretentious Attack"
+    ]
+  },
+  {
+    "person": 30,
+    "films": [
+      "La Haine",
+      "Barry Lyndon",
+      "The Passion of Joan of Arc",
+      "Paris, Texas"
+    ],
+    "expected": {
+      "level": 5,
+      "tier": "C",
+      "build": "Art Connoisseur"
+    },
+    "actual": {
+      "level": 5,
+      "tier": "C",
+      "build": "Art Connoisseur"
+    },
+    "match": true,
+    "perks": [
+      "Epic Era Subclass",
+      "Universal Beloved Classic"
+    ],
+    "rareDrops": [
+      "The Passion of Joan of Arc"
+    ],
+    "specials": [],
+    "enemies": []
+  },
+  {
+    "person": 31,
+    "films": [
+      "Star Wars",
+      "All That Jazz",
+      "Excalibur",
+      "Blue Velvet"
+    ],
+    "expected": {
+      "level": 5,
+      "tier": "S",
+      "build": "Arthouse Nerd Hybrid"
+    },
+    "actual": {
+      "level": 5,
+      "tier": "S",
+      "build": "Arthouse Nerd Hybrid"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": [
+      "Pretentious Attack"
+    ]
+  },
+  {
+    "person": 32,
+    "films": [
+      "The Godfather",
+      "Paris, Texas",
+      "3 Women",
+      "Persona"
+    ],
+    "expected": {
+      "level": 5,
+      "tier": "S",
+      "build": "Psychedelic Film Bro"
+    },
+    "actual": {
+      "level": 5,
+      "tier": "S",
+      "build": "Psychedelic Film Bro"
+    },
+    "match": true,
+    "perks": [
+      "Universal Beloved Classic"
+    ],
+    "rareDrops": [],
+    "specials": [
+      "3 Women + Persona: dual psychedelic pair"
+    ],
+    "enemies": []
+  },
+  {
+    "person": 33,
+    "films": [
+      "Perfect Blue",
+      "Mulholland Drive",
+      "Requiem for a Dream",
+      "The Lord of the Rings: The Return of the King"
+    ],
+    "expected": {
+      "level": 6,
+      "tier": "A",
+      "build": "Psychedelic"
+    },
+    "actual": {
+      "level": 6,
+      "tier": "A",
+      "build": "Psychedelic"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": []
+  },
+  {
+    "person": 34,
+    "films": [
+      "Bram Stoker's Dracula",
+      "The Crow",
+      "The Rocky Horror Picture Show",
+      "Scarface"
+    ],
+    "expected": {
+      "level": 6,
+      "tier": "A",
+      "build": "Gothic Frat"
+    },
+    "actual": {
+      "level": 6,
+      "tier": "A",
+      "build": "Gothic Frat"
+    },
+    "match": true,
+    "perks": [
+      "Level 2 Frat Bro Perks"
+    ],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": [
+      "Basic Attack",
+      "Toxic Attack"
+    ]
+  },
+  {
+    "person": 35,
+    "films": [
+      "Police Academy",
+      "Police Academy 2",
+      "Police Academy 3",
+      "Police Academy 4"
+    ],
+    "expected": {
+      "level": 6,
+      "tier": "F",
+      "build": "Single Franchise"
+    },
+    "actual": {
+      "level": 6,
+      "tier": "F",
+      "build": "Single Franchise"
+    },
+    "match": true,
+    "perks": [
+      "Jerry Paris Fanboy",
+      "Steve Guttenberg Stan",
+      "Bubba Smith Stan",
+      "David Graf Stan",
+      "Michael Winslow Stan",
+      "Police Academy Loyalist"
+    ],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": [
+      "Basic Attack",
+      "Meme Check"
+    ]
+  },
+  {
+    "person": 36,
+    "films": [
+      "E.T. the Extra-Terrestrial",
+      "Indiana Jones and the Last Crusade",
+      "Mulholland Drive",
+      "Eyes Wide Shut"
+    ],
+    "expected": {
+      "level": 6,
+      "tier": "S",
+      "build": "Legendary Directors"
+    },
+    "actual": {
+      "level": 6,
+      "tier": "S",
+      "build": "Legendary Directors"
+    },
+    "match": true,
+    "perks": [
+      "Steven Spielberg Fanboy",
+      "Universal Beloved Classic"
+    ],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": []
+  },
+  {
+    "person": 37,
+    "films": [
+      "The Big Lebowski",
+      "Clueless",
+      "Terminator 2: Judgment Day",
+      "The Last Detail"
+    ],
+    "expected": {
+      "level": 6,
+      "tier": "B",
+      "build": "Comedy Connoisseur"
+    },
+    "actual": {
+      "level": 6,
+      "tier": "B",
+      "build": "Comedy Connoisseur"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [
+      "The Last Detail"
+    ],
+    "specials": [
+      "The Big Lebowski + Clueless: 90s comedy combo"
+    ],
+    "enemies": []
+  },
+  {
+    "person": 38,
+    "films": [
+      "Akira",
+      "Bad Boys",
+      "Rounders",
+      "Devil in a Blue Dress"
+    ],
+    "expected": {
+      "level": 6,
+      "tier": "B",
+      "build": "Action Connoisseur"
+    },
+    "actual": {
+      "level": 6,
+      "tier": "B",
+      "build": "Action Connoisseur"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [],
+    "specials": [
+      "Akira + Rounders: counters Not Enough Explosions For You"
+    ],
+    "enemies": [
+      "Pretentious Attack"
+    ]
+  },
+  {
+    "person": 39,
+    "films": [
+      "Blended",
+      "Saltburn",
+      "Suddenly, Last Summer",
+      "The NeverEnding Story"
+    ],
+    "expected": {
+      "level": 6,
+      "tier": "A",
+      "build": "Guilty Pleasure"
+    },
+    "actual": {
+      "level": 6,
+      "tier": "A",
+      "build": "Guilty Pleasure"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [
+      "Suddenly, Last Summer"
+    ],
+    "specials": [],
+    "enemies": [
+      "Pretentious Attack"
+    ]
+  },
+  {
+    "person": 40,
+    "films": [
+      "An American Werewolf in London",
+      "Phantom Thread",
+      "Quadrophenia",
+      "Indiana Jones and the Last Crusade"
+    ],
+    "expected": {
+      "level": 6,
+      "tier": "A",
+      "build": "Film School"
+    },
+    "actual": {
+      "level": 6,
+      "tier": "A",
+      "build": "Film School"
+    },
+    "match": true,
+    "perks": [
+      "Universal Beloved Classic"
+    ],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": [
+      "Basic Attack"
+    ]
+  },
+  {
+    "person": 41,
+    "films": [
+      "Eternal Sunshine of the Spotless Mind",
+      "When Harry Met Sally",
+      "Dekalog",
+      "Flubber"
+    ],
+    "expected": {
+      "level": 6,
+      "tier": "A",
+      "build": "Quirky"
+    },
+    "actual": {
+      "level": 6,
+      "tier": "A",
+      "build": "Quirky"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [],
+    "specials": [
+      "Dekalog + Flubber: high-contrast quirky combo"
+    ],
+    "enemies": []
+  },
+  {
+    "person": 42,
+    "films": [
+      "Lincoln",
+      "Casablanca",
+      "Chinatown",
+      "House (1977)"
+    ],
+    "expected": {
+      "level": 7,
+      "tier": "A",
+      "build": "Dad / Cinephile Dad"
+    },
+    "actual": {
+      "level": 7,
+      "tier": "A",
+      "build": "Dad / Cinephile Dad"
+    },
+    "match": true,
+    "perks": [
+      "Epic Era Subclass",
+      "Pipeline Respec"
+    ],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": [
+      "Pretentious Attack",
+      "Idiot Attack"
+    ]
+  },
+  {
+    "person": 43,
+    "films": [
+      "The Holy Mountain",
+      "Love Exposure",
+      "The Tree of Life",
+      "Wedding Crashers"
+    ],
+    "expected": {
+      "level": 7,
+      "tier": "S",
+      "build": "Enlightened"
+    },
+    "actual": {
+      "level": 7,
+      "tier": "S",
+      "build": "Enlightened"
+    },
+    "match": true,
+    "perks": [
+      "Enlightenment"
+    ],
+    "rareDrops": [
+      "Love Exposure"
+    ],
+    "specials": [
+      "The Tree of Life: max Cinematography."
+    ],
+    "enemies": []
+  },
+  {
+    "person": 44,
+    "films": [
+      "East of Eden",
+      "Rebel Without a Cause",
+      "A Place in the Sun",
+      "The Wild One"
+    ],
+    "expected": {
+      "level": 7,
+      "tier": "C",
+      "build": "Old Head / 1950s Purist"
+    },
+    "actual": {
+      "level": 7,
+      "tier": "C",
+      "build": "Old Head / 1950s Purist"
+    },
+    "match": true,
+    "perks": [
+      "James Dean Stan"
+    ],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": [
+      "Pretentious Attack",
+      "Boomer Attack",
+      "Arrogant and Self-Centered Attack"
+    ]
+  },
+  {
+    "person": 45,
+    "films": [
+      "2001: A Space Odyssey",
+      "Vertigo",
+      "Taxi Driver",
+      "The Big Lebowski"
+    ],
+    "expected": {
+      "level": 7,
+      "tier": "A",
+      "build": "Cinephile"
+    },
+    "actual": {
+      "level": 7,
+      "tier": "A",
+      "build": "Cinephile"
+    },
+    "match": true,
+    "perks": [
+      "Pipeline Respec"
+    ],
+    "rareDrops": [],
+    "specials": [
+      "BFI Sight & Sound Mod: Vertigo modifies the IMDb starter pack."
+    ],
+    "enemies": [
+      "Basic Attack"
+    ]
+  },
+  {
+    "person": 46,
+    "films": [
+      "Casablanca",
+      "The Wizard of Oz",
+      "Home Alone",
+      "The Dreamers"
+    ],
+    "expected": {
+      "level": 7,
+      "tier": "A",
+      "build": "Old Head"
+    },
+    "actual": {
+      "level": 7,
+      "tier": "A",
+      "build": "Old Head"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": []
+  },
+  {
+    "person": 47,
+    "films": [
+      "The Seventh Seal",
+      "Andrei Rublev",
+      "Mishima: A Life in Four Chapters",
+      "Mean Girls"
+    ],
+    "expected": {
+      "level": 8,
+      "tier": "S",
+      "build": "Cinephile"
+    },
+    "actual": {
+      "level": 8,
+      "tier": "S",
+      "build": "Cinephile"
+    },
+    "match": true,
+    "perks": [
+      "Guilty Pleasure Shield",
+      "Enlightenment",
+      "Pipeline Respec"
+    ],
+    "rareDrops": [
+      "Andrei Rublev",
+      "Mishima: A Life in Four Chapters"
+    ],
+    "specials": [],
+    "enemies": []
+  },
+  {
+    "person": 48,
+    "films": [
+      "Barry Lyndon",
+      "Scenes from a Marriage",
+      "A Woman Under the Influence",
+      "Serial Mom"
+    ],
+    "expected": {
+      "level": 8,
+      "tier": "S",
+      "build": "Cinephile"
+    },
+    "actual": {
+      "level": 8,
+      "tier": "S",
+      "build": "Cinephile"
+    },
+    "match": true,
+    "perks": [
+      "Guilty Pleasure Shield",
+      "Pipeline Respec"
+    ],
+    "rareDrops": [
+      "Scenes from a Marriage",
+      "A Woman Under the Influence"
+    ],
+    "specials": [],
+    "enemies": []
+  },
+  {
+    "person": 49,
+    "films": [
+      "Sunset Boulevard",
+      "Psycho",
+      "Back to the Future",
+      "The Talented Mr. Ripley"
+    ],
+    "expected": {
+      "level": 8,
+      "tier": "A",
+      "build": "Film Connoisseur"
+    },
+    "actual": {
+      "level": 8,
+      "tier": "A",
+      "build": "Film Connoisseur"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [
+      "The Talented Mr. Ripley"
+    ],
+    "specials": [],
+    "enemies": [
+      "Basic Attack"
+    ]
+  },
+  {
+    "person": 50,
+    "films": [
+      "Wicked (2024)",
+      "Nashville",
+      "The Grand Budapest Hotel",
+      "2001: A Space Odyssey"
+    ],
+    "expected": {
+      "level": 8,
+      "tier": "A",
+      "build": "Jeff Goldblum"
+    },
+    "actual": {
+      "level": 8,
+      "tier": "A",
+      "build": "Jeff Goldblum"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": [
+      "Basic Attack",
+      "Pretentious Attack"
+    ]
+  },
+  {
+    "person": 51,
+    "films": [
+      "The Shining",
+      "Get Out",
+      "Steel Magnolias",
+      "The Graduate"
+    ],
+    "expected": {
+      "level": 8,
+      "tier": "S",
+      "build": "Horror Connoisseur / Romance Enthusiast Hybrid"
+    },
+    "actual": {
+      "level": 8,
+      "tier": "S",
+      "build": "Horror Connoisseur / Romance Enthusiast Hybrid"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [],
+    "specials": [
+      "Steel Magnolias + The Shining + Get Out: horror and romance combo"
+    ],
+    "enemies": [
+      "Basic Attack",
+      "Pretentious Attack"
+    ]
+  },
+  {
+    "person": 52,
+    "films": [
+      "Cinema Paradiso",
+      "In the Mood for Love",
+      "Red Sorghum",
+      "The Godfather"
+    ],
+    "expected": {
+      "level": 9,
+      "tier": "S",
+      "build": "Cinephile"
+    },
+    "actual": {
+      "level": 9,
+      "tier": "S",
+      "build": "Cinephile"
+    },
+    "match": true,
+    "perks": [
+      "Universal Beloved Classic",
+      "Pipeline Respec"
+    ],
+    "rareDrops": [
+      "Red Sorghum"
+    ],
+    "specials": [],
+    "enemies": []
+  },
+  {
+    "person": 53,
+    "films": [
+      "The Good, the Bad and the Ugly",
+      "Taxi Driver",
+      "Blow Out",
+      "Rio Bravo"
+    ],
+    "expected": {
+      "level": 9,
+      "tier": "B",
+      "build": "Film Bro"
+    },
+    "actual": {
+      "level": 9,
+      "tier": "B",
+      "build": "Film Bro"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": [
+      "Pretentious Attack"
+    ]
+  },
+  {
+    "person": 54,
+    "films": [
+      "Sharknado",
+      "Sharknado 2: The Second One",
+      "Sharknado 3: Oh Hell No!",
+      "Morbius"
+    ],
+    "expected": {
+      "level": 9,
+      "tier": "S",
+      "build": "Unironic Brain Rot"
+    },
+    "actual": {
+      "level": 9,
+      "tier": "S",
+      "build": "Unironic Brain Rot"
+    },
+    "match": true,
+    "perks": [
+      "Anthony C. Ferrante Devotee",
+      "Ian Ziering Stan",
+      "Tara Reid Stan",
+      "Cassie Scerbo Stan",
+      "Sharknado Loyalist"
+    ],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": []
+  },
+  {
+    "person": 55,
+    "films": [
+      "Shrek",
+      "Shrek 2",
+      "Shrek the Third",
+      "Shrek Forever After"
+    ],
+    "expected": {
+      "level": 9,
+      "tier": "C",
+      "build": "Shrek Supremacist"
+    },
+    "actual": {
+      "level": 9,
+      "tier": "C",
+      "build": "Shrek Supremacist"
+    },
+    "match": true,
+    "perks": [
+      "Andrew Adamson Fanboy",
+      "Mike Myers Stan",
+      "Eddie Murphy Stan",
+      "Cameron Diaz Stan",
+      "Julie Andrews Stan",
+      "Antonio Banderas Stan",
+      "Shrek Loyalist"
+    ],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": [
+      "Basic Attack",
+      "Recency Bias Attack",
+      "Sub-Only Attack",
+      "Meme Check"
+    ]
+  },
+  {
+    "person": 56,
+    "films": [
+      "Interstellar",
+      "Inception",
+      "Star Wars: Episode III - Revenge of the Sith",
+      "The Simpsons Movie"
+    ],
+    "expected": {
+      "level": null,
+      "tier": "C",
+      "build": "Christopher Nolan Fanboy"
+    },
+    "actual": {
+      "level": 9,
+      "tier": "C",
+      "build": "Christopher Nolan Fanboy"
+    },
+    "match": true,
+    "perks": [
+      "Christopher Nolan Fanboy",
+      "Prequel Apologist"
+    ],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": [
+      "Basic Attack",
+      "Prequel Backlash / Noob Attack"
+    ]
+  },
+  {
+    "person": 57,
+    "films": [
+      "The Cabinet of Dr. Caligari",
+      "Fast & Furious 6",
+      "The Searchers",
+      "I Saw the TV Glow"
+    ],
+    "expected": {
+      "level": null,
+      "tier": "A",
+      "build": "Jack-of-All-Trades Hybrid"
+    },
+    "actual": {
+      "level": 5,
+      "tier": "A",
+      "build": "Jack-of-All-Trades Hybrid"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": [
+      "Pretentious Attack"
+    ]
+  },
+  {
+    "person": 58,
+    "films": [
+      "The Babadook",
+      "We Need to Talk About Kevin",
+      "I Origins",
+      "Drive"
+    ],
+    "expected": {
+      "level": null,
+      "tier": "B",
+      "build": "Edgelord"
+    },
+    "actual": {
+      "level": 4,
+      "tier": "B",
+      "build": "Edgelord"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [
+      "We Need to Talk About Kevin"
+    ],
+    "specials": [
+      "The Babadook is the starting item for a Level 1 Edgelord."
+    ],
+    "enemies": [
+      "Recency Bias Attack",
+      "Easily Offended"
+    ]
+  },
+  {
+    "person": 59,
+    "films": [
+      "2001: A Space Odyssey",
+      "Star Wars",
+      "Blade Runner",
+      "Quest for Fire"
+    ],
+    "expected": {
+      "level": null,
+      "tier": "A",
+      "build": "Nerd"
+    },
+    "actual": {
+      "level": 5,
+      "tier": "A",
+      "build": "Nerd"
+    },
+    "match": true,
+    "perks": [
+      "Harrison Ford Stan"
+    ],
+    "rareDrops": [
+      "Quest for Fire"
+    ],
+    "specials": [],
+    "enemies": [
+      "Basic Attack",
+      "Pretentious Attack"
+    ]
+  },
+  {
+    "person": 60,
+    "films": [
+      "Jaws",
+      "The Matrix",
+      "Old Yeller",
+      "Once Around"
+    ],
+    "expected": {
+      "level": null,
+      "tier": "A",
+      "build": "Dad Movie"
+    },
+    "actual": {
+      "level": 2,
+      "tier": "A",
+      "build": "Dad Movie"
+    },
+    "match": true,
+    "perks": [
+      "Richard Dreyfuss Stan",
+      "Universal Beloved Classic"
+    ],
+    "rareDrops": [],
+    "specials": [
+      "Jaws + Old Yeller: tearjerker combo"
+    ],
+    "enemies": [
+      "Basic Attack",
+      "Arrogant and Self-Centered Attack"
+    ]
+  },
+  {
+    "person": 61,
+    "films": [
+      "Once Upon a Time in Hollywood",
+      "Boogie Nights",
+      "Almost Famous",
+      "Do the Right Thing"
+    ],
+    "expected": {
+      "level": null,
+      "tier": "C",
+      "build": "Boomer Nostalgia"
+    },
+    "actual": {
+      "level": 9,
+      "tier": "C",
+      "build": "Boomer Nostalgia"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": [
+      "Pretentious Attack"
+    ]
+  },
+  {
+    "person": 62,
+    "films": [
+      "The Goonies",
+      "The Incredibles",
+      "The Muppet Christmas Carol",
+      "Willy Wonka & the Chocolate Factory"
+    ],
+    "expected": {
+      "level": null,
+      "tier": "F",
+      "build": "Childhood Nostalgia"
+    },
+    "actual": {
+      "level": 4,
+      "tier": "F",
+      "build": "Childhood Nostalgia"
+    },
+    "match": true,
+    "perks": [],
+    "rareDrops": [],
+    "specials": [],
+    "enemies": []
+  }
+]

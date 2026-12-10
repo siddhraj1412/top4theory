@@ -2,40 +2,26 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Top 4 Theory - Cinema Level Calculator</title>
-        <link rel="icon" href="/images/logo.svg" type="image/svg+xml">
-        <meta name="description" content="Discover your true Cinema Level based on your favorite films — pick your Top 4 and get a tailored analysis.">
-        <!-- Open Graph / Social -->
-        <meta property="og:title" content="Top 4 Theory - Cinema Level Calculator">
-        <meta property="og:description" content="Discover your true Cinema Level based on your favorite films — pick your Top 4 and get a tailored analysis.">
-        <meta property="og:image" content="/images/logo.svg">
-        <meta property="og:type" content="website">
-        <meta name="twitter:card" content="summary_large_image">
-        <meta name="twitter:title" content="Top 4 Theory - Cinema Level Calculator">
-        <meta name="twitter:description" content="Discover your true Cinema Level based on your favorite films — pick your Top 4 and get a tailored analysis.">
-        <meta name="twitter:image" content="/images/logo.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#14181c">
+    <!-- OG_META_START -->
+    <title>Top 4 Theory - Cinema Build &amp; Tier Analyzer</title>
+    <meta name="description" content="Pick your Top 4 favorite films and turn them into a Level 1-9, Tier S-F cinema build with stats, perks, and enemy factions.">
+    <meta property="og:title" content="Top 4 Theory - Cinema Build &amp; Tier Analyzer">
+    <meta property="og:description" content="Pick your Top 4 favorite films and reveal your Level, Tier, Build, 6 Stats, Perks, and Enemy Factions.">
+    <meta property="og:image" content="/images/logo.svg">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Top 4 Theory - Cinema Build &amp; Tier Analyzer">
+    <meta name="twitter:description" content="Pick your Top 4 favorite films and reveal your Level, Tier, Build, 6 Stats, Perks, and Enemy Factions.">
+    <meta name="twitter:image" content="/images/logo.svg">
+    <!-- OG_META_END -->
 
-        <!-- Structured data (Website + publisher logo). Replace the URL values with your production absolute URLs if you have them. -->
-        <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "WebSite",
-            "name": "Top 4 Theory",
-            "url": "/",
-            "publisher": {
-                "@type": "Organization",
-                "name": "Siddhraj Thakor",
-                "logo": {
-                    "@type": "ImageObject",
-                    "url": "/images/logo.svg"
-                }
-            }
-        }
-        </script>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    
+    <link rel="icon" href="/images/logo.svg" type="image/svg+xml">
+    <link rel="manifest" href="/manifest.json">
+    <link rel="stylesheet" href="/style.css?v=7">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-6MXK1C0WSL"></script>
     <script>
@@ -44,206 +30,353 @@
         gtag('js', new Date());
         gtag('config', 'G-6MXK1C0WSL');
     </script>
-    
-    <!-- html2canvas for screenshots -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 </head>
 <body>
-    <div class="background-gradient"></div>
-    
+    <!-- Sticky Slim Top Bar (solid #1b2127, no blur) -->
+    <nav id="stickyBar" class="sticky-bar hidden" aria-label="Quick navigation">
+        <div class="sticky-bar-inner">
+            <a href="/" class="sticky-brand">🎬 Top 4 <span class="highlight">Theory</span></a>
+            <div class="sticky-actions">
+                <button type="button" id="stickyTryAnotherBtn" class="sticky-btn">Try another</button>
+                <a
+                    href="https://viewnote.online/?utm_source=top4theory&utm_medium=sticky_bar&utm_campaign=level_system"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="sticky-vn-link"
+                    data-vn-placement="sticky_bar"
+                >
+                    ViewNote
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Playful Toast (5th film cheat code easter egg) -->
+    <div id="toastBox" class="toast-box hidden" role="status" aria-live="polite"></div>
+
     <div class="container">
         <header class="header">
             <h1 class="logo">🎬 Top 4 <span class="highlight">Theory</span></h1>
-            <p class="tagline">Discover your true Cinema Level based on your favorite films</p>
-            <a href="https://letterboxd.com/SiddhrajThakor/" target="_blank" class="creator-badge">
-                by @SiddhrajThakor
-            </a>
+            <p class="tagline">Pick your 4 favorite films to reveal your Level, Tier, Build, Stats, Perks, and Enemy Factions</p>
+            <div class="creator-badge">
+                by <a href="https://letterboxd.com/SiddhrajThakor/" target="_blank" rel="noopener noreferrer" class="creator-inline-link">@SiddhrajThakor</a>, creator of <a href="https://viewnote.online/?utm_source=top4theory&utm_medium=hero&utm_campaign=level_system" target="_blank" rel="noopener noreferrer" class="creator-inline-link" data-vn-placement="hero">ViewNote</a>
+            </div>
         </header>
 
-        <div class="movie-selection-section">
+        <!-- Manual 4-Film Picker -->
+        <section class="movie-selection-section" id="pickerSection" aria-label="Select your Top 4 films">
             <h2 class="selection-title">🎥 Select Your Top 4 Favorite Films</h2>
-            <p class="selection-subtitle">Search and select your 4 favorite movies of all time</p>
-            
-            <!-- Search Overlay -->
+            <p class="selection-subtitle">Search and equip 4 films in your preferred slot order</p>
+
             <div class="search-overlay" id="searchOverlay" onclick="closeSearch()"></div>
-            
-            <!-- Global Search Modal -->
-            <div class="search-container" id="searchModal">
-                <input type="text" class="movie-search" id="movieSearchInput" placeholder="Type a movie name..." autocomplete="off">
-                <div class="search-results" id="searchResults"></div>
+            <div class="search-container" id="searchModal" role="dialog" aria-modal="true" aria-label="Search for a film">
+                <input
+                    type="text"
+                    class="movie-search"
+                    id="movieSearchInput"
+                    placeholder="Type a movie title..."
+                    autocomplete="off"
+                    aria-label="Type a movie title"
+                >
+                <div class="search-results" id="searchResults" role="listbox"></div>
             </div>
-            
+
             <div class="movie-slots">
-                <!-- Slot 1 -->
-                <div class="movie-slot" data-slot="1" onclick="openSearch(1)">
+                <div class="movie-slot" data-slot="1" tabindex="0" role="button" aria-label="Film slot 1" onclick="openSearch(1)">
                     <div class="slot-number">1</div>
                     <div class="slot-content empty" id="slot-1">
                         <div class="empty-state">
                             <span class="empty-icon" aria-hidden="true"></span>
-                            <span class="empty-text">Click to add movie</span>
+                            <span class="empty-text">Click to add film</span>
                         </div>
                         <div class="selected-movie" style="display: none;">
-                            <img class="selected-poster" src="" alt="">
+                            <img class="selected-poster" src="" alt="" width="342" height="513" loading="lazy">
                             <div class="selected-info">
                                 <div class="selected-title"></div>
                                 <div class="selected-year"></div>
                             </div>
-                            <button class="remove-btn" onclick="event.stopPropagation(); removeMovie(1)">✕</button>
+                            <button type="button" class="remove-btn" aria-label="Remove film 1" onclick="event.stopPropagation(); removeMovie(1)">✕</button>
                         </div>
                     </div>
                 </div>
-                
-                <!-- Slot 2 -->
-                <div class="movie-slot" data-slot="2" onclick="openSearch(2)">
+
+                <div class="movie-slot" data-slot="2" tabindex="0" role="button" aria-label="Film slot 2" onclick="openSearch(2)">
                     <div class="slot-number">2</div>
                     <div class="slot-content empty" id="slot-2">
                         <div class="empty-state">
                             <span class="empty-icon" aria-hidden="true"></span>
-                            <span class="empty-text">Click to add movie</span>
+                            <span class="empty-text">Click to add film</span>
                         </div>
                         <div class="selected-movie" style="display: none;">
-                            <img class="selected-poster" src="" alt="">
+                            <img class="selected-poster" src="" alt="" width="342" height="513" loading="lazy">
                             <div class="selected-info">
                                 <div class="selected-title"></div>
                                 <div class="selected-year"></div>
                             </div>
-                            <button class="remove-btn" onclick="event.stopPropagation(); removeMovie(2)">✕</button>
+                            <button type="button" class="remove-btn" aria-label="Remove film 2" onclick="event.stopPropagation(); removeMovie(2)">✕</button>
                         </div>
                     </div>
                 </div>
-                
-                <!-- Slot 3 -->
-                <div class="movie-slot" data-slot="3" onclick="openSearch(3)">
+
+                <div class="movie-slot" data-slot="3" tabindex="0" role="button" aria-label="Film slot 3" onclick="openSearch(3)">
                     <div class="slot-number">3</div>
                     <div class="slot-content empty" id="slot-3">
                         <div class="empty-state">
                             <span class="empty-icon" aria-hidden="true"></span>
-                            <span class="empty-text">Click to add movie</span>
+                            <span class="empty-text">Click to add film</span>
                         </div>
                         <div class="selected-movie" style="display: none;">
-                            <img class="selected-poster" src="" alt="">
+                            <img class="selected-poster" src="" alt="" width="342" height="513" loading="lazy">
                             <div class="selected-info">
                                 <div class="selected-title"></div>
                                 <div class="selected-year"></div>
                             </div>
-                            <button class="remove-btn" onclick="event.stopPropagation(); removeMovie(3)">✕</button>
+                            <button type="button" class="remove-btn" aria-label="Remove film 3" onclick="event.stopPropagation(); removeMovie(3)">✕</button>
                         </div>
                     </div>
                 </div>
-                
-                <!-- Slot 4 -->
-                <div class="movie-slot" data-slot="4" onclick="openSearch(4)">
+
+                <div class="movie-slot" data-slot="4" tabindex="0" role="button" aria-label="Film slot 4" onclick="openSearch(4)">
                     <div class="slot-number">4</div>
                     <div class="slot-content empty" id="slot-4">
                         <div class="empty-state">
                             <span class="empty-icon" aria-hidden="true"></span>
-                            <span class="empty-text">Click to add movie</span>
+                            <span class="empty-text">Click to add film</span>
                         </div>
                         <div class="selected-movie" style="display: none;">
-                            <img class="selected-poster" src="" alt="">
+                            <img class="selected-poster" src="" alt="" width="342" height="513" loading="lazy">
                             <div class="selected-info">
                                 <div class="selected-title"></div>
                                 <div class="selected-year"></div>
                             </div>
-                            <button class="remove-btn" onclick="event.stopPropagation(); removeMovie(4)">✕</button>
+                            <button type="button" class="remove-btn" aria-label="Remove film 4" onclick="event.stopPropagation(); removeMovie(4)">✕</button>
                         </div>
                     </div>
                 </div>
             </div>
-            
-            <div class="selection-counter">
-                <span id="selectedCount">0</span>/4 films selected
+
+            <div class="selection-controls-row">
+                <div class="selection-counter">
+                    <span id="selectedCount">0</span>/4 films selected
+                </div>
+                <button type="button" id="clearPicksBtn" class="clear-picks-btn hidden">Clear</button>
             </div>
-            
-            <button onclick="analyzeTop4()" id="analyzeBtn" class="analyze-btn" disabled>
+
+            <button type="button" onclick="analyzeTop4()" id="analyzeBtn" class="analyze-btn" disabled>
                 <span class="btn-text">ANALYZE MY TOP 4</span>
-                <span class="btn-loader hidden">⏳</span>
             </button>
-        </div>
+        </section>
 
-        <div id="error" class="error-box hidden"></div>
+        <div id="error" class="error-box hidden" role="alert"></div>
 
-        <div id="result" class="result hidden">
-            <div class="shareable-content" id="shareableContent">
-                <!-- 1. LEVEL / RANK CARD -->
-                <div class="rank-card" id="rankCard">
-                    <div class="tier-badge" id="tierBadge">
-                        <span class="tier-icon" id="tierIcon">📺</span>
-                    </div>
-                    <div class="rank-info">
-                        <div class="tier-level">Level <span id="levelVal">1</span></div>
-                        <div class="tier-name" id="tierName">The Casual Viewer</div>
-                        <div class="tier-description" id="tierDescription">You watch movies to kill time.</div>
-                    </div>
-                    <div class="score-section">
-                        <div class="score-item">
-                            <div class="score-value" id="scoreVal">0</div>
-                            <div class="score-label">Score</div>
-                        </div>
-                        <div class="score-item">
-                            <div class="score-value"><span id="avgRating">☆</span></div>
-                            <div class="score-label">Avg Rating</div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- 2. TOP 4 ANALYSIS BREAKDOWN -->
-                <div class="analysis-section">
-                    <h3>📊 Top 4 Analysis Breakdown</h3>
-                    <div class="analysis-grid" id="analysisGrid"></div>
-                </div>
-
-                <!-- 3. WHY THIS RANK -->
-                <div class="reasons-section">
-                    <h3>🔍 Why This Rank?</h3>
-                    <ul id="reasonsList"></ul>
-                </div>
-
-                <!-- 4. YOUR TOP 4 FILMS -->
-                <div class="movies-section">
-                    <h3>🎥 Your Top 4 Films</h3>
-                    <div class="movie-grid" id="movieGrid"></div>
-                </div>
-
-                <!-- 5. WHY THIS TIER - Upgraded with progress bar -->
-                <div class="tier-explanation-section">
-                    <h3>💡 Why This Tier?</h3>
-                    <p id="tierExplanation"></p>
-                    <ul id="tierFactors" class="tier-factors-list"></ul>
-                    <div class="level-progress">
-                        <span class="level-label">Level 1</span>
-                        <div class="level-progress-bar">
-                            <div class="level-progress-fill" id="levelProgressFill"></div>
-                            <span class="level-score" id="levelScoreDisplay">Score: 0/100</span>
-                        </div>
-                        <span class="level-label">Level 10</span>
-                    </div>
-                </div>
-
-                <!-- 6. YOUR TASTE PROFILE -->
-                <div class="taste-profile-section">
-                    <h3>🎭 Your Taste Profile</h3>
-                    <div class="taste-profile-content">
-                        <p class="taste-subtitle">What your Top 4 reveals:</p>
-                        <p id="tasteDescription"></p>
-                        <div class="taste-stats" id="tasteStats"></div>
-                    </div>
-                </div>
-
-                <!-- 7. SCORE BREAKDOWN WITH PROGRESS BARS -->
-                <div class="breakdown-section">
-                    <h3>📊 Score Breakdown</h3>
-                    <p class="breakdown-subtitle">How we calculated your score:</p>
-                    <div class="score-breakdown" id="scoreBreakdown"></div>
-                </div>
+        <!-- Static Skeleton Loading State (no shimmer) -->
+        <div id="skeletonResult" class="skeleton-result hidden" aria-busy="true" aria-label="Reading your items">
+            <p class="loading-copy">Reading your four films</p>
+            <div class="analysis-progress-track"><div class="analysis-progress-fill"></div></div>
+            <div class="skel-card skel-hero"></div>
+            <div class="skel-posters-row">
+                <div class="skel-card skel-poster"></div>
+                <div class="skel-card skel-poster"></div>
+                <div class="skel-card skel-poster"></div>
+                <div class="skel-card skel-poster"></div>
             </div>
+            <div class="skel-card skel-block"></div>
         </div>
+
+        <!-- Result View (Video-order reveal) -->
+        <main id="result" class="result hidden" aria-live="polite">
+            <!-- Top Compact Summary Strip -->
+            <div class="summary-strip" id="summaryStrip">
+                <span id="summaryStripText">Level 1, Build, Tier B</span>
+            </div>
+
+            <!-- Section Anchor Pills in Video Order -->
+            <nav class="section-nav" aria-label="Result sections">
+                <a href="#sec-items">Items</a>
+                <a href="#sec-level">Level</a>
+                <a href="#sec-build">Build</a>
+                <a href="#sec-stats">Stats</a>
+                <a href="#sec-perks">Perks</a>
+                <a href="#sec-enemies">Enemies</a>
+                <a href="#sec-tier">Tier</a>
+                <a href="#sec-ladders">Ladders</a>
+            </nav>
+
+            <!-- 1. EQUIPPED ITEMS (in exact slot order) -->
+            <section class="movies-section" id="sec-items">
+                <h3>🎥 1. Equipped Items</h3>
+                <div class="movie-grid" id="movieGrid"></div>
+            </section>
+
+            <!-- 2. LEVEL REVEAL -->
+            <section class="breakdown-section" id="sec-level">
+                <div class="reveal-header-row">
+                    <div>
+                        <h3>📈 2. Level <span id="levelVal">1</span>: <span id="levelTitle">Fresh Spawn</span></h3>
+                        <p class="custom-l10-note hidden" id="customL10Note"></p>
+                    </div>
+                    <div class="depth-readout">
+                        <span class="depth-num" id="scoreVal">0</span>
+                        <span class="depth-lbl">Depth Score</span>
+                    </div>
+                </div>
+                <div class="why-grid">
+                    <div>
+                        <p class="breakdown-subtitle">What lifted your level:</p>
+                        <div class="score-breakdown" id="whyLiftedList"></div>
+                    </div>
+                    <div>
+                        <p class="breakdown-subtitle">What held it down:</p>
+                        <div class="score-breakdown" id="whyHeldDownList"></div>
+                    </div>
+                </div>
+                <p class="level-explanation" id="levelExplanation"></p>
+                <details class="level-calculation" id="levelCalculation">
+                    <summary>How the Level score was calculated</summary>
+                    <p id="levelMethodText"></p>
+                    <div class="depth-score-breakdown" id="depthScoreBreakdown"></div>
+                    <p class="breakdown-subtitle">Component values are rounded; the final Depth Score is clamped to 0–100 and rounded to a whole number.</p>
+                    <p class="breakdown-subtitle" id="levelThresholdText"></p>
+                </details>
+                <div class="level-recommendations hidden" id="levelRecommendations"></div>
+            </section>
+
+            <!-- 3. BUILD REVEAL -->
+            <section class="reasons-section" id="sec-build">
+                <h3>🎭 3. Build: <span id="buildName">Build Name</span></h3>
+                <p id="buildDescription" class="build-desc-line"></p>
+                <p id="buildUnlockedBy" class="build-meta-line"></p>
+                <p id="buildPathLine" class="build-meta-line hidden"></p>
+            </section>
+
+            <section class="personal-read-section" id="personalReadSection" aria-live="polite">
+                <p class="personal-read-kicker">A closer read</p>
+                <h3 id="personalReadHeadline">The personal read on your Top 4</h3>
+                <p id="personalReadInsight"></p>
+                <div class="personal-read-picks" id="personalReadPicks"></div>
+            </section>
+
+            <!-- 4. STATS -->
+            <section class="breakdown-section" id="sec-stats">
+                <h3>📊 4. Build Stats (0-100)</h3>
+                <p class="breakdown-subtitle">Strongest stat highlighted. Avg TMDB rating: <span id="avgRating">☆</span></p>
+                <div class="score-breakdown" id="statsBreakdown"></div>
+                <div class="double-edged-wrap hidden" id="doubleEdgedWrap"></div>
+            </section>
+
+            <!-- 5. PERKS, SHIELDS, RARE DROPS, QUOTE SPAM, SPECIAL PAIRS -->
+            <section class="reasons-section hidden" id="sec-perks">
+                <h3>✨ 5. Perks &amp; Unlocks</h3>
+                <div class="chips-wrap" id="perksChips"></div>
+                <div class="special-pairs-list hidden" id="specialPairsList"></div>
+            </section>
+
+            <!-- 6. ENEMY FACTIONS -->
+            <section class="reasons-section" id="sec-enemies">
+                <h3>⚔️ 6. Enemy Factions</h3>
+                <ul id="enemiesList"></ul>
+                <p class="no-enemies-line hidden" id="noEnemiesLine">No faction in the lobby can counter this build.</p>
+                <p class="best-server-line hidden" id="bestServerLine"></p>
+                <p class="secret-boss-line hidden" id="secretBossLine"></p>
+            </section>
+
+            <!-- 7. TIER VERDICT (LAST among core reveal) -->
+            <section class="rank-card" id="sec-tier">
+                <div class="tier-badge" id="tierBadge">
+                    <span class="tier-letter" id="tierLetter">B</span>
+                    <span class="tier-sub-label">TIER</span>
+                </div>
+                <div class="rank-info">
+                    <div class="tier-level">7. Tier Verdict</div>
+                    <div class="tier-name" id="tierHeadline">B Tier</div>
+                    <div class="tier-description" id="tierDescription"></div>
+                    <div class="tier-survivability-note">Tier measures ranked survivability against annoying opponents, not how good your movies are.</div>
+                    <div class="unranked-verdict hidden" id="unrankedVerdict"></div>
+                    <div class="score-breakdown tier-parts" id="whyTierList"></div>
+                    <p class="cap-note hidden" id="tierCapNote"></p>
+                </div>
+            </section>
+
+            <p class="below-tabs-vn">
+                Want your next watch to fit this build? <a href="https://viewnote.online/tools/similar?utm_source=top4theory&utm_medium=below_tabs&utm_campaign=level_system" target="_blank" rel="noopener noreferrer" data-vn-placement="below_tabs">ViewNote</a> can find films similar to your Top 4.
+            </p>
+
+            <!-- BUILDS NEAR YOURS -->
+            <section class="reasons-section hidden" id="compareSection">
+                <h3>🧭 Builds Near Yours</h3>
+                <div class="compare-grid" id="compareGrid"></div>
+            </section>
+
+            <!-- TASTE PROFILE -->
+            <section class="taste-profile-section" id="sec-taste">
+                <h3>🎬 Taste Profile</h3>
+                <div class="taste-stats" id="tasteStats"></div>
+                <div class="timeline-block" id="decadesTimeline"></div>
+                <div class="genre-mix-block" id="genreMixBar"></div>
+            </section>
+
+            <!-- RESULT ACTIONS ROW -->
+            <div class="result-actions-row">
+                <button type="button" id="copyLinkBtn" class="action-btn">Copy Link</button>
+                <button type="button" id="webShareBtn" class="action-btn hidden">Share</button>
+                <button type="button" id="downloadCardBtn" class="action-btn">Save Card (4:5)</button>
+                <button type="button" id="downloadStoryBtn" class="action-btn">Save Story (9:16)</button>
+                <a
+                    href="https://viewnote.online/tools/similar?utm_source=top4theory&utm_medium=result_action&utm_campaign=level_system"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="action-btn action-link-btn"
+                    data-vn-placement="result_action"
+                >
+                    Find films like these
+                </a>
+                <button type="button" id="tryAnotherBtn" class="action-btn">Try another Top 4</button>
+            </div>
+
+            <!-- Muted Builder Note -->
+            <p class="builder-note">
+                Built by the dev behind <a href="https://viewnote.online/?utm_source=top4theory&utm_medium=builder_note&utm_campaign=level_system" target="_blank" rel="noopener noreferrer" data-vn-placement="builder_note">ViewNote</a>, a film and TV diary for people who log everything.
+            </p>
+        </main>
+
+        <!-- LEVEL LADDER (1-9) & TIER LADDER (S-F) -->
+        <section class="tiers-section" id="sec-ladders">
+            <h2>Level Ladder (1-9) &amp; Tier Ladder (S-F)</h2>
+            <p class="tiers-note">Built for fun and approximate, not a measure of taste.</p>
+            <div class="tiers-grid" id="levelsLadderGrid">
+                <div class="tier-item" data-level="1" style="--tier-color: #8b9bb4"><span class="tier-num">1</span><span class="tier-title">Fresh Spawn</span><span class="ladder-sub">Mainstream &amp; accessible</span></div>
+                <div class="tier-item" data-level="2" style="--tier-color: #64b5f6"><span class="tier-num">2</span><span class="tier-title">Rookie</span><span class="ladder-sub">Crowd-pleasing hits</span></div>
+                <div class="tier-item" data-level="3" style="--tier-color: #4dd0e1"><span class="tier-num">3</span><span class="tier-title">Regular</span><span class="ladder-sub">Clear personal lane</span></div>
+                <div class="tier-item" data-level="4" style="--tier-color: #4db6ac"><span class="tier-num">4</span><span class="tier-title">Specialist</span><span class="ladder-sub">Focused genre or era</span></div>
+                <div class="tier-item" data-level="5" style="--tier-color: #81c784"><span class="tier-num">5</span><span class="tier-title">Adept</span><span class="ladder-sub">Deeper cuts emerging</span></div>
+                <div class="tier-item" data-level="6" style="--tier-color: #ffd54f"><span class="tier-num">6</span><span class="tier-title">Veteran</span><span class="ladder-sub">Seasoned curation</span></div>
+                <div class="tier-item" data-level="7" style="--tier-color: #ffb74d"><span class="tier-num">7</span><span class="tier-title">Elite</span><span class="ladder-sub">Cross-era &amp; global</span></div>
+                <div class="tier-item" data-level="8" style="--tier-color: #ff8a65"><span class="tier-num">8</span><span class="tier-title">Master</span><span class="ladder-sub">Deep-lore literacy</span></div>
+                <div class="tier-item" data-level="9" style="--tier-color: #e57373"><span class="tier-num">9</span><span class="tier-title">Endgame</span><span class="ladder-sub">Peak depth or camp loop</span></div>
+            </div>
+
+            <div class="tier-ladder-row" id="tierLadderGrid">
+                <div class="tier-ladder-chip" data-tier="S"><strong>S Tier</strong><span>Apex versatility &amp; defense</span></div>
+                <div class="tier-ladder-chip" data-tier="A"><strong>A Tier</strong><span>Strong &amp; balanced</span></div>
+                <div class="tier-ladder-chip" data-tier="B"><strong>B Tier</strong><span>Solid with minor gaps</span></div>
+                <div class="tier-ladder-chip" data-tier="C"><strong>C Tier</strong><span>Specialized or capped</span></div>
+                <div class="tier-ladder-chip" data-tier="F"><strong>F Tier</strong><span>Hyper-locked commitment</span></div>
+            </div>
+        </section>
+
+        <!-- How It Works -->
+        <section class="reasons-section" aria-labelledby="howItWorksHeading">
+            <h3 id="howItWorksHeading">ℹ️ How It Works</h3>
+            <p class="how-copy">
+                Top 4 Theory is built for fun and is approximate. It inspects TMDB metadata (vote counts, release eras, original languages, runtimes, directors, cast, studios, collections, and keywords) in a single cached call per film. Level (1-9) and Tier (S-F) are independent: a Level 9 build can be C Tier if it is hyper-specialized, and a Level 5 build can hit S Tier with strong defense.
+            </p>
+        </section>
 
         <div class="pre-tiers-buttons">
-            <a href="https://forms.gle/2arhuQwDaCs94Rn59" target="_blank" class="footer-btn feedback-btn">
+            <a href="https://forms.gle/2arhuQwDaCs94Rn59" target="_blank" rel="noopener noreferrer" class="footer-btn feedback-btn">
                 Send Feedback
             </a>
-            <a href="https://buymeacoffee.com/siddhrajthakor" target="_blank" class="footer-btn coffee-btn">
+            <a href="https://buymeacoffee.com/siddhrajthakor" target="_blank" rel="noopener noreferrer" class="footer-btn coffee-btn">
                 Buy me a coffee
             </a>
             <a href="https://github.com/siddhraj1412/top4theory" target="_blank" rel="noopener noreferrer" class="footer-btn github-btn" title="View source on GitHub">
@@ -251,7 +384,6 @@
                 View on GitHub
             </a>
             <a href="https://medium.com/@siddhraj761/i-tested-this-with-an-algorithm-to-see-what-four-films-reveal-about-taste-identity-and-0bfc8466e1d7" target="_blank" rel="noopener noreferrer" class="footer-btn feedback-btn blog-btn" title="Read the blog">
-                <!-- Medium 'M' logo (keeps small icon + text consistent with other buttons) -->
                 <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
                     <path d="M2.5 3.5v17h3l4.5-9.8L14.5 20h3V3.5h-3l-4.5 9.8L5.5 3.5h-3z" />
                 </svg>
@@ -259,70 +391,33 @@
             </a>
         </div>
 
-        <div class="tiers-section">
-            <h2>🏆 The 10-Level Cinema Hierarchy</h2>
-            <div class="tiers-grid" id="tiersGrid">
-                <div class="tier-item" style="--tier-color: #6c757d">
-                    <span class="tier-num">1</span>
-                    <span class="tier-emoji">📺</span>
-                    <span class="tier-title">The Casual Viewer</span>
-                </div>
-                <div class="tier-item" style="--tier-color: #fd7e14">
-                    <span class="tier-num">2</span>
-                    <span class="tier-emoji">🍿</span>
-                    <span class="tier-title">The Popcorn Enthusiast</span>
-                </div>
-                <div class="tier-item" style="--tier-color: #20c997">
-                    <span class="tier-num">3</span>
-                    <span class="tier-emoji">🎟️</span>
-                    <span class="tier-title">The Avid Watcher</span>
-                </div>
-                <div class="tier-item" style="--tier-color: #0dcaf0">
-                    <span class="tier-num">4</span>
-                    <span class="tier-emoji">🌊</span>
-                    <span class="tier-title">The Eclectic Explorer</span>
-                </div>
-                <div class="tier-item" style="--tier-color: #6f42c1">
-                    <span class="tier-num">5</span>
-                    <span class="tier-emoji">🥃</span>
-                    <span class="tier-title">The Dedicated Cinephile</span>
-                </div>
-                <div class="tier-item" style="--tier-color: #d63384">
-                    <span class="tier-num">6</span>
-                    <span class="tier-emoji">🎩</span>
-                    <span class="tier-title">The Refined Curator</span>
-                </div>
-                <div class="tier-item" style="--tier-color: #ffc107">
-                    <span class="tier-num">7</span>
-                    <span class="tier-emoji">🍷</span>
-                    <span class="tier-title">The Cinema Connoisseur</span>
-                </div>
-                <div class="tier-item" style="--tier-color: #198754">
-                    <span class="tier-num">8</span>
-                    <span class="tier-emoji">🎞️</span>
-                    <span class="tier-title">The Elite Cinephile</span>
-                </div>
-                <div class="tier-item" style="--tier-color: #dc3545">
-                    <span class="tier-num">9</span>
-                    <span class="tier-emoji">👁️</span>
-                    <span class="tier-title">The Master Curator</span>
-                </div>
-                <div class="tier-item legendary" style="--tier-color: #ffd700">
-                    <span class="tier-num">10</span>
-                    <span class="tier-emoji">🏆</span>
-                    <span class="tier-title">The Cinema Deity</span>
-                </div>
-            </div>
-        </div>
-
         <footer class="footer">
             <div class="footer-content">
                 <p class="footer-note">Rating shown is out of 5 stars (multiply by 2 for TMDB's /10 scale)</p>
-                <p class="footer-credits">Built with ❤️ by <a href="https://letterboxd.com/SiddhrajThakor/" target="_blank" class="footer-link">@SiddhrajThakor</a> | Data from TMDB</p>
+                <p class="footer-credits">
+                    Built with ❤️ by <a href="https://letterboxd.com/SiddhrajThakor/" target="_blank" rel="noopener noreferrer" class="footer-link">@SiddhrajThakor</a>
+                    | <a href="https://viewnote.online/?utm_source=top4theory&utm_medium=footer&utm_campaign=level_system" target="_blank" rel="noopener noreferrer" class="footer-link" data-vn-placement="footer">Built by the creator of ViewNote</a>
+                    | Data from TMDB
+                </p>
+                <p class="footer-note">
+                    Level system inspired by <a href="https://www.youtube.com/@JangoDisc" target="_blank" rel="noopener noreferrer" class="footer-link">JangoDisc's Letterboxd Top 4 videos</a>. Not affiliated.
+                </p>
             </div>
         </footer>
     </div>
-    
-    <script src="script.js"></script>
+
+    <!-- Card Preview Modal -->
+    <div id="cardPreviewModal" class="card-preview-modal hidden" role="dialog" aria-modal="true" aria-label="Share card preview">
+        <div class="card-preview-box">
+            <img id="cardPreviewImg" src="" alt="Share card preview">
+            <div class="result-actions-row" style="justify-content:center; margin-top:8px;">
+                <button type="button" id="cardPreviewDownloadBtn" class="action-btn">Download PNG</button>
+                <button type="button" id="cardPreviewShareBtn" class="action-btn hidden">Share</button>
+                <button type="button" id="cardPreviewCloseBtn" class="action-btn">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/script.js?v=7"></script>
 </body>
 </html>

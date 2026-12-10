@@ -1,0 +1,16 @@
+{
+  "name": "Top 4 Theory",
+  "short_name": "Top 4 Theory",
+  "description": "Turn your favorite 4 films into a Level 1-9 and Tier S-F build.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#14181c",
+  "theme_color": "#14181c",
+  "icons": [
+    {
+      "src": "/images/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

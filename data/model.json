@@ -1,0 +1,27 @@
+{
+  "weights": {
+    "obscurity": 34,
+    "auteur": 26,
+    "era": 14,
+    "international": 20,
+    "psychedelic": 6,
+    "attention": 4,
+    "mainstreamPenalty": 16
+  },
+  "levelThresholds": [
+    6,
+    21,
+    30,
+    36,
+    42,
+    52,
+    67,
+    88
+  ],
+  "tierThresholds": {
+    "S": 90,
+    "A": 62,
+    "B": 46,
+    "C": 20
+  }
+}

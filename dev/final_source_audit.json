@@ -1,0 +1,1366 @@
+[
+  {
+    "person": 1,
+    "films": [
+      "How to Train Your Dragon",
+      "How to Train Your Dragon 2",
+      "How to Train Your Dragon: The Hidden World",
+      "Almost Famous"
+    ],
+    "expected": {
+      "build": "Tutorial",
+      "level": 1,
+      "tier": "F",
+      "levelLabel": "Level 1"
+    },
+    "actual": {
+      "build": "Tutorial",
+      "level": 1,
+      "levelLabel": "Level 1",
+      "tier": "F"
+    },
+    "match": true
+  },
+  {
+    "person": 2,
+    "films": [
+      "Goodfellas",
+      "Coming to America",
+      "Gladiator",
+      "The Godfather Part II"
+    ],
+    "expected": {
+      "build": "Film Bro",
+      "level": 1,
+      "tier": "B",
+      "levelLabel": "Level 1"
+    },
+    "actual": {
+      "build": "Film Bro",
+      "level": 1,
+      "levelLabel": "Level 1",
+      "tier": "B"
+    },
+    "match": true
+  },
+  {
+    "person": 3,
+    "films": [
+      "The Odyssey (2026)",
+      "The Wild Robot",
+      "Avengers: Infinity War",
+      "Avatar"
+    ],
+    "expected": {
+      "build": "Recency Bias",
+      "level": 2,
+      "tier": "C",
+      "levelLabel": "Level 2"
+    },
+    "actual": {
+      "build": "Recency Bias",
+      "level": 2,
+      "levelLabel": "Level 2",
+      "tier": "C"
+    },
+    "match": true
+  },
+  {
+    "person": 4,
+    "films": [
+      "Sinners (2025)",
+      "Catch Me If You Can",
+      "Fantastic Mr. Fox",
+      "Ratatouille"
+    ],
+    "expected": {
+      "build": "Quirky",
+      "level": 2,
+      "tier": "C",
+      "levelLabel": "Level 2"
+    },
+    "actual": {
+      "build": "Quirky",
+      "level": 2,
+      "levelLabel": "Level 2",
+      "tier": "C"
+    },
+    "match": true
+  },
+  {
+    "person": 5,
+    "films": [
+      "The Shawshank Redemption",
+      "The Matrix",
+      "Saving Private Ryan",
+      "Star Wars"
+    ],
+    "expected": {
+      "build": "Casual",
+      "level": 2,
+      "tier": "B",
+      "levelLabel": "Level 2"
+    },
+    "actual": {
+      "build": "Casual",
+      "level": 2,
+      "levelLabel": "Level 2",
+      "tier": "B"
+    },
+    "match": true
+  },
+  {
+    "person": 6,
+    "films": [
+      "Fight Club",
+      "Marty Supreme",
+      "Superman (2025)",
+      "Everything Everywhere All at Once"
+    ],
+    "expected": {
+      "build": "Red Flag",
+      "level": 3,
+      "tier": "C",
+      "levelLabel": "Level 3"
+    },
+    "actual": {
+      "build": "Red Flag",
+      "level": 3,
+      "levelLabel": "Level 3",
+      "tier": "C"
+    },
+    "match": true
+  },
+  {
+    "person": 7,
+    "films": [
+      "Sinners (2025)",
+      "Nosferatu (2024)",
+      "Spider-Man: Into the Spider-Verse",
+      "Spider-Man: Across the Spider-Verse"
+    ],
+    "expected": {
+      "build": "Recency Bias",
+      "level": 3,
+      "tier": "C",
+      "levelLabel": "Level 3"
+    },
+    "actual": {
+      "build": "Recency Bias",
+      "level": 3,
+      "levelLabel": "Level 3",
+      "tier": "C"
+    },
+    "match": true
+  },
+  {
+    "person": 8,
+    "films": [
+      "The Wolf of Wall Street",
+      "Gladiator",
+      "Troy",
+      "Home Alone"
+    ],
+    "expected": {
+      "build": "Film Bro / Swords & Sandals Bro",
+      "level": 3,
+      "tier": "B",
+      "levelLabel": "Level 3"
+    },
+    "actual": {
+      "build": "Film Bro / Swords & Sandals Bro",
+      "level": 3,
+      "levelLabel": "Level 3",
+      "tier": "B"
+    },
+    "match": true
+  },
+  {
+    "person": 9,
+    "films": [
+      "Star Wars",
+      "The Godfather",
+      "Jaws",
+      "Schindler's List"
+    ],
+    "expected": {
+      "build": "Casual",
+      "level": 3,
+      "tier": "B",
+      "levelLabel": "Level 3"
+    },
+    "actual": {
+      "build": "Casual",
+      "level": 3,
+      "levelLabel": "Level 3",
+      "tier": "B"
+    },
+    "match": true
+  },
+  {
+    "person": 10,
+    "films": [
+      "The Godfather",
+      "The Godfather Part II",
+      "The Shawshank Redemption",
+      "Citizen Kane"
+    ],
+    "expected": {
+      "build": "IMDb Starter Pack",
+      "level": 3,
+      "tier": "B",
+      "levelLabel": "Level 3"
+    },
+    "actual": {
+      "build": "IMDb Starter Pack",
+      "level": 3,
+      "levelLabel": "Level 3",
+      "tier": "B"
+    },
+    "match": true
+  },
+  {
+    "person": 11,
+    "films": [
+      "The Social Network",
+      "Oppenheimer",
+      "The Prestige",
+      "Seven Samurai"
+    ],
+    "expected": {
+      "build": "Biopic Merchant",
+      "level": 4,
+      "tier": "B",
+      "levelLabel": "Level 4"
+    },
+    "actual": {
+      "build": "Biopic Merchant",
+      "level": 4,
+      "levelLabel": "Level 4",
+      "tier": "B"
+    },
+    "match": true
+  },
+  {
+    "person": 12,
+    "films": [
+      "Freaky Friday (2003)",
+      "Before I Fall",
+      "School of Rock",
+      "Mrs. Doubtfire"
+    ],
+    "expected": {
+      "build": "Comfort Watch",
+      "level": 4,
+      "tier": "B",
+      "levelLabel": "Level 4"
+    },
+    "actual": {
+      "build": "Comfort Watch",
+      "level": 4,
+      "levelLabel": "Level 4",
+      "tier": "B"
+    },
+    "match": true
+  },
+  {
+    "person": 13,
+    "films": [
+      "Blade Runner 2049",
+      "The Dark Knight",
+      "The Lord of the Rings: The Return of the King",
+      "Pulp Fiction"
+    ],
+    "expected": {
+      "build": "Blockbuster Connoisseur",
+      "level": 4,
+      "tier": "B",
+      "levelLabel": "Level 4"
+    },
+    "actual": {
+      "build": "Blockbuster Connoisseur",
+      "level": 4,
+      "levelLabel": "Level 4",
+      "tier": "B"
+    },
+    "match": true
+  },
+  {
+    "person": 14,
+    "films": [
+      "Princess Mononoke",
+      "Shrek 2",
+      "Sinners (2025)",
+      "Gladiator"
+    ],
+    "expected": {
+      "build": "Fantasy Enthusiast",
+      "level": 4,
+      "tier": "A",
+      "levelLabel": "Level 4"
+    },
+    "actual": {
+      "build": "Fantasy Enthusiast",
+      "level": 4,
+      "levelLabel": "Level 4",
+      "tier": "A"
+    },
+    "match": true
+  },
+  {
+    "person": 15,
+    "films": [
+      "Rushmore",
+      "Valley Girl (1983)",
+      "Blades of Glory",
+      "Sixteen Candles"
+    ],
+    "expected": {
+      "build": "Comedy Connoisseur",
+      "level": 4,
+      "tier": "B",
+      "levelLabel": "Level 4"
+    },
+    "actual": {
+      "build": "Comedy Connoisseur",
+      "level": 4,
+      "levelLabel": "Level 4",
+      "tier": "B"
+    },
+    "match": true
+  },
+  {
+    "person": 16,
+    "films": [
+      "Star Wars",
+      "Star Trek II: The Wrath of Khan",
+      "Back to the Future",
+      "The Wizard of Oz"
+    ],
+    "expected": {
+      "build": "Nerd",
+      "level": 4,
+      "tier": "C",
+      "levelLabel": "Level 4"
+    },
+    "actual": {
+      "build": "Nerd",
+      "level": 4,
+      "levelLabel": "Level 4",
+      "tier": "C"
+    },
+    "match": true
+  },
+  {
+    "person": 17,
+    "films": [
+      "The Incredibles",
+      "Fantastic Mr. Fox",
+      "Robin Hood (1973)",
+      "Willy Wonka & the Chocolate Factory"
+    ],
+    "expected": {
+      "build": "Animation Enthusiast",
+      "level": 4,
+      "tier": "B",
+      "levelLabel": "Level 4"
+    },
+    "actual": {
+      "build": "Animation Enthusiast",
+      "level": 4,
+      "levelLabel": "Level 4",
+      "tier": "B"
+    },
+    "match": true
+  },
+  {
+    "person": 18,
+    "films": [
+      "Labyrinth",
+      "The NeverEnding Story",
+      "The Princess Bride",
+      "It's a Wonderful Life"
+    ],
+    "expected": {
+      "build": "80s Fantasy Enthusiast",
+      "level": 4,
+      "tier": "C",
+      "levelLabel": "Level 4"
+    },
+    "actual": {
+      "build": "80s Fantasy Enthusiast",
+      "level": 4,
+      "levelLabel": "Level 4",
+      "tier": "C"
+    },
+    "match": true
+  },
+  {
+    "person": 19,
+    "films": [
+      "Rudy",
+      "Bull Durham",
+      "Mrs. Doubtfire",
+      "Armageddon"
+    ],
+    "expected": {
+      "build": "Jock",
+      "level": 4,
+      "tier": "C",
+      "levelLabel": "Level 4"
+    },
+    "actual": {
+      "build": "Jock",
+      "level": 4,
+      "levelLabel": "Level 4",
+      "tier": "C"
+    },
+    "match": true
+  },
+  {
+    "person": 20,
+    "films": [
+      "Donnie Darko",
+      "Jennifer's Body",
+      "The Perks of Being a Wallflower",
+      "The Shining"
+    ],
+    "expected": {
+      "build": "Millennial Nostalgia",
+      "level": 5,
+      "tier": "B",
+      "levelLabel": "Level 5"
+    },
+    "actual": {
+      "build": "Millennial Nostalgia",
+      "level": 5,
+      "levelLabel": "Level 5",
+      "tier": "B"
+    },
+    "match": true
+  },
+  {
+    "person": 21,
+    "films": [
+      "Total Recall (1990)",
+      "Challengers",
+      "Glengarry Glen Ross",
+      "Dawn of the Planet of the Apes"
+    ],
+    "expected": {
+      "build": "Advanced Casual",
+      "level": 5,
+      "tier": "C",
+      "levelLabel": "Level 5"
+    },
+    "actual": {
+      "build": "Advanced Casual",
+      "level": 5,
+      "levelLabel": "Level 5",
+      "tier": "C"
+    },
+    "match": true
+  },
+  {
+    "person": 22,
+    "films": [
+      "Clerks",
+      "Return of the Jedi",
+      "Looney Tunes: Back in Action",
+      "Fanboys"
+    ],
+    "expected": {
+      "build": "Star Wars Fanboy",
+      "level": 5,
+      "tier": "C",
+      "levelLabel": "Level 5"
+    },
+    "actual": {
+      "build": "Star Wars Fanboy",
+      "level": 5,
+      "levelLabel": "Level 5",
+      "tier": "C"
+    },
+    "match": true
+  },
+  {
+    "person": 23,
+    "films": [
+      "The Matrix",
+      "Fear and Loathing in Las Vegas",
+      "The NeverEnding Story",
+      "The Good, the Bad and the Ugly"
+    ],
+    "expected": {
+      "build": "Psychedelic Nerd",
+      "level": 5,
+      "tier": "A",
+      "levelLabel": "Level 5"
+    },
+    "actual": {
+      "build": "Psychedelic Nerd",
+      "level": 5,
+      "levelLabel": "Level 5",
+      "tier": "A"
+    },
+    "match": true
+  },
+  {
+    "person": 24,
+    "films": [
+      "The Shawshank Redemption",
+      "Forrest Gump",
+      "Vertigo",
+      "St. Elmo's Fire"
+    ],
+    "expected": {
+      "build": "Modded IMDb Starter Pack",
+      "level": 5,
+      "tier": "A",
+      "levelLabel": "Level 5"
+    },
+    "actual": {
+      "build": "Modded IMDb Starter Pack",
+      "level": 5,
+      "levelLabel": "Level 5",
+      "tier": "A"
+    },
+    "match": true
+  },
+  {
+    "person": 25,
+    "films": [
+      "Girls Just Want to Have Fun",
+      "The Princess Bride",
+      "Zoolander",
+      "Romy and Michele's High School Reunion"
+    ],
+    "expected": {
+      "build": "Guilty Pleasure",
+      "level": 5,
+      "tier": "B",
+      "levelLabel": "Level 5"
+    },
+    "actual": {
+      "build": "Guilty Pleasure",
+      "level": 5,
+      "levelLabel": "Level 5",
+      "tier": "B"
+    },
+    "match": true
+  },
+  {
+    "person": 26,
+    "films": [
+      "Gone Girl",
+      "Lady Bird",
+      "The Worst Person in the World",
+      "Twilight"
+    ],
+    "expected": {
+      "build": "Zoomer",
+      "level": 5,
+      "tier": "B",
+      "levelLabel": "Level 5"
+    },
+    "actual": {
+      "build": "Zoomer",
+      "level": 5,
+      "levelLabel": "Level 5",
+      "tier": "B"
+    },
+    "match": true
+  },
+  {
+    "person": 27,
+    "films": [
+      "Almost Famous",
+      "Forrest Gump",
+      "Hook",
+      "Interview with the Vampire"
+    ],
+    "expected": {
+      "build": "Boomer Nostalgia",
+      "level": 5,
+      "tier": "A",
+      "levelLabel": "Level 5"
+    },
+    "actual": {
+      "build": "Boomer Nostalgia",
+      "level": 5,
+      "levelLabel": "Level 5",
+      "tier": "A"
+    },
+    "match": true
+  },
+  {
+    "person": 28,
+    "films": [
+      "Pulp Fiction",
+      "The Birdcage",
+      "The Deer Hunter",
+      "Princess Mononoke"
+    ],
+    "expected": {
+      "build": "Cinephile",
+      "level": 5,
+      "tier": "A",
+      "levelLabel": "Level 5"
+    },
+    "actual": {
+      "build": "Cinephile",
+      "level": 5,
+      "levelLabel": "Level 5",
+      "tier": "A"
+    },
+    "match": true
+  },
+  {
+    "person": 29,
+    "films": [
+      "Rosemary's Baby",
+      "Boogie Nights",
+      "The Shining",
+      "Pulp Fiction"
+    ],
+    "expected": {
+      "build": "Edgelord Cinephile Hybrid",
+      "level": 5,
+      "tier": "A",
+      "levelLabel": "Level 5"
+    },
+    "actual": {
+      "build": "Edgelord Cinephile Hybrid",
+      "level": 5,
+      "levelLabel": "Level 5",
+      "tier": "A"
+    },
+    "match": true
+  },
+  {
+    "person": 30,
+    "films": [
+      "La Haine",
+      "Barry Lyndon",
+      "The Passion of Joan of Arc",
+      "Paris, Texas"
+    ],
+    "expected": {
+      "build": "Art Connoisseur",
+      "level": 5,
+      "tier": "C",
+      "levelLabel": "Level 5"
+    },
+    "actual": {
+      "build": "Art Connoisseur",
+      "level": 5,
+      "levelLabel": "Level 5",
+      "tier": "C"
+    },
+    "match": true
+  },
+  {
+    "person": 31,
+    "films": [
+      "Star Wars",
+      "All That Jazz",
+      "Excalibur",
+      "Blue Velvet"
+    ],
+    "expected": {
+      "build": "Arthouse Nerd Hybrid",
+      "level": 5,
+      "tier": "S",
+      "levelLabel": "Level 5"
+    },
+    "actual": {
+      "build": "Arthouse Nerd Hybrid",
+      "level": 5,
+      "levelLabel": "Level 5",
+      "tier": "S"
+    },
+    "match": true
+  },
+  {
+    "person": 32,
+    "films": [
+      "The Godfather",
+      "Paris, Texas",
+      "3 Women",
+      "Persona"
+    ],
+    "expected": {
+      "build": "Psychedelic Film Bro",
+      "level": 5,
+      "tier": "S",
+      "levelLabel": "Level 5"
+    },
+    "actual": {
+      "build": "Psychedelic Film Bro",
+      "level": 5,
+      "levelLabel": "Level 5",
+      "tier": "S"
+    },
+    "match": true
+  },
+  {
+    "person": 33,
+    "films": [
+      "Perfect Blue",
+      "Mulholland Drive",
+      "Requiem for a Dream",
+      "The Lord of the Rings: The Return of the King"
+    ],
+    "expected": {
+      "build": "Psychedelic",
+      "level": 6,
+      "tier": "A",
+      "levelLabel": "Level 6"
+    },
+    "actual": {
+      "build": "Psychedelic",
+      "level": 6,
+      "levelLabel": "Level 6",
+      "tier": "A"
+    },
+    "match": true
+  },
+  {
+    "person": 34,
+    "films": [
+      "Bram Stoker's Dracula",
+      "The Crow",
+      "The Rocky Horror Picture Show",
+      "Scarface"
+    ],
+    "expected": {
+      "build": "Gothic Frat",
+      "level": 6,
+      "tier": "A",
+      "levelLabel": "Level 6"
+    },
+    "actual": {
+      "build": "Gothic Frat",
+      "level": 6,
+      "levelLabel": "Level 6",
+      "tier": "A"
+    },
+    "match": true
+  },
+  {
+    "person": 35,
+    "films": [
+      "Police Academy",
+      "Police Academy 2",
+      "Police Academy 3",
+      "Police Academy 4"
+    ],
+    "expected": {
+      "build": "Single Franchise",
+      "level": 6,
+      "tier": "F",
+      "levelLabel": "Level 6"
+    },
+    "actual": {
+      "build": "Single Franchise",
+      "level": 6,
+      "levelLabel": "Level 6",
+      "tier": "F"
+    },
+    "match": true
+  },
+  {
+    "person": 36,
+    "films": [
+      "E.T. the Extra-Terrestrial",
+      "Indiana Jones and the Last Crusade",
+      "Mulholland Drive",
+      "Eyes Wide Shut"
+    ],
+    "expected": {
+      "build": "Legendary Directors",
+      "level": 6,
+      "tier": "S",
+      "levelLabel": "Level 6"
+    },
+    "actual": {
+      "build": "Legendary Directors",
+      "level": 6,
+      "levelLabel": "Level 6",
+      "tier": "S"
+    },
+    "match": true
+  },
+  {
+    "person": 37,
+    "films": [
+      "The Big Lebowski",
+      "Clueless",
+      "Terminator 2: Judgment Day",
+      "The Last Detail"
+    ],
+    "expected": {
+      "build": "Comedy Connoisseur",
+      "level": 6,
+      "tier": "B",
+      "levelLabel": "Level 6"
+    },
+    "actual": {
+      "build": "Comedy Connoisseur",
+      "level": 6,
+      "levelLabel": "Level 6",
+      "tier": "B"
+    },
+    "match": true
+  },
+  {
+    "person": 38,
+    "films": [
+      "Akira",
+      "Bad Boys",
+      "Rounders",
+      "Devil in a Blue Dress"
+    ],
+    "expected": {
+      "build": "Action Connoisseur",
+      "level": 6,
+      "tier": "B",
+      "levelLabel": "Level 6"
+    },
+    "actual": {
+      "build": "Action Connoisseur",
+      "level": 6,
+      "levelLabel": "Level 6",
+      "tier": "B"
+    },
+    "match": true
+  },
+  {
+    "person": 39,
+    "films": [
+      "Blended",
+      "Saltburn",
+      "Suddenly, Last Summer",
+      "The NeverEnding Story"
+    ],
+    "expected": {
+      "build": "Guilty Pleasure",
+      "level": 6,
+      "tier": "A",
+      "levelLabel": "Level 6"
+    },
+    "actual": {
+      "build": "Guilty Pleasure",
+      "level": 6,
+      "levelLabel": "Level 6",
+      "tier": "A"
+    },
+    "match": true
+  },
+  {
+    "person": 40,
+    "films": [
+      "An American Werewolf in London",
+      "Phantom Thread",
+      "Quadrophenia",
+      "Indiana Jones and the Last Crusade"
+    ],
+    "expected": {
+      "build": "Film School",
+      "level": 6,
+      "tier": "A",
+      "levelLabel": "Level 6"
+    },
+    "actual": {
+      "build": "Film School",
+      "level": 6,
+      "levelLabel": "Level 6",
+      "tier": "A"
+    },
+    "match": true
+  },
+  {
+    "person": 41,
+    "films": [
+      "Eternal Sunshine of the Spotless Mind",
+      "When Harry Met Sally",
+      "Dekalog",
+      "Flubber"
+    ],
+    "expected": {
+      "build": "Quirky",
+      "level": 6,
+      "tier": "A",
+      "levelLabel": "Level 6"
+    },
+    "actual": {
+      "build": "Quirky",
+      "level": 6,
+      "levelLabel": "Level 6",
+      "tier": "A"
+    },
+    "match": true
+  },
+  {
+    "person": 42,
+    "films": [
+      "Lincoln",
+      "Casablanca",
+      "Chinatown",
+      "House (1977)"
+    ],
+    "expected": {
+      "build": "Dad / Cinephile Dad",
+      "level": 7,
+      "tier": "A",
+      "levelLabel": "Level 7"
+    },
+    "actual": {
+      "build": "Dad / Cinephile Dad",
+      "level": 7,
+      "levelLabel": "Level 7",
+      "tier": "A"
+    },
+    "match": true
+  },
+  {
+    "person": 43,
+    "films": [
+      "The Holy Mountain",
+      "Love Exposure",
+      "The Tree of Life",
+      "Wedding Crashers"
+    ],
+    "expected": {
+      "build": "Enlightened",
+      "level": 7,
+      "tier": "S",
+      "levelLabel": "Level 7"
+    },
+    "actual": {
+      "build": "Enlightened",
+      "level": 7,
+      "levelLabel": "Level 7",
+      "tier": "S"
+    },
+    "match": true
+  },
+  {
+    "person": 44,
+    "films": [
+      "East of Eden",
+      "Rebel Without a Cause",
+      "A Place in the Sun",
+      "The Wild One"
+    ],
+    "expected": {
+      "build": "Old Head / 1950s Purist",
+      "level": 7,
+      "tier": "C",
+      "levelLabel": "Level 7"
+    },
+    "actual": {
+      "build": "Old Head / 1950s Purist",
+      "level": 7,
+      "levelLabel": "Level 7",
+      "tier": "C"
+    },
+    "match": true
+  },
+  {
+    "person": 45,
+    "films": [
+      "2001: A Space Odyssey",
+      "Vertigo",
+      "Taxi Driver",
+      "The Big Lebowski"
+    ],
+    "expected": {
+      "build": "Cinephile",
+      "level": 7,
+      "tier": "A",
+      "levelLabel": "Level 7"
+    },
+    "actual": {
+      "build": "Cinephile",
+      "level": 7,
+      "levelLabel": "Level 7",
+      "tier": "A"
+    },
+    "match": true
+  },
+  {
+    "person": 46,
+    "films": [
+      "Casablanca",
+      "The Wizard of Oz",
+      "Home Alone",
+      "The Dreamers"
+    ],
+    "expected": {
+      "build": "Old Head",
+      "level": 7,
+      "tier": "A",
+      "levelLabel": "Level 7"
+    },
+    "actual": {
+      "build": "Old Head",
+      "level": 7,
+      "levelLabel": "Level 7",
+      "tier": "A"
+    },
+    "match": true
+  },
+  {
+    "person": 47,
+    "films": [
+      "The Seventh Seal",
+      "Andrei Rublev",
+      "Mishima: A Life in Four Chapters",
+      "Mean Girls"
+    ],
+    "expected": {
+      "build": "Cinephile",
+      "level": 8,
+      "tier": "S",
+      "levelLabel": "Level 8"
+    },
+    "actual": {
+      "build": "Cinephile",
+      "level": 8,
+      "levelLabel": "Level 8",
+      "tier": "S"
+    },
+    "match": true
+  },
+  {
+    "person": 48,
+    "films": [
+      "Barry Lyndon",
+      "Scenes from a Marriage",
+      "A Woman Under the Influence",
+      "Serial Mom"
+    ],
+    "expected": {
+      "build": "Cinephile",
+      "level": 8,
+      "tier": "S",
+      "levelLabel": "Level 8"
+    },
+    "actual": {
+      "build": "Cinephile",
+      "level": 8,
+      "levelLabel": "Level 8",
+      "tier": "S"
+    },
+    "match": true
+  },
+  {
+    "person": 49,
+    "films": [
+      "Sunset Boulevard",
+      "Psycho",
+      "Back to the Future",
+      "The Talented Mr. Ripley"
+    ],
+    "expected": {
+      "build": "Film Connoisseur",
+      "level": 8,
+      "tier": "A",
+      "levelLabel": "Level 8"
+    },
+    "actual": {
+      "build": "Film Connoisseur",
+      "level": 8,
+      "levelLabel": "Level 8",
+      "tier": "A"
+    },
+    "match": true
+  },
+  {
+    "person": 50,
+    "films": [
+      "Wicked (2024)",
+      "Nashville",
+      "The Grand Budapest Hotel",
+      "2001: A Space Odyssey"
+    ],
+    "expected": {
+      "build": "Jeff Goldblum",
+      "level": 8,
+      "tier": "A",
+      "levelLabel": "Level 8"
+    },
+    "actual": {
+      "build": "Jeff Goldblum",
+      "level": 8,
+      "levelLabel": "Level 8",
+      "tier": "A"
+    },
+    "match": true
+  },
+  {
+    "person": 51,
+    "films": [
+      "The Shining",
+      "Get Out",
+      "Steel Magnolias",
+      "The Graduate"
+    ],
+    "expected": {
+      "build": "Horror Connoisseur / Romance Enthusiast Hybrid",
+      "level": 8,
+      "tier": "S",
+      "levelLabel": "Level 8"
+    },
+    "actual": {
+      "build": "Horror Connoisseur / Romance Enthusiast Hybrid",
+      "level": 8,
+      "levelLabel": "Level 8",
+      "tier": "S"
+    },
+    "match": true
+  },
+  {
+    "person": 52,
+    "films": [
+      "Cinema Paradiso",
+      "In the Mood for Love",
+      "Red Sorghum",
+      "The Godfather"
+    ],
+    "expected": {
+      "build": "Cinephile",
+      "level": 9,
+      "tier": "S",
+      "levelLabel": "Level 9"
+    },
+    "actual": {
+      "build": "Cinephile",
+      "level": 9,
+      "levelLabel": "Level 9",
+      "tier": "S"
+    },
+    "match": true
+  },
+  {
+    "person": 53,
+    "films": [
+      "The Good, the Bad and the Ugly",
+      "Taxi Driver",
+      "Blow Out",
+      "Rio Bravo"
+    ],
+    "expected": {
+      "build": "Film Bro",
+      "level": 9,
+      "tier": "B",
+      "levelLabel": "Level 9"
+    },
+    "actual": {
+      "build": "Film Bro",
+      "level": 9,
+      "levelLabel": "Level 9",
+      "tier": "B"
+    },
+    "match": true
+  },
+  {
+    "person": 54,
+    "films": [
+      "Sharknado",
+      "Sharknado 2: The Second One",
+      "Sharknado 3: Oh Hell No!",
+      "Morbius"
+    ],
+    "expected": {
+      "build": "Unironic Brain Rot",
+      "level": 9,
+      "tier": "S",
+      "levelLabel": "Level 9"
+    },
+    "actual": {
+      "build": "Unironic Brain Rot",
+      "level": 9,
+      "levelLabel": "Level 9",
+      "tier": "S"
+    },
+    "match": true
+  },
+  {
+    "person": 55,
+    "films": [
+      "Shrek",
+      "Shrek 2",
+      "Shrek the Third",
+      "Shrek Forever After"
+    ],
+    "expected": {
+      "build": "Shrek Supremacist",
+      "level": 9,
+      "tier": "C",
+      "levelLabel": "Level 9"
+    },
+    "actual": {
+      "build": "Shrek Supremacist",
+      "level": 9,
+      "levelLabel": "Level 9",
+      "tier": "C"
+    },
+    "match": true
+  },
+  {
+    "person": 56,
+    "films": [
+      "Interstellar",
+      "Inception",
+      "Star Wars: Episode III - Revenge of the Sith",
+      "The Simpsons Movie"
+    ],
+    "expected": {
+      "build": "Christopher Nolan Fanboy",
+      "level": null,
+      "tier": "C",
+      "levelLabel": "Unnumbered"
+    },
+    "actual": {
+      "build": "Christopher Nolan Fanboy",
+      "level": 9,
+      "levelLabel": "Unnumbered",
+      "tier": "C"
+    },
+    "match": true
+  },
+  {
+    "person": 57,
+    "films": [
+      "The Cabinet of Dr. Caligari",
+      "Fast & Furious 6",
+      "The Searchers",
+      "I Saw the TV Glow"
+    ],
+    "expected": {
+      "build": "Jack-of-All-Trades Hybrid",
+      "level": null,
+      "tier": "A",
+      "levelLabel": "Unnumbered"
+    },
+    "actual": {
+      "build": "Jack-of-All-Trades Hybrid",
+      "level": 5,
+      "levelLabel": "Unnumbered",
+      "tier": "A"
+    },
+    "match": true
+  },
+  {
+    "person": 58,
+    "films": [
+      "The Babadook",
+      "We Need to Talk About Kevin",
+      "I Origins",
+      "Drive"
+    ],
+    "expected": {
+      "build": "Edgelord",
+      "level": null,
+      "tier": "B",
+      "levelLabel": "Unnumbered"
+    },
+    "actual": {
+      "build": "Edgelord",
+      "level": 4,
+      "levelLabel": "Unnumbered",
+      "tier": "B"
+    },
+    "match": true
+  },
+  {
+    "person": 59,
+    "films": [
+      "2001: A Space Odyssey",
+      "Star Wars",
+      "Blade Runner",
+      "Quest for Fire"
+    ],
+    "expected": {
+      "build": "Nerd",
+      "level": null,
+      "tier": "A",
+      "levelLabel": "Unnumbered"
+    },
+    "actual": {
+      "build": "Nerd",
+      "level": 5,
+      "levelLabel": "Unnumbered",
+      "tier": "A"
+    },
+    "match": true
+  },
+  {
+    "person": 60,
+    "films": [
+      "Jaws",
+      "The Matrix",
+      "Old Yeller",
+      "Once Around"
+    ],
+    "expected": {
+      "build": "Dad Movie",
+      "level": null,
+      "tier": "A",
+      "levelLabel": "Unnumbered"
+    },
+    "actual": {
+      "build": "Dad Movie",
+      "level": 2,
+      "levelLabel": "Unnumbered",
+      "tier": "A"
+    },
+    "match": true
+  },
+  {
+    "person": 61,
+    "films": [
+      "Once Upon a Time in Hollywood",
+      "Boogie Nights",
+      "Almost Famous",
+      "Do the Right Thing"
+    ],
+    "expected": {
+      "build": "Boomer Nostalgia",
+      "level": null,
+      "tier": "C",
+      "levelLabel": "Unnumbered"
+    },
+    "actual": {
+      "build": "Boomer Nostalgia",
+      "level": 9,
+      "levelLabel": "Unnumbered",
+      "tier": "C"
+    },
+    "match": true
+  },
+  {
+    "person": 62,
+    "films": [
+      "The Goonies",
+      "The Incredibles",
+      "The Muppet Christmas Carol",
+      "Willy Wonka & the Chocolate Factory"
+    ],
+    "expected": {
+      "build": "Childhood Nostalgia",
+      "level": null,
+      "tier": "F",
+      "levelLabel": "Unnumbered"
+    },
+    "actual": {
+      "build": "Childhood Nostalgia",
+      "level": 4,
+      "levelLabel": "Unnumbered",
+      "tier": "F"
+    },
+    "match": true
+  }
+]

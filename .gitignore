@@ -17,3 +17,23 @@ Thumbs.db
 # IDE
 .vscode/
 .idea/
+
+# Local AI agent skills/workflows
+.agent/
+.agents/
+context.txt
+.dev.vars
+
+# Delta 7 cleanup
+node_modules/
+.wrangler/
+.dev.vars
+.env*
+!.env.example
+.vercel/
+.agent/
+.agents/
+dev/out/
+dev/examples.md
+*.log
+.DS_Store

@@ -1,0 +1,4112 @@
+[
+  {
+    "tmdb_id": 62,
+    "title": "2001: A Space Odyssey",
+    "original_title": "2001: A Space Odyssey",
+    "release_year": 1968,
+    "runtime": 149,
+    "vote_average": 8.042,
+    "vote_count": 13251,
+    "popularity": 22.7795,
+    "original_language": "en",
+    "genres": [
+      "Science Fiction",
+      "Mystery",
+      "Adventure"
+    ],
+    "directors": [
+      "Stanley Kubrick"
+    ],
+    "writers": [
+      "Arthur C. Clarke",
+      "Stanley Kubrick"
+    ],
+    "cast": [
+      "Keir Dullea",
+      "Gary Lockwood",
+      "William Sylvester",
+      "Douglas Rain",
+      "Daniel Richter"
+    ],
+    "production_companies": [
+      "Stanley Kubrick Productions",
+      "Metro-Goldwyn-Mayer"
+    ],
+    "countries": [
+      "GB",
+      "US"
+    ],
+    "keywords": [
+      "man vs machine",
+      "moon",
+      "jupiter",
+      "artificial intelligence (a.i.)",
+      "based on novel or book",
+      "technology",
+      "super computer",
+      "space travel",
+      "space mission",
+      "moon base",
+      "astronaut",
+      "evolution",
+      "monolith",
+      "space station",
+      "space opera",
+      "philosophical",
+      "2000s",
+      "ai rebellion",
+      "suspenseful",
+      "complicated",
+      "metrocolor"
+    ],
+    "belongs_to_collection": {
+      "id": 4438,
+      "name": "The Space Odyssey Series"
+    },
+    "poster_path": "/ve72VxNqjGM69Uky4WTo2bK6rfq.jpg",
+    "query": "2001: A Space Odyssey",
+    "source_item_types": [
+      "Legendary item",
+      "OP item"
+    ]
+  },
+  {
+    "tmdb_id": 29845,
+    "title": "A Woman Under the Influence",
+    "original_title": "A Woman Under the Influence",
+    "release_year": 1974,
+    "runtime": 155,
+    "vote_average": 7.729,
+    "vote_count": 597,
+    "popularity": 3.3409,
+    "original_language": "en",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "directors": [
+      "John Cassavetes"
+    ],
+    "writers": [
+      "John Cassavetes"
+    ],
+    "cast": [
+      "Gena Rowlands",
+      "Peter Falk",
+      "Fred Draper",
+      "Lady Rowlands",
+      "Katherine Cassavetes"
+    ],
+    "production_companies": [
+      "Faces International Films"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "mental breakdown",
+      "unfaithfulness",
+      "los angeles, california",
+      "tense",
+      "ambivalent",
+      "cruel",
+      "disheartening"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/6EJ4JoTxnH1QmGTE9pPzgtW1cLW.jpg",
+    "query": "A Woman Under the Influence",
+    "source_item_types": [
+      "Legendary item",
+      "OP item"
+    ]
+  },
+  {
+    "tmdb_id": 786,
+    "title": "Almost Famous",
+    "original_title": "Almost Famous",
+    "release_year": 2000,
+    "runtime": 124,
+    "vote_average": 7.509,
+    "vote_count": 3327,
+    "popularity": 9.5871,
+    "original_language": "en",
+    "genres": [
+      "Drama",
+      "Music"
+    ],
+    "directors": [
+      "Cameron Crowe"
+    ],
+    "writers": [
+      "Cameron Crowe"
+    ],
+    "cast": [
+      "Billy Crudup",
+      "Frances McDormand",
+      "Kate Hudson",
+      "Jason Lee",
+      "Patrick Fugit"
+    ],
+    "production_companies": [
+      "Columbia Pictures",
+      "DreamWorks Pictures",
+      "Vinyl Films"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "rock 'n' roll",
+      "drug addiction",
+      "groupie",
+      "music journalist",
+      "based on true story",
+      "coming of age",
+      "promiscuity",
+      "on the road",
+      "rock band",
+      "domineering mother",
+      "reconciliation",
+      "semi autobiographical",
+      "innocence lost",
+      "bus trip",
+      "aspiring writer",
+      "music tour",
+      "mischievous",
+      "cautionary",
+      "teenager",
+      "amused",
+      "celebratory",
+      "frustrated",
+      "powerful"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/3rrkyLYbgLj84AYvjhdcJot4JPx.jpg",
+    "query": "Almost Famous",
+    "source_item_types": [
+      "Core / Signature item"
+    ]
+  },
+  {
+    "tmdb_id": 895,
+    "title": "Andrei Rublev",
+    "original_title": "Андрей Рублёв",
+    "release_year": 1966,
+    "runtime": 183,
+    "vote_average": 7.9,
+    "vote_count": 1001,
+    "popularity": 4.0153,
+    "original_language": "ru",
+    "genres": [
+      "Drama",
+      "History"
+    ],
+    "directors": [
+      "Andrei Tarkovsky"
+    ],
+    "writers": [
+      "Andrei Konchalovsky",
+      "Andrei Tarkovsky"
+    ],
+    "cast": [
+      "Anatoliy Solonitsyn",
+      "Ivan Lapikov",
+      "Mykola Hrynko",
+      "Nikolai Sergeyev",
+      "Irma Raush"
+    ],
+    "production_companies": [
+      "Mosfilm"
+    ],
+    "countries": [
+      "SU"
+    ],
+    "keywords": [
+      "rape",
+      "christianity",
+      "monk",
+      "artist",
+      "cathedral",
+      "crucifixion",
+      "famine",
+      "painter",
+      "icon",
+      "biography",
+      "tatars",
+      "teacher",
+      "bell",
+      "black and white",
+      "torture",
+      "massacre",
+      "brutality",
+      "middle ages (476-1453)",
+      "monastery",
+      "tartar",
+      "bell maker",
+      "15th century",
+      "religious vow"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/jUihkn16SwPPIjuOyo6orHWUep6.jpg",
+    "query": "Andrei Rublev",
+    "source_item_types": [
+      "Legendary item",
+      "OP item"
+    ]
+  },
+  {
+    "tmdb_id": 105,
+    "title": "Back to the Future",
+    "original_title": "Back to the Future",
+    "release_year": 1985,
+    "runtime": 116,
+    "vote_average": 8.332,
+    "vote_count": 22925,
+    "popularity": 30.7501,
+    "original_language": "en",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Robert Zemeckis"
+    ],
+    "writers": [
+      "Bob Gale",
+      "Robert Zemeckis"
+    ],
+    "cast": [
+      "Michael J. Fox",
+      "Christopher Lloyd",
+      "Crispin Glover",
+      "Lea Thompson",
+      "Claudia Wells"
+    ],
+    "production_companies": [
+      "Universal Pictures",
+      "Amblin Entertainment"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "flying car",
+      "race against time",
+      "clock tower",
+      "car race",
+      "lightning",
+      "guitar",
+      "inventor",
+      "journey in the past",
+      "invention",
+      "time travel",
+      "bullying",
+      "time machine",
+      "mad scientist",
+      "love",
+      "fish out of water",
+      "terrorism",
+      "teenage love",
+      "destiny",
+      "burlesque",
+      "hidden identity",
+      "teenage life",
+      "changing the past or future",
+      "kids",
+      "1950s",
+      "lighthearted",
+      "excited",
+      "optimistic"
+    ],
+    "belongs_to_collection": {
+      "id": 264,
+      "name": "Back to the Future Collection"
+    },
+    "poster_path": "/vN5B5WgYscRGcQpVhHl6p9DDTP0.jpg",
+    "query": "Back to the Future",
+    "source_item_types": [
+      "OP item"
+    ]
+  },
+  {
+    "tmdb_id": 397837,
+    "title": "Before I Fall",
+    "original_title": "Before I Fall",
+    "release_year": 2017,
+    "runtime": 98,
+    "vote_average": 6.966,
+    "vote_count": 3622,
+    "popularity": 4.9898,
+    "original_language": "en",
+    "genres": [
+      "Drama",
+      "Fantasy"
+    ],
+    "directors": [
+      "Ry Russo-Young"
+    ],
+    "writers": [
+      "Maria Maggenti"
+    ],
+    "cast": [
+      "Zoey Deutch",
+      "Kian Lawley",
+      "Halston Sage",
+      "Elena Kampouris",
+      "Jennifer Beals"
+    ],
+    "production_companies": [
+      "Jon Shestack Productions",
+      "Awesomeness Films"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "suicide",
+      "based on novel or book",
+      "time loop",
+      "female protagonist",
+      "mumblecore",
+      "teen drama",
+      "based on young adult novel"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/eowzonDJMCuNXoJGVkP9Z7oCmiM.jpg",
+    "query": "Before I Fall",
+    "source_item_types": [
+      "Rare Drop",
+      "DLC item (2017)"
+    ]
+  },
+  {
+    "tmdb_id": 78,
+    "title": "Blade Runner",
+    "original_title": "Blade Runner",
+    "release_year": 1982,
+    "runtime": 118,
+    "vote_average": 7.935,
+    "vote_count": 15787,
+    "popularity": 25.8908,
+    "original_language": "en",
+    "genres": [
+      "Science Fiction",
+      "Drama",
+      "Thriller"
+    ],
+    "directors": [
+      "Ridley Scott"
+    ],
+    "writers": [
+      "Hampton Fancher",
+      "David Webb Peoples"
+    ],
+    "cast": [
+      "Harrison Ford",
+      "Rutger Hauer",
+      "Sean Young",
+      "Edward James Olmos",
+      "M. Emmet Walsh"
+    ],
+    "production_companies": [
+      "Shaw Brothers",
+      "The Ladd Company",
+      "Warner Bros. Pictures"
+    ],
+    "countries": [
+      "US",
+      "HK",
+      "GB"
+    ],
+    "keywords": [
+      "android",
+      "flying car",
+      "bounty hunter",
+      "artificial intelligence (a.i.)",
+      "genetics",
+      "based on novel or book",
+      "dystopia",
+      "futuristic",
+      "fugitive",
+      "cyberpunk",
+      "los angeles, california",
+      "alcoholic",
+      "origami",
+      "unicorn",
+      "tech noir",
+      "humanity",
+      "neo-noir",
+      "grim",
+      "human clone",
+      "humanoid robot",
+      "blade runner",
+      "2010s",
+      "suspenseful",
+      "admiring",
+      "excited",
+      "cult movie"
+    ],
+    "belongs_to_collection": {
+      "id": 422837,
+      "name": "Blade Runner Collection"
+    },
+    "poster_path": "/63N9uy8nd9j7Eog2axPQ8lbr3Wj.jpg",
+    "query": "Blade Runner",
+    "source_item_types": [
+      "Self-Credit item"
+    ]
+  },
+  {
+    "tmdb_id": 335984,
+    "title": "Blade Runner 2049",
+    "original_title": "Blade Runner 2049",
+    "release_year": 2017,
+    "runtime": 164,
+    "vote_average": 7.617,
+    "vote_count": 16198,
+    "popularity": 40.9893,
+    "original_language": "en",
+    "genres": [
+      "Science Fiction",
+      "Drama"
+    ],
+    "directors": [
+      "Denis Villeneuve"
+    ],
+    "writers": [
+      "Hampton Fancher",
+      "Michael Green"
+    ],
+    "cast": [
+      "Ryan Gosling",
+      "Harrison Ford",
+      "Ana de Armas",
+      "Dave Bautista",
+      "Robin Wright"
+    ],
+    "production_companies": [
+      "Alcon Entertainment",
+      "Columbia Pictures",
+      "Scott Free Productions",
+      "Bud Yorkin Productions",
+      "Torridon Films",
+      "16:14 Entertainment"
+    ],
+    "countries": [
+      "CA",
+      "GB",
+      "US"
+    ],
+    "keywords": [
+      "future",
+      "android",
+      "bounty hunter",
+      "artificial intelligence (a.i.)",
+      "dystopia",
+      "sequel",
+      "cyberpunk",
+      "transhumanism",
+      "los angeles, california",
+      "las vegas",
+      "tech noir",
+      "cyber thriller",
+      "humanoid robot",
+      "blade runner",
+      "2040s",
+      "slow burn"
+    ],
+    "belongs_to_collection": {
+      "id": 422837,
+      "name": "Blade Runner Collection"
+    },
+    "poster_path": "/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg",
+    "query": "Blade Runner 2049",
+    "source_item_types": [
+      "Legendary item",
+      "OP item"
+    ]
+  },
+  {
+    "tmdb_id": 289,
+    "title": "Casablanca",
+    "original_title": "Casablanca",
+    "release_year": 1943,
+    "runtime": 102,
+    "vote_average": 8.145,
+    "vote_count": 6395,
+    "popularity": 13.2595,
+    "original_language": "en",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "directors": [
+      "Michael Curtiz"
+    ],
+    "writers": [
+      "Philip G. Epstein",
+      "Julius J. Epstein",
+      "Howard E. Koch"
+    ],
+    "cast": [
+      "Humphrey Bogart",
+      "Ingrid Bergman",
+      "Paul Henreid",
+      "Claude Rains",
+      "Conrad Veidt"
+    ],
+    "production_companies": [
+      "Warner Bros. Pictures"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "corruption",
+      "nazi",
+      "escape",
+      "love triangle",
+      "resistance",
+      "spy",
+      "patriotism",
+      "casablanca, morocco",
+      "vichy regime",
+      "visa",
+      "nationalism",
+      "world war ii",
+      "morocco",
+      "film noir",
+      "black and white",
+      "war",
+      "psychological drama",
+      "romantic"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/lGCEKlJo2CnWydQj7aamY7s1S7Q.jpg",
+    "query": "Casablanca",
+    "source_item_types": [
+      "OP item"
+    ]
+  },
+  {
+    "tmdb_id": 829,
+    "title": "Chinatown",
+    "original_title": "Chinatown",
+    "release_year": 1974,
+    "runtime": 130,
+    "vote_average": 7.909,
+    "vote_count": 4540,
+    "popularity": 9.5402,
+    "original_language": "en",
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "directors": [
+      "Roman Polanski"
+    ],
+    "writers": [
+      "Robert Towne",
+      "Roman Polanski"
+    ],
+    "cast": [
+      "Jack Nicholson",
+      "Faye Dunaway",
+      "John Huston",
+      "Perry Lopez",
+      "Burt Young"
+    ],
+    "production_companies": [
+      "Paramount Pictures",
+      "Long Road Productions",
+      "Robert Evans Productions"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "dying and death",
+      "sea",
+      "pedophilia",
+      "rape",
+      "mistake in person",
+      "river",
+      "chinatown",
+      "barrage",
+      "femme fatale",
+      "conspiracy",
+      "whodunit",
+      "los angeles, california",
+      "private detective",
+      "neo-noir",
+      "bitter"
+    ],
+    "belongs_to_collection": {
+      "id": 359005,
+      "name": "The Jake Gittes Collection"
+    },
+    "poster_path": "/kZRSP3FmOcq0xnBulqpUQngJUXY.jpg",
+    "query": "Chinatown",
+    "source_item_types": [
+      "Legendary item",
+      "OP item"
+    ]
+  },
+  {
+    "tmdb_id": 15,
+    "title": "Citizen Kane",
+    "original_title": "Citizen Kane",
+    "release_year": 1941,
+    "runtime": 119,
+    "vote_average": 7.961,
+    "vote_count": 6394,
+    "popularity": 10.9817,
+    "original_language": "en",
+    "genres": [
+      "Mystery",
+      "Drama"
+    ],
+    "directors": [
+      "Orson Welles"
+    ],
+    "writers": [
+      "Orson Welles",
+      "Herman J. Mankiewicz"
+    ],
+    "cast": [
+      "Orson Welles",
+      "Joseph Cotten",
+      "Dorothy Comingore",
+      "Ray Collins",
+      "George Coulouris"
+    ],
+    "production_companies": [
+      "Mercury Productions",
+      "RKO Radio Pictures"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "media tycoon",
+      "florida",
+      "art collector",
+      "newspaper",
+      "capitalist",
+      "journalist",
+      "sleigh",
+      "banker",
+      "american dream",
+      "failure",
+      "money",
+      "black and white",
+      "told in flashback",
+      "snowglobes",
+      "kids",
+      "antagonistic",
+      "based on real person"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/sav0jxhqiH0bPr2vZFU0Kjt2nZL.jpg",
+    "query": "Citizen Kane",
+    "source_item_types": [
+      "Wild Card item"
+    ]
+  },
+  {
+    "tmdb_id": 345,
+    "title": "Eyes Wide Shut",
+    "original_title": "Eyes Wide Shut",
+    "release_year": 1999,
+    "runtime": 159,
+    "vote_average": 7.481,
+    "vote_count": 7544,
+    "popularity": 23.2384,
+    "original_language": "en",
+    "genres": [
+      "Drama",
+      "Thriller",
+      "Mystery"
+    ],
+    "directors": [
+      "Stanley Kubrick"
+    ],
+    "writers": [
+      "Stanley Kubrick",
+      "Frederic Raphael"
+    ],
+    "cast": [
+      "Tom Cruise",
+      "Nicole Kidman",
+      "Sydney Pollack",
+      "Marie Richardson",
+      "Rade Šerbedžija"
+    ],
+    "production_companies": [
+      "Warner Bros. Pictures",
+      "Stanley Kubrick Productions",
+      "Pole Star",
+      "Hobby Films"
+    ],
+    "countries": [
+      "GB",
+      "US"
+    ],
+    "keywords": [
+      "new york city",
+      "prostitute",
+      "based on novel or book",
+      "sexual obsession",
+      "sacrifice",
+      "christmas party",
+      "eroticism",
+      "orgy",
+      "masked ball",
+      "marriage",
+      "secret society",
+      "cult",
+      "marijuana",
+      "conspiracy",
+      "mansion",
+      "doctor",
+      "relationship",
+      "lust",
+      "drugs",
+      "disguise",
+      "illegal prostitution",
+      "sexual desire",
+      "ego",
+      "bribery",
+      "voyeurism",
+      "mysterious",
+      "paranoid",
+      "sex party",
+      "marital crisis",
+      "anxious",
+      "costume shop",
+      "hooker",
+      "bold"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/knEIz1eNGl5MQDbrEAVWA7iRqF9.jpg",
+    "query": "Eyes Wide Shut",
+    "source_item_types": [
+      "Legendary item",
+      "OP item"
+    ]
+  },
+  {
+    "tmdb_id": 13,
+    "title": "Forrest Gump",
+    "original_title": "Forrest Gump",
+    "release_year": 1994,
+    "runtime": 142,
+    "vote_average": 8.461,
+    "vote_count": 31093,
+    "popularity": 32.9176,
+    "original_language": "en",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "directors": [
+      "Robert Zemeckis"
+    ],
+    "writers": [
+      "Eric Roth"
+    ],
+    "cast": [
+      "Tom Hanks",
+      "Robin Wright",
+      "Gary Sinise",
+      "Mykelti Williamson",
+      "Sally Field"
+    ],
+    "production_companies": [
+      "Paramount Pictures",
+      "The Steve Tisch Company",
+      "Wendy Finerman Productions"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "new year's eve",
+      "vietnam war",
+      "vietnam veteran",
+      "mentally disabled",
+      "friendship",
+      "usa president",
+      "washington dc, usa",
+      "post-traumatic stress disorder (ptsd)",
+      "waitress",
+      "based on novel or book",
+      "hippie",
+      "single parent",
+      "parent child relationship",
+      "optimism",
+      "1970s",
+      "drug addiction",
+      "autism",
+      "alabama",
+      "black panther party",
+      "bus stop",
+      "family relationships",
+      "chameleon",
+      "single mother",
+      "military",
+      "anti war protest",
+      "1960s",
+      "simpleton",
+      "college american football",
+      "mother son relationship",
+      "america",
+      "feelgood"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/Cw4hIUIAmSYfK9QfaUW5igp9La.jpg",
+    "query": "Forrest Gump",
+    "source_item_types": [
+      "Core / Signature item"
+    ]
+  },
+  {
+    "tmdb_id": 771,
+    "title": "Home Alone",
+    "original_title": "Home Alone",
+    "release_year": 1990,
+    "runtime": 103,
+    "vote_average": 7.477,
+    "vote_count": 13262,
+    "popularity": 108.0867,
+    "original_language": "en",
+    "genres": [
+      "Comedy",
+      "Family"
+    ],
+    "directors": [
+      "Chris Columbus"
+    ],
+    "writers": [
+      "John Hughes"
+    ],
+    "cast": [
+      "Macaulay Culkin",
+      "Joe Pesci",
+      "Daniel Stern",
+      "John Heard",
+      "Roberts Blossom"
+    ],
+    "production_companies": [
+      "Hughes Entertainment",
+      "20th Century Fox"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "fight",
+      "burglar",
+      "holiday",
+      "home",
+      "tricks",
+      "big family",
+      "alone",
+      "family relationships",
+      "slapstick comedy",
+      "little boy",
+      "snow",
+      "home invasion",
+      "family",
+      "precocious child",
+      "booby trap",
+      "home alone",
+      "suburban chicago",
+      "mischievous child",
+      "forgotten",
+      "trouble",
+      "christmas",
+      "trickery",
+      "kids on their own",
+      "child rescue",
+      "burglars",
+      "kid",
+      "mischievous",
+      "trip",
+      "hilarious",
+      "comedy",
+      "enthusiastic",
+      "joyful",
+      "wet bandits",
+      "plane"
+    ],
+    "belongs_to_collection": {
+      "id": 9888,
+      "name": "Home Alone Collection"
+    },
+    "poster_path": "/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
+    "query": "Home Alone",
+    "source_item_types": [
+      "Generalist / Versatility item"
+    ]
+  },
+  {
+    "tmdb_id": 10191,
+    "title": "How to Train Your Dragon",
+    "original_title": "How to Train Your Dragon",
+    "release_year": 2010,
+    "runtime": 98,
+    "vote_average": 7.868,
+    "vote_count": 15027,
+    "popularity": 24.1842,
+    "original_language": "en",
+    "genres": [
+      "Fantasy",
+      "Adventure",
+      "Animation",
+      "Family"
+    ],
+    "directors": [
+      "Dean DeBlois",
+      "Chris Sanders"
+    ],
+    "writers": [
+      "Dean DeBlois",
+      "Chris Sanders",
+      "William Davies"
+    ],
+    "cast": [
+      "Jay Baruchel",
+      "Gerard Butler",
+      "Craig Ferguson",
+      "America Ferrera",
+      "Jonah Hill"
+    ],
+    "production_companies": [
+      "DreamWorks Animation"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "friendship",
+      "ship",
+      "blacksmith",
+      "island",
+      "based on novel or book",
+      "flying",
+      "arena",
+      "village",
+      "villain",
+      "training",
+      "ignorance",
+      "vikings (norsemen)",
+      "forest",
+      "flight",
+      "nest",
+      "dragon",
+      "battle",
+      "combat",
+      "well",
+      "warrior",
+      "pets",
+      "reflective",
+      "wonder",
+      "playful",
+      "serene",
+      "3d animation",
+      "lighthearted",
+      "intimate",
+      "sentimental",
+      "witty",
+      "hilarious",
+      "romantic",
+      "whimsical",
+      "admiring",
+      "adoring",
+      "amused",
+      "celebratory",
+      "cheerful",
+      "comforting",
+      "compassionate",
+      "euphoric",
+      "excited",
+      "gentle",
+      "hopeful",
+      "optimistic",
+      "powerful",
+      "sincere",
+      "sympathetic",
+      "vibrant"
+    ],
+    "belongs_to_collection": {
+      "id": 89137,
+      "name": "How to Train Your Dragon Collection"
+    },
+    "poster_path": "/ygGmAO60t8GyqUo9xYeYxSZAR3b.jpg",
+    "query": "How to Train Your Dragon",
+    "source_item_types": [
+      "Tutorial item"
+    ]
+  },
+  {
+    "tmdb_id": 82702,
+    "title": "How to Train Your Dragon 2",
+    "original_title": "How to Train Your Dragon 2",
+    "release_year": 2014,
+    "runtime": 102,
+    "vote_average": 7.684,
+    "vote_count": 10877,
+    "popularity": 21.8507,
+    "original_language": "en",
+    "genres": [
+      "Fantasy",
+      "Action",
+      "Adventure",
+      "Animation",
+      "Family"
+    ],
+    "directors": [
+      "Dean DeBlois"
+    ],
+    "writers": [
+      "Dean DeBlois"
+    ],
+    "cast": [
+      "Jay Baruchel",
+      "Cate Blanchett",
+      "Gerard Butler",
+      "Craig Ferguson",
+      "America Ferrera"
+    ],
+    "production_companies": [
+      "DreamWorks Animation"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "rescue",
+      "husband wife relationship",
+      "sacrifice",
+      "parent child relationship",
+      "loss of loved one",
+      "villain",
+      "melancholy",
+      "vikings (norsemen)",
+      "sequel",
+      "dragon",
+      "nostalgic",
+      "warrior",
+      "mysterious",
+      "philosophical",
+      "reflective",
+      "mother son relationship",
+      "loving",
+      "3d animation",
+      "inspirational",
+      "wistful",
+      "intimate",
+      "dramatic",
+      "sentimental",
+      "intense",
+      "romantic",
+      "whimsical",
+      "adoring",
+      "amused",
+      "appreciative",
+      "awestruck",
+      "bewildered",
+      "celebratory",
+      "comforting",
+      "commanding",
+      "compassionate",
+      "enthusiastic",
+      "euphoric",
+      "excited",
+      "exhilarated",
+      "optimistic",
+      "sincere",
+      "tragic",
+      "vibrant"
+    ],
+    "belongs_to_collection": {
+      "id": 89137,
+      "name": "How to Train Your Dragon Collection"
+    },
+    "poster_path": "/d13Uj86LdbDLrfDoHR5aDOFYyJC.jpg",
+    "query": "How to Train Your Dragon 2",
+    "source_item_types": [
+      "DLC item (2024)",
+      "OP item",
+      "Future Legendary prediction",
+      "Tutorial item"
+    ]
+  },
+  {
+    "tmdb_id": 166428,
+    "title": "How to Train Your Dragon: The Hidden World",
+    "original_title": "How to Train Your Dragon: The Hidden World",
+    "release_year": 2019,
+    "runtime": 104,
+    "vote_average": 7.747,
+    "vote_count": 7422,
+    "popularity": 16.381,
+    "original_language": "en",
+    "genres": [
+      "Animation",
+      "Family",
+      "Adventure"
+    ],
+    "directors": [
+      "Dean DeBlois"
+    ],
+    "writers": [
+      "Dean DeBlois"
+    ],
+    "cast": [
+      "Jay Baruchel",
+      "America Ferrera",
+      "F. Murray Abraham",
+      "Cate Blanchett",
+      "Gerard Butler"
+    ],
+    "production_companies": [
+      "DreamWorks Animation"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "based on novel or book",
+      "flying",
+      "villain",
+      "vikings (norsemen)",
+      "sequel",
+      "overpopulation",
+      "dragon",
+      "love interest",
+      "based on children's book",
+      "mysterious",
+      "thoughtful",
+      "somber",
+      "philosophical",
+      "complex",
+      "wonder",
+      "playful",
+      "introspective",
+      "3d animation",
+      "inspirational",
+      "intimate",
+      "joyous",
+      "dramatic",
+      "suspenseful",
+      "witty",
+      "intense",
+      "romantic",
+      "admiring",
+      "adoring",
+      "amused",
+      "appreciative",
+      "approving",
+      "awestruck",
+      "bold",
+      "celebratory",
+      "comforting",
+      "compassionate",
+      "complicated",
+      "enthusiastic",
+      "exuberant",
+      "optimistic",
+      "sincere",
+      "sympathetic",
+      "vibrant"
+    ],
+    "belongs_to_collection": {
+      "id": 89137,
+      "name": "How to Train Your Dragon Collection"
+    },
+    "poster_path": "/xvx4Yhf0DVH8G4LzNISpMfFBDy2.jpg",
+    "query": "How to Train Your Dragon: The Hidden World",
+    "source_item_types": [
+      "Tutorial item"
+    ]
+  },
+  {
+    "tmdb_id": 244267,
+    "title": "I Origins",
+    "original_title": "I Origins",
+    "release_year": 2014,
+    "runtime": 106,
+    "vote_average": 7.555,
+    "vote_count": 3640,
+    "popularity": 5.0563,
+    "original_language": "en",
+    "genres": [
+      "Science Fiction",
+      "Drama"
+    ],
+    "directors": [
+      "Mike Cahill"
+    ],
+    "writers": [
+      "Mike Cahill"
+    ],
+    "cast": [
+      "Michael Pitt",
+      "Brit Marling",
+      "Àstrid Bergès-Frisbey",
+      "Steven Yeun",
+      "Archie Panjabi"
+    ],
+    "production_companies": [
+      "Bersin Pictures",
+      "Verisimilitude",
+      "WeWork Studios",
+      "Penny Jane Films"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "reincarnation",
+      "doctor",
+      "india",
+      "molecular biologist"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/gPkbUkfVMPu6r4wwCxdqv4sPszy.jpg",
+    "query": "I Origins",
+    "source_item_types": [
+      "Generalist / Versatility item"
+    ]
+  },
+  {
+    "tmdb_id": 843,
+    "title": "In the Mood for Love",
+    "original_title": "花樣年華",
+    "release_year": 2000,
+    "runtime": 99,
+    "vote_average": 8.1,
+    "vote_count": 3518,
+    "popularity": 16.6594,
+    "original_language": "cn",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "directors": [
+      "Wong Kar-wai"
+    ],
+    "writers": [
+      "Wong Kar-wai"
+    ],
+    "cast": [
+      "Maggie Cheung Man-Yuk",
+      "Tony Leung Chiu-wai",
+      "Siu Ping-lam",
+      "Rebecca Pan Tik-hua",
+      "Kelly Lai Chen"
+    ],
+    "production_companies": [
+      "Block 2 Pictures",
+      "Paradis Films",
+      "Jet Tone Production"
+    ],
+    "countries": [
+      "HK",
+      "FR"
+    ],
+    "keywords": [
+      "adultery",
+      "newspaper",
+      "secret love",
+      "martial arts",
+      "lovesickness",
+      "husband wife relationship",
+      "shanghai, china",
+      "marriage crisis",
+      "married couple",
+      "singapore",
+      "deceived husband",
+      "forbidden love",
+      "neighbor",
+      "author",
+      "hong kong",
+      "extramarital affair",
+      "1960s",
+      "asian culture"
+    ],
+    "belongs_to_collection": {
+      "id": 1775197,
+      "name": "Love Trilogy"
+    },
+    "poster_path": "/8BgGbbWiLNhPtkMkN0gGTnbtvBv.jpg",
+    "query": "In the Mood for Love",
+    "source_item_types": [
+      "Legendary item",
+      "OP item"
+    ]
+  },
+  {
+    "tmdb_id": 578,
+    "title": "Jaws",
+    "original_title": "Jaws",
+    "release_year": 1975,
+    "runtime": 124,
+    "vote_average": 7.686,
+    "vote_count": 12124,
+    "popularity": 21.323,
+    "original_language": "en",
+    "genres": [
+      "Horror",
+      "Thriller",
+      "Adventure"
+    ],
+    "directors": [
+      "Steven Spielberg"
+    ],
+    "writers": [
+      "Carl Gottlieb",
+      "Peter Benchley"
+    ],
+    "cast": [
+      "Roy Scheider",
+      "Robert Shaw",
+      "Richard Dreyfuss",
+      "Lorraine Gary",
+      "Murray Hamilton"
+    ],
+    "production_companies": [
+      "The Zanuck/Brown Company",
+      "Universal Pictures"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "dying and death",
+      "beach",
+      "based on novel or book",
+      "bathing",
+      "shipwreck",
+      "fishing",
+      "atlantic ocean",
+      "shark attack",
+      "police chief",
+      "ferry boat",
+      "animal attack",
+      "long island, new york",
+      "dead child",
+      "creature",
+      "skinny dipping",
+      "shark",
+      "great white shark",
+      "dead dog",
+      "killer shark",
+      "child killed by animal",
+      "fourth of july",
+      "severed leg",
+      "fishing boat",
+      "sea adventure",
+      "animal horror",
+      "shark cage",
+      "intense",
+      "awestruck",
+      "frightened"
+    ],
+    "belongs_to_collection": {
+      "id": 2366,
+      "name": "Jaws Collection"
+    },
+    "poster_path": "/lxM6kqilAdpdhqUl2biYp5frUxE.jpg",
+    "query": "Jaws",
+    "source_item_types": [
+      "Early-game legendary item"
+    ]
+  },
+  {
+    "tmdb_id": 28422,
+    "title": "Love Exposure",
+    "original_title": "愛のむきだし",
+    "release_year": 2008,
+    "runtime": 237,
+    "vote_average": 7.912,
+    "vote_count": 563,
+    "popularity": 4.2321,
+    "original_language": "ja",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "directors": [
+      "Sion Sono"
+    ],
+    "writers": [
+      "Sion Sono"
+    ],
+    "cast": [
+      "Takahiro Nishijima",
+      "Hikari Mitsushima",
+      "Sakura Ando",
+      "Makiko Watanabe",
+      "Atsuro Watabe"
+    ],
+    "production_companies": [
+      "Omega Project"
+    ],
+    "countries": [
+      "JP"
+    ],
+    "keywords": [
+      "kung fu",
+      "transvestite",
+      "underwear",
+      "cult",
+      "love",
+      "cross dressing",
+      "porn industry",
+      "tough girl",
+      "philosophical",
+      "japanese girl hero",
+      "witty",
+      "intense",
+      "optimistic"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/iCjpPMQRh1jcMQl7CZ5P2fR8aXN.jpg",
+    "query": "Love Exposure",
+    "source_item_types": [
+      "OP item"
+    ]
+  },
+  {
+    "tmdb_id": 10625,
+    "title": "Mean Girls",
+    "original_title": "Mean Girls",
+    "release_year": 2004,
+    "runtime": 97,
+    "vote_average": 7.228,
+    "vote_count": 9849,
+    "popularity": 18.2567,
+    "original_language": "en",
+    "genres": [
+      "Drama",
+      "Comedy"
+    ],
+    "directors": [
+      "Mark Waters"
+    ],
+    "writers": [
+      "Tina Fey"
+    ],
+    "cast": [
+      "Lindsay Lohan",
+      "Rachel McAdams",
+      "Lizzy Caplan",
+      "Lacey Chabert",
+      "Amanda Seyfried"
+    ],
+    "production_companies": [
+      "Broadway Video",
+      "Paramount Pictures",
+      "M.G. Films"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "based on novel or book",
+      "illinois",
+      "female friendship",
+      "bullying",
+      "coming of age",
+      "prom",
+      "teenage girl",
+      "fish out of water",
+      "best friend",
+      "math teacher",
+      "gossip",
+      "clique",
+      "former best friend",
+      "teen comedy",
+      "exploitation of friendship",
+      "public humiliation",
+      "high school rivalry",
+      "new girl at school",
+      "teenage life",
+      "manipulative friend",
+      "math genius",
+      "mischievous",
+      "female bully",
+      "teenage friendship",
+      "teenager",
+      "audacious",
+      "mean girls",
+      "mean girl"
+    ],
+    "belongs_to_collection": {
+      "id": 99606,
+      "name": "Mean Girls Collection"
+    },
+    "poster_path": "/2ZkuQXvVhh45uSvkBej4S7Ix1NJ.jpg",
+    "query": "Mean Girls",
+    "source_item_types": [
+      "Guilty Pleasure Shield"
+    ]
+  },
+  {
+    "tmdb_id": 27064,
+    "title": "Mishima: A Life in Four Chapters",
+    "original_title": "Mishima: A Life in Four Chapters",
+    "release_year": 1985,
+    "runtime": 121,
+    "vote_average": 7.824,
+    "vote_count": 391,
+    "popularity": 4.4441,
+    "original_language": "ja",
+    "genres": [
+      "Drama"
+    ],
+    "directors": [
+      "Paul Schrader"
+    ],
+    "writers": [
+      "Paul Schrader",
+      "Leonard Schrader",
+      "Chieko Schrader",
+      "Jun Shiragi",
+      "Chieko Schrader"
+    ],
+    "cast": [
+      "Ken Ogata",
+      "Masayuki Shionoya",
+      "Hiroshi Mikami",
+      "Junya Fukuda",
+      "Yuu Tokui"
+    ],
+    "production_companies": [
+      "Lucasfilm Ltd.",
+      "American Zoetrope",
+      "Filmlink International"
+    ],
+    "countries": [
+      "JP",
+      "US"
+    ],
+    "keywords": [
+      "suicide",
+      "identity",
+      "patriotism",
+      "nationalism",
+      "coup d'etat",
+      "author",
+      "art",
+      "lgbt",
+      "gay theme",
+      "four chapters"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/4kIXsE4SwUjO0eUqpolsHNO5GLH.jpg",
+    "query": "Mishima: A Life in Four Chapters",
+    "source_item_types": [
+      "Legendary item",
+      "OP item"
+    ]
+  },
+  {
+    "tmdb_id": 1018,
+    "title": "Mulholland Drive",
+    "original_title": "Mulholland Drive",
+    "release_year": 2001,
+    "runtime": 147,
+    "vote_average": 7.807,
+    "vote_count": 7519,
+    "popularity": 14.3196,
+    "original_language": "en",
+    "genres": [
+      "Thriller",
+      "Drama",
+      "Mystery"
+    ],
+    "directors": [
+      "David Lynch"
+    ],
+    "writers": [
+      "David Lynch"
+    ],
+    "cast": [
+      "Naomi Watts",
+      "Laura Harring",
+      "Justin Theroux",
+      "Ann Miller",
+      "Mark Pellegrino"
+    ],
+    "production_companies": [
+      "StudioCanal",
+      "Les Films Alain Sarde",
+      "Asymmetrical Productions",
+      "Babbo"
+    ],
+    "countries": [
+      "FR",
+      "US"
+    ],
+    "keywords": [
+      "amnesia",
+      "loss of sense of reality",
+      "schizophrenia",
+      "nightmare",
+      "hitman",
+      "suppressed past",
+      "identity",
+      "key",
+      "detective",
+      "job interview",
+      "bisexuality",
+      "trauma",
+      "hallucination",
+      "surreal",
+      "surrealism",
+      "casting",
+      "hollywood",
+      "los angeles, california",
+      "car accident",
+      "audition",
+      "lgbt",
+      "doppelgänger",
+      "neo-noir",
+      "audacious",
+      "awestruck"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/x7A59t6ySylr1L7aubOQEA480vM.jpg",
+    "query": "Mulholland Drive",
+    "source_item_types": [
+      "Legendary item",
+      "OP item"
+    ]
+  },
+  {
+    "tmdb_id": 39233,
+    "title": "Once Around",
+    "original_title": "Once Around",
+    "release_year": 1991,
+    "runtime": 115,
+    "vote_average": 6.123,
+    "vote_count": 65,
+    "popularity": 1.9555,
+    "original_language": "en",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "directors": [
+      "Lasse Hallström"
+    ],
+    "writers": [
+      "Malia Scotch Marmo"
+    ],
+    "cast": [
+      "Richard Dreyfuss",
+      "Holly Hunter",
+      "Danny Aiello",
+      "Laura San Giacomo",
+      "Gena Rowlands"
+    ],
+    "production_companies": [
+      "Double Play",
+      "Cinecom Entertainment Group"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "italian american",
+      "boston, massachusetts",
+      "romcom"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/A8uBNt0C5hpj1N1UqAUAqHexT3A.jpg",
+    "query": "Once Around",
+    "source_item_types": [
+      "Generalist / Versatility item"
+    ]
+  },
+  {
+    "tmdb_id": 680,
+    "title": "Pulp Fiction",
+    "original_title": "Pulp Fiction",
+    "release_year": 1994,
+    "runtime": 154,
+    "vote_average": 8.48,
+    "vote_count": 31514,
+    "popularity": 37.1936,
+    "original_language": "en",
+    "genres": [
+      "Thriller",
+      "Crime",
+      "Comedy"
+    ],
+    "directors": [
+      "Quentin Tarantino"
+    ],
+    "writers": [
+      "Quentin Tarantino"
+    ],
+    "cast": [
+      "John Travolta",
+      "Samuel L. Jackson",
+      "Uma Thurman",
+      "Bruce Willis",
+      "Ving Rhames"
+    ],
+    "production_companies": [
+      "Miramax",
+      "A Band Apart",
+      "Jersey Films"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "drug dealer",
+      "drug crime",
+      "gangster",
+      "dark comedy",
+      "stolen money",
+      "crime boss",
+      "redemption",
+      "los angeles, california",
+      "theft",
+      "couple",
+      "nonlinear timeline",
+      "multiple storylines",
+      "disturbed",
+      "aggressive",
+      "neo-noir"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/vQWk5YBFWF4bZaofAbv0tShwBvQ.jpg",
+    "query": "Pulp Fiction",
+    "source_item_types": [
+      "Starter-Pack Legendary item"
+    ]
+  },
+  {
+    "tmdb_id": 62204,
+    "title": "Quest for Fire",
+    "original_title": "La Guerre du feu",
+    "release_year": 1981,
+    "runtime": 100,
+    "vote_average": 7,
+    "vote_count": 609,
+    "popularity": 3.759,
+    "original_language": "fr",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "directors": [
+      "Jean-Jacques Annaud"
+    ],
+    "writers": [
+      "Gérard Brach"
+    ],
+    "cast": [
+      "Everett McGill",
+      "Ron Perlman",
+      "Nicholas Kadi",
+      "Rae Dawn Chong",
+      "Gary Schwartz"
+    ],
+    "production_companies": [
+      "Belstar Productions",
+      "Stéphan Films",
+      "International Cinema Corporation (ICC)",
+      "Ciné Trail",
+      "Famous Players",
+      "Royal Bank of Canada",
+      "Gruskoff Film Organization"
+    ],
+    "countries": [
+      "CA",
+      "FR"
+    ],
+    "keywords": [
+      "fire",
+      "based on novel or book",
+      "mammoth",
+      "stone age",
+      "bear",
+      "prehistory",
+      "ape man",
+      "saber-toothed tiger",
+      "cavemen",
+      "neanderthal",
+      "wolves",
+      "cenozoic",
+      "pleistocene"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/tyzW1M00xfHKNtmTlT6wJ3F4pNr.jpg",
+    "query": "Quest for Fire",
+    "source_item_types": [
+      "Rare Drop"
+    ]
+  },
+  {
+    "tmdb_id": 42006,
+    "title": "Red Sorghum",
+    "original_title": "红高粱",
+    "release_year": 1988,
+    "runtime": 91,
+    "vote_average": 7.446,
+    "vote_count": 296,
+    "popularity": 2.4806,
+    "original_language": "zh",
+    "genres": [
+      "Drama",
+      "Romance",
+      "History"
+    ],
+    "directors": [
+      "Zhang Yimou"
+    ],
+    "writers": [
+      "Chen Jianyu",
+      "Zhu Wei",
+      "Li Kezhi"
+    ],
+    "cast": [
+      "Gong Li",
+      "Jiang Wen",
+      "Teng Rujun",
+      "Liu Ji",
+      "Qian Ming"
+    ],
+    "production_companies": [
+      "Xi'an Film Studio"
+    ],
+    "countries": [
+      "CN"
+    ],
+    "keywords": [
+      "based on novel or book",
+      "rural area",
+      "distillery",
+      "1940s",
+      "japanese occupation of china",
+      "war crime"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/2CP2eazEBKJ3njm4HM63pMfs5tW.jpg",
+    "query": "Red Sorghum",
+    "source_item_types": [
+      "Rare Drop"
+    ]
+  },
+  {
+    "tmdb_id": 133919,
+    "title": "Scenes from a Marriage",
+    "original_title": "Scener ur ett äktenskap",
+    "release_year": 1974,
+    "runtime": 169,
+    "vote_average": 8,
+    "vote_count": 420,
+    "popularity": 3.1527,
+    "original_language": "sv",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "directors": [
+      "Ingmar Bergman"
+    ],
+    "writers": [
+      "Ingmar Bergman"
+    ],
+    "cast": [
+      "Liv Ullmann",
+      "Erland Josephson",
+      "Bibi Andersson",
+      "Jan Malmsjö",
+      "Gunnel Lindblom"
+    ],
+    "production_companies": [
+      "Cinematograph AB"
+    ],
+    "countries": [
+      "SE"
+    ],
+    "keywords": [
+      "midlife crisis",
+      "marriage",
+      "loneliness",
+      "forty something",
+      "love affair",
+      "divorce",
+      "couple",
+      "humiliation",
+      "selfishness",
+      "ex-husband ex-wife relationship",
+      "marital separation",
+      "cognac"
+    ],
+    "belongs_to_collection": {
+      "id": 745388,
+      "name": "Scenes From A Marriage Collection"
+    },
+    "poster_path": "/ArKEdvJesIktFX8OAhcdKAOLl6I.jpg",
+    "query": "Scenes from a Marriage",
+    "source_item_types": [
+      "Rare Drop",
+      "Generalist / Versatility item",
+      "Legendary item",
+      "OP item"
+    ]
+  },
+  {
+    "tmdb_id": 424,
+    "title": "Schindler's List",
+    "original_title": "Schindler's List",
+    "release_year": 1993,
+    "runtime": 195,
+    "vote_average": 8.571,
+    "vote_count": 18302,
+    "popularity": 30.7358,
+    "original_language": "en",
+    "genres": [
+      "Drama",
+      "History",
+      "War"
+    ],
+    "directors": [
+      "Steven Spielberg"
+    ],
+    "writers": [
+      "Steven Zaillian"
+    ],
+    "cast": [
+      "Liam Neeson",
+      "Ben Kingsley",
+      "Ralph Fiennes",
+      "Caroline Goodall",
+      "Jonathan Sagall"
+    ],
+    "production_companies": [
+      "Amblin Entertainment"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "factory",
+      "hero",
+      "based on novel or book",
+      "nazi",
+      "concentration camp",
+      "ss (nazi schutzstaffel)",
+      "holocaust (shoah)",
+      "world war ii",
+      "ghetto",
+      "jew persecution",
+      "kraków, poland",
+      "defense industry",
+      "auschwitz-birkenau concentration camp",
+      "biography",
+      "based on true story",
+      "industrialist",
+      "historical fiction",
+      "black and white",
+      "train",
+      "period drama",
+      "poland",
+      "evil",
+      "historical drama"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg",
+    "query": "Schindler's List",
+    "source_item_types": [
+      "Early-game legendary item"
+    ]
+  },
+  {
+    "tmdb_id": 11592,
+    "title": "Serial Mom",
+    "original_title": "Serial Mom",
+    "release_year": 1994,
+    "runtime": 94,
+    "vote_average": 6.733,
+    "vote_count": 818,
+    "popularity": 3.5579,
+    "original_language": "en",
+    "genres": [
+      "Comedy",
+      "Crime"
+    ],
+    "directors": [
+      "John Waters"
+    ],
+    "writers": [
+      "John Waters"
+    ],
+    "cast": [
+      "Kathleen Turner",
+      "Sam Waterston",
+      "Ricki Lake",
+      "Matthew Lillard",
+      "Scott Morgan"
+    ],
+    "production_companies": [
+      "Polar Entertainment",
+      "Savoy Pictures"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "court",
+      "harassment",
+      "baltimore, usa",
+      "dark comedy",
+      "housewife",
+      "satire",
+      "protection",
+      "motherly love",
+      "hit-and-run",
+      "evil mother",
+      "suburbia",
+      "murder",
+      "serial killer",
+      "infamy",
+      "campy",
+      "perfectionist",
+      "perfection",
+      "obscene telephone call",
+      "protective mother",
+      "farce"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/vAZkFho9YdIXPmMdHMwr10Go2FF.jpg",
+    "query": "Serial Mom",
+    "source_item_types": [
+      "Generalist / Versatility item",
+      "Guilty Pleasure Shield"
+    ]
+  },
+  {
+    "tmdb_id": 346,
+    "title": "Seven Samurai",
+    "original_title": "七人の侍",
+    "release_year": 1954,
+    "runtime": 207,
+    "vote_average": 8.452,
+    "vote_count": 4510,
+    "popularity": 21.2228,
+    "original_language": "ja",
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "directors": [
+      "Akira Kurosawa"
+    ],
+    "writers": [
+      "Akira Kurosawa",
+      "Shinobu Hashimoto",
+      "Hideo Oguni"
+    ],
+    "cast": [
+      "Toshirō Mifune",
+      "Takashi Shimura",
+      "Yoshio Inaba",
+      "Seiji Miyaguchi",
+      "Minoru Chiaki"
+    ],
+    "production_companies": [
+      "TOHO"
+    ],
+    "countries": [
+      "JP"
+    ],
+    "keywords": [
+      "martial arts",
+      "japan",
+      "samurai",
+      "sword",
+      "peasant",
+      "village",
+      "looting",
+      "rice",
+      "fencing",
+      "moral ambiguity",
+      "forbidden love",
+      "black and white",
+      "battle",
+      "period drama",
+      "bandit",
+      "practice",
+      "farmer",
+      "jidaigeki",
+      "16th century",
+      "class relations",
+      "reflective",
+      "collectivism",
+      "plunder",
+      "downtrodden farmers",
+      "seven",
+      "bushi",
+      "tactical warfare",
+      "violence",
+      "critical",
+      "excited",
+      "informative",
+      "violent"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/lOMGc8bnSwQhS4XyE1S99uH8NXf.jpg",
+    "query": "Seven Samurai",
+    "source_item_types": [
+      "OP item"
+    ]
+  },
+  {
+    "tmdb_id": 1233413,
+    "title": "Sinners",
+    "original_title": "Sinners",
+    "release_year": 2025,
+    "runtime": 138,
+    "vote_average": 7.522,
+    "vote_count": 5708,
+    "popularity": 25.4997,
+    "original_language": "en",
+    "genres": [
+      "Horror",
+      "Action",
+      "Thriller"
+    ],
+    "directors": [
+      "Ryan Coogler"
+    ],
+    "writers": [
+      "Ryan Coogler"
+    ],
+    "cast": [
+      "Michael B. Jordan",
+      "Hailee Steinfeld",
+      "Miles Caton",
+      "Jack O'Connell",
+      "Wunmi Mosaku"
+    ],
+    "production_companies": [
+      "Warner Bros. Pictures",
+      "Proximity Media",
+      "Domain Entertainment"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "chicago, illinois",
+      "capitalism",
+      "ku klux klan",
+      "musician",
+      "immortality",
+      "vampire",
+      "cousin",
+      "surrealism",
+      "sin",
+      "alcoholism",
+      "vampire hunter (slayer)",
+      "church",
+      "twins",
+      "blunt",
+      "estranged wife",
+      "dual role",
+      "cousin relationship",
+      "death of daughter",
+      "blues music",
+      "aftercreditsstinger",
+      "klansmen",
+      "1990s",
+      "1930s",
+      "salvation",
+      "assimilation",
+      "chinese immigrant",
+      "brother brother relationship",
+      "southern gothic",
+      "afro-descendants",
+      "supernatural horror",
+      "playful",
+      "train station",
+      "mississippi",
+      "frightened"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg",
+    "query": "Sinners (2025)",
+    "source_item_types": [
+      "DLC item (2025)",
+      "OP item",
+      "Future Legendary prediction"
+    ]
+  },
+  {
+    "tmdb_id": 324857,
+    "title": "Spider-Man: Into the Spider-Verse",
+    "original_title": "Spider-Man: Into the Spider-Verse",
+    "release_year": 2018,
+    "runtime": 117,
+    "vote_average": 8.404,
+    "vote_count": 18408,
+    "popularity": 35.5291,
+    "original_language": "en",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Bob Persichetti",
+      "Peter Ramsey",
+      "Rodney Rothman"
+    ],
+    "writers": [
+      "Phil Lord",
+      "Rodney Rothman"
+    ],
+    "cast": [
+      "Shameik Moore",
+      "Jake Johnson",
+      "Hailee Steinfeld",
+      "Mahershala Ali",
+      "Brian Tyree Henry"
+    ],
+    "production_companies": [
+      "Columbia Pictures",
+      "Lord Miller",
+      "Pascal Pictures",
+      "Sony Pictures Animation",
+      "Arad Productions",
+      "Marvel Entertainment"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "superhero",
+      "based on comic",
+      "aftercreditsstinger",
+      "alternate universe"
+    ],
+    "belongs_to_collection": {
+      "id": 573436,
+      "name": "Spider-Man: Spider-Verse Collection"
+    },
+    "poster_path": "/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
+    "query": "Spider-Man: Into the Spider-Verse",
+    "source_item_types": [
+      "Legendary item",
+      "OP item"
+    ]
+  },
+  {
+    "tmdb_id": 11,
+    "title": "Star Wars",
+    "original_title": "Star Wars",
+    "release_year": 1977,
+    "runtime": 121,
+    "vote_average": 8.207,
+    "vote_count": 23305,
+    "popularity": 35.1897,
+    "original_language": "en",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "directors": [
+      "George Lucas"
+    ],
+    "writers": [
+      "George Lucas"
+    ],
+    "cast": [
+      "Mark Hamill",
+      "Harrison Ford",
+      "Carrie Fisher",
+      "Peter Cushing",
+      "Alec Guinness"
+    ],
+    "production_companies": [
+      "Lucasfilm Ltd."
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "empire",
+      "galaxy",
+      "rebellion",
+      "android",
+      "hermit",
+      "smuggling (contraband)",
+      "freedom",
+      "rebel",
+      "rescue mission",
+      "space",
+      "planet",
+      "desert",
+      "super power",
+      "oppression",
+      "space opera",
+      "wizard",
+      "totalitarianism",
+      "quest",
+      "powerful",
+      "tuwaderalit",
+      "star wars",
+      "star wars collection"
+    ],
+    "belongs_to_collection": {
+      "id": 10,
+      "name": "Star Wars Collection"
+    },
+    "poster_path": "/fai0rspsNeJCS69wHNjOdWxcI7P.jpg",
+    "query": "Star Wars",
+    "source_item_types": [
+      "Legendary item",
+      "Early-game legendary item"
+    ]
+  },
+  {
+    "tmdb_id": 14698,
+    "title": "Suddenly, Last Summer",
+    "original_title": "Suddenly, Last Summer",
+    "release_year": 1959,
+    "runtime": 114,
+    "vote_average": 7.293,
+    "vote_count": 331,
+    "popularity": 3.0666,
+    "original_language": "en",
+    "genres": [
+      "Thriller",
+      "Drama",
+      "Mystery"
+    ],
+    "directors": [
+      "Joseph L. Mankiewicz"
+    ],
+    "writers": [
+      "Tennessee Williams",
+      "Gore Vidal"
+    ],
+    "cast": [
+      "Elizabeth Taylor",
+      "Katharine Hepburn",
+      "Montgomery Clift",
+      "Albert Dekker",
+      "Mercedes McCambridge"
+    ],
+    "production_companies": [
+      "Horizon Pictures",
+      "Academy Pictures Corporation",
+      "Camp Films"
+    ],
+    "countries": [
+      "GB",
+      "US"
+    ],
+    "keywords": [
+      "operation",
+      "spain",
+      "widow",
+      "hunger",
+      "lie",
+      "turtle",
+      "post",
+      "dysfunctional family",
+      "mental institution",
+      "memory",
+      "hospital",
+      "psychiatrist",
+      "doctor patient relationship",
+      "lobotomy",
+      "brain surgery",
+      "gay theme"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/igma0zn9J5srRvOMDRnxyUDQXJL.jpg",
+    "query": "Suddenly, Last Summer",
+    "source_item_types": [
+      "Rare Drop",
+      "Mid-Game item"
+    ]
+  },
+  {
+    "tmdb_id": 1061474,
+    "title": "Superman",
+    "original_title": "Superman",
+    "release_year": 2025,
+    "runtime": 130,
+    "vote_average": 7.311,
+    "vote_count": 5870,
+    "popularity": 27.176,
+    "original_language": "en",
+    "genres": [
+      "Science Fiction",
+      "Adventure",
+      "Action"
+    ],
+    "directors": [
+      "James Gunn"
+    ],
+    "writers": [
+      "James Gunn"
+    ],
+    "cast": [
+      "David Corenswet",
+      "Rachel Brosnahan",
+      "Nicholas Hoult",
+      "Edi Gathegi",
+      "Nathan Fillion"
+    ],
+    "production_companies": [
+      "Troll Court Entertainment",
+      "The Safran Company",
+      "DC Studios",
+      "Domain Entertainment"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "dual identity",
+      "superhero",
+      "based on comic",
+      "dog",
+      "super power",
+      "reboot",
+      "kaiju",
+      "modern day adaptation",
+      "aftercreditsstinger",
+      "duringcreditsstinger",
+      "epic battle",
+      "supervillain",
+      "calm",
+      "dc universe (dcu)",
+      "anti-imperialism",
+      "adoring",
+      "amused",
+      "bold",
+      "cheerful",
+      "enthusiastic"
+    ],
+    "belongs_to_collection": {
+      "id": 1540907,
+      "name": "Superman (DCU) Collection"
+    },
+    "poster_path": "/ombsmhYUqR4qqOLOxAyr5V8hbyv.jpg",
+    "query": "Superman (2025)",
+    "source_item_types": [
+      "DLC item (2026)"
+    ]
+  },
+  {
+    "tmdb_id": 103,
+    "title": "Taxi Driver",
+    "original_title": "Taxi Driver",
+    "release_year": 1976,
+    "runtime": 114,
+    "vote_average": 8.114,
+    "vote_count": 14122,
+    "popularity": 17.7069,
+    "original_language": "en",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "directors": [
+      "Martin Scorsese"
+    ],
+    "writers": [
+      "Paul Schrader"
+    ],
+    "cast": [
+      "Robert De Niro",
+      "Jodie Foster",
+      "Cybill Shepherd",
+      "Harvey Keitel",
+      "Peter Boyle"
+    ],
+    "production_companies": [
+      "Bill/Phillips Productions",
+      "Columbia Pictures"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "drug dealer",
+      "vietnam veteran",
+      "new york city",
+      "taxi",
+      "pornography",
+      "obsession",
+      "taxi driver",
+      "1970s",
+      "pimp",
+      "observer",
+      "firearm",
+      "politician",
+      "alienation",
+      "junk food",
+      "misanthrophy",
+      "vigilante",
+      "political campaign",
+      "cynical",
+      "illegal prostitution",
+      "urban decay",
+      "character study",
+      "loner",
+      "manhattan, new york city",
+      "meditative",
+      "neo-noir",
+      "child prostitution",
+      "complex",
+      "dreary",
+      "cautionary",
+      "provocative",
+      "antagonistic",
+      "audacious",
+      "callous"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/ekstpH614fwDX8DUln1a2Opz0N8.jpg",
+    "query": "Taxi Driver",
+    "source_item_types": [
+      "Legendary item",
+      "OP item"
+    ]
+  },
+  {
+    "tmdb_id": 115,
+    "title": "The Big Lebowski",
+    "original_title": "The Big Lebowski",
+    "release_year": 1998,
+    "runtime": 117,
+    "vote_average": 7.858,
+    "vote_count": 12934,
+    "popularity": 14.1687,
+    "original_language": "en",
+    "genres": [
+      "Comedy",
+      "Crime"
+    ],
+    "directors": [
+      "Joel Coen",
+      "Ethan Coen"
+    ],
+    "writers": [
+      "Ethan Coen",
+      "Joel Coen"
+    ],
+    "cast": [
+      "Jeff Bridges",
+      "John Goodman",
+      "Julianne Moore",
+      "Steve Buscemi",
+      "David Huddleston"
+    ],
+    "production_companies": [
+      "PolyGram Filmed Entertainment",
+      "Working Title"
+    ],
+    "countries": [
+      "GB",
+      "US"
+    ],
+    "keywords": [
+      "vietnam veteran",
+      "white russian",
+      "bowling",
+      "carpet",
+      "nihilism",
+      "heart attack",
+      "kidnapping",
+      "lsd",
+      "marijuana",
+      "los angeles, california",
+      "millionaire",
+      "cowboy",
+      "ashes",
+      "impregnation",
+      "bowling team",
+      "unemployed",
+      "bowling ball",
+      "neo-noir",
+      "weeds",
+      "psychedelic drug",
+      "absurd",
+      "amused",
+      "shaggy dog story"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/3bv6WAp6BSxxYvB5ozKFUYuRA8C.jpg",
+    "query": "The Big Lebowski",
+    "source_item_types": [
+      "OP item",
+      "Generalist / Shield item",
+      "Generalist / Versatility item"
+    ]
+  },
+  {
+    "tmdb_id": 1278,
+    "title": "The Dreamers",
+    "original_title": "The Dreamers",
+    "release_year": 2003,
+    "runtime": 115,
+    "vote_average": 7.164,
+    "vote_count": 3231,
+    "popularity": 15.1536,
+    "original_language": "en",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "directors": [
+      "Bernardo Bertolucci"
+    ],
+    "writers": [
+      "Gilbert Adair"
+    ],
+    "cast": [
+      "Michael Pitt",
+      "Eva Green",
+      "Louis Garrel",
+      "Anna Chancellor",
+      "Robin Renucci"
+    ],
+    "production_companies": [
+      "Recorded Picture Company",
+      "Fiction",
+      "Peninsula Films",
+      "HanWay Films",
+      "Medusa Film",
+      "Tele+"
+    ],
+    "countries": [
+      "FR",
+      "IT",
+      "GB"
+    ],
+    "keywords": [
+      "hotel",
+      "first time",
+      "paris, france",
+      "love triangle",
+      "students' movement",
+      "sexuality",
+      "bathing",
+      "flat",
+      "menage a trois",
+      "riot",
+      "crush",
+      "twins",
+      "incest",
+      "american abroad",
+      "polyamory",
+      "communism",
+      "1960s",
+      "brother sister relationship",
+      "sex",
+      "nudity",
+      "foreign student",
+      "pretentious",
+      "film"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/abdsharkteGNBA1BchSZ1DCoMtZ.jpg",
+    "query": "The Dreamers",
+    "source_item_types": [
+      "Rare Drop",
+      "Generalist / Versatility item"
+    ]
+  },
+  {
+    "tmdb_id": 238,
+    "title": "The Godfather",
+    "original_title": "The Godfather",
+    "release_year": 1972,
+    "runtime": 175,
+    "vote_average": 8.691,
+    "vote_count": 24142,
+    "popularity": 53.7794,
+    "original_language": "en",
+    "genres": [
+      "Drama",
+      "Crime"
+    ],
+    "directors": [
+      "Francis Ford Coppola"
+    ],
+    "writers": [
+      "Mario Puzo",
+      "Francis Ford Coppola"
+    ],
+    "cast": [
+      "Marlon Brando",
+      "Al Pacino",
+      "James Caan",
+      "Robert Duvall",
+      "Richard S. Castellano"
+    ],
+    "production_companies": [
+      "Paramount Pictures",
+      "Alfran Productions",
+      "Albert S. Ruddy Productions"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "based on novel or book",
+      "loss of loved one",
+      "love at first sight",
+      "italy",
+      "gangster",
+      "symbolism",
+      "patriarch",
+      "europe",
+      "organized crime",
+      "mafia",
+      "religion",
+      "revenge motive",
+      "crime family",
+      "sicilian mafia",
+      "religious hypocrisy",
+      "gun violence",
+      "rise to power",
+      "gang violence",
+      "1940s",
+      "1950s",
+      "mafia war"
+    ],
+    "belongs_to_collection": {
+      "id": 230,
+      "name": "The Godfather Collection"
+    },
+    "poster_path": "/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+    "query": "The Godfather",
+    "source_item_types": [
+      "Legendary item",
+      "OP item",
+      "Universal item"
+    ]
+  },
+  {
+    "tmdb_id": 240,
+    "title": "The Godfather Part II",
+    "original_title": "The Godfather Part II",
+    "release_year": 1974,
+    "runtime": 202,
+    "vote_average": 8.574,
+    "vote_count": 14724,
+    "popularity": 30.5471,
+    "original_language": "en",
+    "genres": [
+      "Drama",
+      "Crime"
+    ],
+    "directors": [
+      "Francis Ford Coppola"
+    ],
+    "writers": [
+      "Mario Puzo",
+      "Francis Ford Coppola"
+    ],
+    "cast": [
+      "Al Pacino",
+      "Robert Duvall",
+      "Diane Keaton",
+      "Robert De Niro",
+      "John Cazale"
+    ],
+    "production_companies": [
+      "Paramount Pictures",
+      "The Coppola Company",
+      "American Zoetrope"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "new year's eve",
+      "new york city",
+      "based on novel or book",
+      "italian american",
+      "cuba",
+      "italy",
+      "gangster",
+      "praise",
+      "blackmail",
+      "symbolism",
+      "senator",
+      "sequel",
+      "revenge",
+      "tragedy",
+      "murder",
+      "betrayal",
+      "organized crime",
+      "extortion",
+      "mafia",
+      "lawyer",
+      "suburb",
+      "sicilian mafia",
+      "corrupt politician",
+      "1950s",
+      "new year",
+      "violence"
+    ],
+    "belongs_to_collection": {
+      "id": 230,
+      "name": "The Godfather Collection"
+    },
+    "poster_path": "/8a1lJs7mFyGhGhZZDT1azJUoQiZ.jpg",
+    "query": "The Godfather Part II",
+    "source_item_types": [
+      "Legendary item",
+      "Starter Pack item",
+      "Starter-Pack Legendary item"
+    ]
+  },
+  {
+    "tmdb_id": 429,
+    "title": "The Good, the Bad and the Ugly",
+    "original_title": "Il buono, il brutto, il cattivo",
+    "release_year": 1966,
+    "runtime": 161,
+    "vote_average": 8.469,
+    "vote_count": 10225,
+    "popularity": 23.2857,
+    "original_language": "it",
+    "genres": [
+      "Western"
+    ],
+    "directors": [
+      "Sergio Leone"
+    ],
+    "writers": [
+      "Luciano Vincenzoni",
+      "Sergio Leone",
+      "Agenore Incrocci",
+      "Furio Scarpelli"
+    ],
+    "cast": [
+      "Clint Eastwood",
+      "Eli Wallach",
+      "Lee Van Cleef",
+      "Aldo Giuffrè",
+      "Luigi Pistilli"
+    ],
+    "production_companies": [
+      "United Artists",
+      "PEA",
+      "Arturo González PC",
+      "Constantin Film"
+    ],
+    "countries": [
+      "US",
+      "IT",
+      "ES",
+      "DE"
+    ],
+    "keywords": [
+      "gold",
+      "army",
+      "bounty hunter",
+      "hitman",
+      "refugee",
+      "anti hero",
+      "moral ambiguity",
+      "gallows",
+      "outlaw",
+      "gun battle",
+      "shootout",
+      "spaghetti western",
+      "graveyard",
+      "american civil war",
+      "stolen gold",
+      "quest",
+      "complex",
+      "hidden gold",
+      "tense",
+      "gun death",
+      "excited",
+      "cemetary",
+      "confederate gold"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/bX2xnavhMYjWDoZp1VM6VnU1xwe.jpg",
+    "query": "The Good, the Bad and the Ugly",
+    "source_item_types": [
+      "OP item"
+    ]
+  },
+  {
+    "tmdb_id": 37247,
+    "title": "The Graduate",
+    "original_title": "The Graduate",
+    "release_year": 1967,
+    "runtime": 107,
+    "vote_average": 7.631,
+    "vote_count": 3925,
+    "popularity": 8.0976,
+    "original_language": "en",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Comedy"
+    ],
+    "directors": [
+      "Mike Nichols"
+    ],
+    "writers": [
+      "Calder Willingham",
+      "Buck Henry"
+    ],
+    "cast": [
+      "Dustin Hoffman",
+      "Anne Bancroft",
+      "Katharine Ross",
+      "William Daniels",
+      "Murray Hamilton"
+    ],
+    "production_companies": [
+      "AVCO Embassy Pictures",
+      "Mike Nichols Productions",
+      "Lawrence Turman Productions"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "love triangle",
+      "seduction",
+      "college",
+      "older woman seduces younger guy",
+      "romance",
+      "coming of age",
+      "los angeles, california",
+      "wedding",
+      "older woman younger man relationship",
+      "graduate",
+      "rape accusation",
+      "mother seduces daughter's fiancee",
+      "audacious",
+      "bold",
+      "defiant",
+      "inflammatory"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/8XaDpF0COV1MLsDirJMnxmYc1Wp.jpg",
+    "query": "The Graduate",
+    "source_item_types": [
+      "Film History booster"
+    ]
+  },
+  {
+    "tmdb_id": 8327,
+    "title": "The Holy Mountain",
+    "original_title": "La montaña sagrada",
+    "release_year": 1973,
+    "runtime": 115,
+    "vote_average": 7.5,
+    "vote_count": 1093,
+    "popularity": 4.1878,
+    "original_language": "es",
+    "genres": [
+      "Drama"
+    ],
+    "directors": [
+      "Alejandro Jodorowsky"
+    ],
+    "writers": [
+      "Alejandro Jodorowsky"
+    ],
+    "cast": [
+      "Alejandro Jodorowsky",
+      "Horacio Salinas",
+      "Zamira Saunders",
+      "Juan Ferrara",
+      "Adriana Page"
+    ],
+    "production_companies": [
+      "ABKCO Films"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "mexico",
+      "paraplegic",
+      "christianity",
+      "religion and supernatural",
+      "symbolism",
+      "surreal",
+      "satire",
+      "surrealism",
+      "thief",
+      "enlightenment",
+      "avant-garde",
+      "crucifix",
+      "blasphemy",
+      "alchemy",
+      "psychedelic",
+      "alchemist",
+      "complex",
+      "baffled"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/7mRD6D7t4Mq6A7O1FSj7wWypxQd.jpg",
+    "query": "The Holy Mountain",
+    "source_item_types": [
+      "OP item"
+    ]
+  },
+  {
+    "tmdb_id": 14886,
+    "title": "The Last Detail",
+    "original_title": "The Last Detail",
+    "release_year": 1973,
+    "runtime": 104,
+    "vote_average": 7.012,
+    "vote_count": 443,
+    "popularity": 3.172,
+    "original_language": "en",
+    "genres": [
+      "Drama",
+      "Comedy"
+    ],
+    "directors": [
+      "Hal Ashby"
+    ],
+    "writers": [
+      "Robert Towne"
+    ],
+    "cast": [
+      "Jack Nicholson",
+      "Otis Young",
+      "Randy Quaid",
+      "Clifton James",
+      "Carol Kane"
+    ],
+    "production_companies": [
+      "Acrobat Productions",
+      "Bright-Persky Associates"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "new york city",
+      "washington dc, usa",
+      "new jersey",
+      "based on novel or book",
+      "u.s. navy",
+      "road trip",
+      "maine",
+      "convict",
+      "prison sentence",
+      "sailor",
+      "buddy comedy",
+      "whorehouse",
+      "train travel",
+      "shore patrol",
+      "buddy movie",
+      "prisoner escort"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/zQoNkO99qfaBjh5aoA0pKau1prp.jpg",
+    "query": "The Last Detail",
+    "source_item_types": [
+      "Rare Drop",
+      "Legendary item",
+      "Mid-Game item"
+    ]
+  },
+  {
+    "tmdb_id": 603,
+    "title": "The Matrix",
+    "original_title": "The Matrix",
+    "release_year": 1999,
+    "runtime": 136,
+    "vote_average": 8.267,
+    "vote_count": 29477,
+    "popularity": 45.3641,
+    "original_language": "en",
+    "genres": [
+      "Action",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Lana Wachowski",
+      "Lilly Wachowski"
+    ],
+    "writers": [
+      "Lana Wachowski",
+      "Lilly Wachowski"
+    ],
+    "cast": [
+      "Keanu Reeves",
+      "Laurence Fishburne",
+      "Carrie-Anne Moss",
+      "Hugo Weaving",
+      "Gloria Foster"
+    ],
+    "production_companies": [
+      "Village Roadshow Pictures",
+      "Groucho II Film Partnership",
+      "Silver Pictures",
+      "Warner Bros. Pictures"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "man vs machine",
+      "martial arts",
+      "fortune teller",
+      "artificial intelligence (a.i.)",
+      "saving the world",
+      "prophecy",
+      "philosophy",
+      "dystopia",
+      "allegory",
+      "insurgence",
+      "chosen one",
+      "simulated reality ",
+      "cyberpunk",
+      "christ allegory",
+      "messiah",
+      "gnosticism",
+      "christ figure",
+      "wonder",
+      "christian allegory"
+    ],
+    "belongs_to_collection": {
+      "id": 2344,
+      "name": "The Matrix Collection"
+    },
+    "poster_path": "/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg",
+    "query": "The Matrix",
+    "source_item_types": [
+      "Legendary item",
+      "OP item",
+      "Universal item"
+    ]
+  },
+  {
+    "tmdb_id": 34584,
+    "title": "The NeverEnding Story",
+    "original_title": "Die unendliche Geschichte",
+    "release_year": 1984,
+    "runtime": 101,
+    "vote_average": 7.232,
+    "vote_count": 4598,
+    "popularity": 9.556,
+    "original_language": "de",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Family"
+    ],
+    "directors": [
+      "Wolfgang Petersen"
+    ],
+    "writers": [
+      "Wolfgang Petersen",
+      "Herman Weigel"
+    ],
+    "cast": [
+      "Noah Hathaway",
+      "Barret Oliver",
+      "Tami Stronach",
+      "Alan Oppenheimer",
+      "Sydney Bromley"
+    ],
+    "production_companies": [
+      "Constantin Film",
+      "Bavaria Film"
+    ],
+    "countries": [
+      "DE"
+    ],
+    "keywords": [
+      "based on novel or book",
+      "wolf",
+      "magic",
+      "fairy tale",
+      "horse",
+      "mythology",
+      "child hero",
+      "anthropomorphism",
+      "bully",
+      "school",
+      "creature",
+      "reading",
+      "book store",
+      "fantasy world",
+      "giant",
+      "gnome",
+      "quest",
+      "child protagonist",
+      "father son relationship",
+      "based on young adult novel",
+      "magical necklace"
+    ],
+    "belongs_to_collection": {
+      "id": 91430,
+      "name": "The NeverEnding Story Collection"
+    },
+    "poster_path": "/ddYCa91iDXfJCxaqSYzwi2fjfnl.jpg",
+    "query": "The NeverEnding Story",
+    "source_item_types": [
+      "Tutorial item"
+    ]
+  },
+  {
+    "tmdb_id": 1368337,
+    "title": "The Odyssey",
+    "original_title": "The Odyssey",
+    "release_year": 2026,
+    "runtime": 173,
+    "vote_average": 8,
+    "vote_count": 5940,
+    "popularity": 254.5798,
+    "original_language": "en",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Fantasy"
+    ],
+    "directors": [
+      "Christopher Nolan"
+    ],
+    "writers": [
+      "Christopher Nolan"
+    ],
+    "cast": [
+      "Matt Damon",
+      "Tom Holland",
+      "Anne Hathaway",
+      "Robert Pattinson",
+      "Himesh Patel"
+    ],
+    "production_companies": [
+      "Universal Pictures",
+      "Syncopy"
+    ],
+    "countries": [
+      "GB",
+      "US"
+    ],
+    "keywords": [
+      "ship",
+      "trojan war",
+      "greek mythology",
+      "historical fiction",
+      "ancient world",
+      "period drama",
+      "based on song, poem or rhyme",
+      "greek history",
+      "voyage",
+      "peplum",
+      "ancient",
+      "trojan horse",
+      "mediterranean sea",
+      "bronze age",
+      "mythical",
+      "odyssey",
+      "sword and sandal",
+      "epic fantasy"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+    "query": "The Odyssey (2026)",
+    "source_item_types": [
+      "DLC item (2026)"
+    ]
+  },
+  {
+    "tmdb_id": 780,
+    "title": "The Passion of Joan of Arc",
+    "original_title": "La Passion de Jeanne d'Arc",
+    "release_year": 1928,
+    "runtime": 81,
+    "vote_average": 7.971,
+    "vote_count": 1159,
+    "popularity": 3.8833,
+    "original_language": "fr",
+    "genres": [
+      "Drama",
+      "History"
+    ],
+    "directors": [
+      "Carl Theodor Dreyer"
+    ],
+    "writers": [
+      "Carl Theodor Dreyer",
+      "Joseph Delteil"
+    ],
+    "cast": [
+      "Maria Falconetti",
+      "Eugène Silvain",
+      "André Berley",
+      "Maurice Schutz",
+      "Antonin Artaud"
+    ],
+    "production_companies": [
+      "Société générale des films"
+    ],
+    "countries": [
+      "FR"
+    ],
+    "keywords": [
+      "suffering",
+      "court case",
+      "judge",
+      "sentence",
+      "woman martyr",
+      "heresy",
+      "trial",
+      "religion",
+      "torture chamber",
+      "black and white",
+      "saint",
+      "martyrdom",
+      "dove",
+      "silent film",
+      "catholicism",
+      "martyr",
+      "joan of arc",
+      "forgery",
+      "judiciary",
+      "15th century",
+      "burning at stake",
+      "holy communion",
+      "bloodletting",
+      "inspirational",
+      "jeanne d'arc"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/8OYGtQlO8k9PcOm49apV62eVJQo.jpg",
+    "query": "The Passion of Joan of Arc",
+    "source_item_types": [
+      "Legendary item",
+      "OP item"
+    ]
+  },
+  {
+    "tmdb_id": 490,
+    "title": "The Seventh Seal",
+    "original_title": "Det sjunde inseglet",
+    "release_year": 1957,
+    "runtime": 96,
+    "vote_average": 8.132,
+    "vote_count": 3540,
+    "popularity": 7.9589,
+    "original_language": "sv",
+    "genres": [
+      "Fantasy",
+      "Drama"
+    ],
+    "directors": [
+      "Ingmar Bergman"
+    ],
+    "writers": [
+      "Ingmar Bergman"
+    ],
+    "cast": [
+      "Gunnar Björnstrand",
+      "Bengt Ekerot",
+      "Nils Poppe",
+      "Max von Sydow",
+      "Bibi Andersson"
+    ],
+    "production_companies": [
+      "SF Studios"
+    ],
+    "countries": [
+      "SE"
+    ],
+    "keywords": [
+      "witch",
+      "dying and death",
+      "blacksmith",
+      "chess",
+      "countryside",
+      "allegory",
+      "crusade",
+      "artist",
+      "juggler",
+      "witch burning",
+      "last judgment",
+      "symbolism",
+      "sense of life",
+      "matter of life and death",
+      "grim reaper",
+      "black and white",
+      "demon",
+      "belief in god",
+      "middle ages (476-1453)",
+      "meaning of life",
+      "virgin mary",
+      "black death",
+      "playing chess",
+      "death personified",
+      "death incarnate",
+      "philosophical",
+      "life teacher",
+      "metaphysical",
+      "14th century",
+      "seeking a god",
+      "metaphysical drama",
+      "metaphysics, mysticism, kabbalah, spiritism",
+      "the virgin mary",
+      "ambiguous",
+      "facing death"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/wcZ21zrOsy0b52AfAF50XpTiv75.jpg",
+    "query": "The Seventh Seal",
+    "source_item_types": [
+      "Legendary item",
+      "OP item"
+    ]
+  },
+  {
+    "tmdb_id": 694,
+    "title": "The Shining",
+    "original_title": "The Shining",
+    "release_year": 1980,
+    "runtime": 144,
+    "vote_average": 8.199,
+    "vote_count": 19826,
+    "popularity": 23.0588,
+    "original_language": "en",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "directors": [
+      "Stanley Kubrick"
+    ],
+    "writers": [
+      "Diane Johnson",
+      "Stanley Kubrick"
+    ],
+    "cast": [
+      "Jack Nicholson",
+      "Shelley Duvall",
+      "Danny Lloyd",
+      "Scatman Crothers",
+      "Barry Nelson"
+    ],
+    "production_companies": [
+      "Warner Bros. Pictures",
+      "Peregrine",
+      "Hawk Films",
+      "The Producer Circle Co."
+    ],
+    "countries": [
+      "GB",
+      "US"
+    ],
+    "keywords": [
+      "hotel",
+      "child abuse",
+      "based on novel or book",
+      "isolation",
+      "telepathy",
+      "delusion",
+      "snowstorm",
+      "colorado",
+      "seclusion",
+      "surrealism",
+      "writer's block",
+      "alcoholism",
+      "premonition",
+      "psychic power",
+      "caretaker",
+      "loneliness",
+      "vision",
+      "domestic violence",
+      "postmodern",
+      "psychological thriller",
+      "writer",
+      "twins",
+      "labyrinth",
+      "alcoholic",
+      "blizzard",
+      "extrasensory perception (esp)",
+      "motherhood",
+      "haunted hotel",
+      "psychological disintegration",
+      "mother son relationship",
+      "supernatural power",
+      "supernatural horror",
+      "ghost child",
+      "dreary",
+      "nuclear family",
+      "avant garde",
+      "identical twins"
+    ],
+    "belongs_to_collection": {
+      "id": 530064,
+      "name": "The Shining Collection"
+    },
+    "poster_path": "/uAR0AWqhQL1hQa69UDEbb2rE5Wx.jpg",
+    "query": "The Shining",
+    "source_item_types": [
+      "OP item"
+    ]
+  },
+  {
+    "tmdb_id": 1213,
+    "title": "The Talented Mr. Ripley",
+    "original_title": "The Talented Mr. Ripley",
+    "release_year": 1999,
+    "runtime": 140,
+    "vote_average": 7.204,
+    "vote_count": 4423,
+    "popularity": 8.17,
+    "original_language": "en",
+    "genres": [
+      "Thriller",
+      "Crime",
+      "Drama"
+    ],
+    "directors": [
+      "Anthony Minghella"
+    ],
+    "writers": [
+      "Anthony Minghella"
+    ],
+    "cast": [
+      "Matt Damon",
+      "Gwyneth Paltrow",
+      "Jude Law",
+      "Cate Blanchett",
+      "Philip Seymour Hoffman"
+    ],
+    "production_companies": [
+      "Mirage Enterprises",
+      "Timnick Films"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "new york city",
+      "friendship",
+      "ship",
+      "new love",
+      "lovesickness",
+      "jealousy",
+      "dual identity",
+      "double life",
+      "based on novel or book",
+      "venice, italy",
+      "beguilement",
+      "italy",
+      "homicide",
+      "secret identity",
+      "atlantic ocean",
+      "new identity",
+      "prosecution",
+      "fake identity",
+      "rejection",
+      "inferiority",
+      "inferiority complex",
+      "tragedy",
+      "wealth",
+      "male homosexuality",
+      "serial killer",
+      "psychological thriller",
+      "period drama",
+      "envy",
+      "shocking",
+      "identity theft",
+      "complex",
+      "gay theme",
+      "intense",
+      "distressing",
+      "frightened",
+      "sexual ambiguity"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/6ojHgqtIR41O2qLKa7LFUVj0cZa.jpg",
+    "query": "The Talented Mr. Ripley",
+    "source_item_types": [
+      "Rare Drop",
+      "Mid-Game item"
+    ]
+  },
+  {
+    "tmdb_id": 8967,
+    "title": "The Tree of Life",
+    "original_title": "The Tree of Life",
+    "release_year": 2011,
+    "runtime": 139,
+    "vote_average": 6.712,
+    "vote_count": 3487,
+    "popularity": 7.5662,
+    "original_language": "en",
+    "genres": [
+      "Drama",
+      "Fantasy"
+    ],
+    "directors": [
+      "Terrence Malick"
+    ],
+    "writers": [
+      "Terrence Malick"
+    ],
+    "cast": [
+      "Brad Pitt",
+      "Jessica Chastain",
+      "Hunter McCracken",
+      "Sean Penn",
+      "Fiona Shaw"
+    ],
+    "production_companies": [
+      "River Road Entertainment"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "sibling relationship",
+      "parent child relationship",
+      "afterlife",
+      "christianity",
+      "philosophy",
+      "tree",
+      "sun",
+      "texas",
+      "telegram",
+      "bible",
+      "surrealism",
+      "meteor",
+      "coming of age",
+      "spirituality",
+      "grief",
+      "space",
+      "religion",
+      "memory",
+      "dinosaur",
+      "birth",
+      "death",
+      "grace",
+      "childhood",
+      "death of brother",
+      "silhouette",
+      "existentialism",
+      "organist",
+      "masculinity",
+      "cosmos",
+      "1950s",
+      "self reflection",
+      "newborn baby",
+      "organ player",
+      "waco, texas",
+      "father son relationship",
+      "mother son relationship",
+      "brother brother relationship",
+      "stream of consciousness",
+      "factual",
+      "life",
+      "existential crisis",
+      "bitter",
+      "tragic",
+      "pantheism"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/l8cwuB5WJSoj4uMAsnzuHBOMaSJ.jpg",
+    "query": "The Tree of Life",
+    "source_item_types": [
+      "Cinematography booster"
+    ]
+  },
+  {
+    "tmdb_id": 1184918,
+    "title": "The Wild Robot",
+    "original_title": "The Wild Robot",
+    "release_year": 2024,
+    "runtime": 102,
+    "vote_average": 8.304,
+    "vote_count": 6946,
+    "popularity": 28.4881,
+    "original_language": "en",
+    "genres": [
+      "Family",
+      "Animation",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "directors": [
+      "Chris Sanders"
+    ],
+    "writers": [
+      "Chris Sanders"
+    ],
+    "cast": [
+      "Lupita Nyong'o",
+      "Pedro Pascal",
+      "Kit Connor",
+      "Bill Nighy",
+      "Stephanie Hsu"
+    ],
+    "production_companies": [
+      "DreamWorks Animation"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "island",
+      "based on novel or book",
+      "parent child relationship",
+      "fox",
+      "robot",
+      "based on children's book",
+      "kindness",
+      "goose",
+      "aftercreditsstinger",
+      "duringcreditsstinger",
+      "shipwrecked",
+      "kids",
+      "adopted son",
+      "3d animation",
+      "woodland animals"
+    ],
+    "belongs_to_collection": {
+      "id": 1370345,
+      "name": "The Wild Robot Collection"
+    },
+    "poster_path": "/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
+    "query": "The Wild Robot",
+    "source_item_types": [
+      "DLC item (2024)"
+    ]
+  },
+  {
+    "tmdb_id": 106646,
+    "title": "The Wolf of Wall Street",
+    "original_title": "The Wolf of Wall Street",
+    "release_year": 2013,
+    "runtime": 180,
+    "vote_average": 8,
+    "vote_count": 27112,
+    "popularity": 29.677,
+    "original_language": "en",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Comedy"
+    ],
+    "directors": [
+      "Martin Scorsese"
+    ],
+    "writers": [
+      "Terence Winter"
+    ],
+    "cast": [
+      "Leonardo DiCaprio",
+      "Jonah Hill",
+      "Margot Robbie",
+      "Matthew McConaughey",
+      "Kyle Chandler"
+    ],
+    "production_companies": [
+      "Red Granite Pictures",
+      "Appian Way",
+      "Sikelia Productions",
+      "EMJAG Productions"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "corruption",
+      "based on novel or book",
+      "drug addiction",
+      "anti hero",
+      "con man",
+      "fraud",
+      "wall street",
+      "biography",
+      "based on true story",
+      "rise and fall",
+      "con artist",
+      "money",
+      "stockbroker",
+      "wealthy",
+      "drugs",
+      "stripping",
+      "hedonism",
+      "decadence",
+      "corrupt",
+      "1980s",
+      "sharemarket fraud",
+      "desire for fame",
+      "financial market",
+      "fame-seeking",
+      "black monday",
+      "based on real person",
+      "financial drama"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/kW9LmvYHAaS9iA0tHmZVq8hQYoq.jpg",
+    "query": "The Wolf of Wall Street",
+    "source_item_types": [
+      "Core / Signature item"
+    ]
+  },
+  {
+    "tmdb_id": 426,
+    "title": "Vertigo",
+    "original_title": "Vertigo",
+    "release_year": 1958,
+    "runtime": 128,
+    "vote_average": 8.131,
+    "vote_count": 6668,
+    "popularity": 11.2742,
+    "original_language": "en",
+    "genres": [
+      "Mystery",
+      "Romance",
+      "Thriller"
+    ],
+    "directors": [
+      "Alfred Hitchcock"
+    ],
+    "writers": [
+      "Alec Coppel",
+      "Samuel A. Taylor"
+    ],
+    "cast": [
+      "James Stewart",
+      "Kim Novak",
+      "Barbara Bel Geddes",
+      "Tom Helmore",
+      "Henry Jones"
+    ],
+    "production_companies": [
+      "Paramount Pictures",
+      "Alfred J. Hitchcock Productions"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "plan",
+      "love of one's life",
+      "sense of guilt",
+      "san francisco, california",
+      "suicide attempt",
+      "obsession",
+      "bachelor",
+      "detective",
+      "necklace",
+      "vertigo",
+      "museum",
+      "painting",
+      "insurance fraud",
+      "film noir",
+      "golden gate bridge",
+      "psychological thriller",
+      "rescue from drowning",
+      "paranoid",
+      "neo-noir",
+      "nervous",
+      "fear of heights",
+      "dark romance",
+      "vistavision"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/15uOEfqBNTVtDUT7hGBVCka0rZz.jpg",
+    "query": "Vertigo",
+    "source_item_types": [
+      "Legendary item",
+      "BFI Mod item"
+    ]
+  },
+  {
+    "tmdb_id": 71859,
+    "title": "We Need to Talk About Kevin",
+    "original_title": "We Need to Talk About Kevin",
+    "release_year": 2011,
+    "runtime": 113,
+    "vote_average": 7.521,
+    "vote_count": 3291,
+    "popularity": 6.3244,
+    "original_language": "en",
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "directors": [
+      "Lynne Ramsay"
+    ],
+    "writers": [
+      "Rory Stewart Kinnear",
+      "Lynne Ramsay"
+    ],
+    "cast": [
+      "Tilda Swinton",
+      "John C. Reilly",
+      "Ezra Miller",
+      "Siobhan Fallon Hogan",
+      "Alex Manette"
+    ],
+    "production_companies": [
+      "BBC Film",
+      "Independent",
+      "Footprint Investment",
+      "Peccadillo Pictures",
+      "Lipsync Productions",
+      "Rockinghorse Films",
+      "Artina Films",
+      "Caemhan",
+      "Panaramic",
+      "Beryl Betty",
+      "Atlantic Swiss Productions",
+      "UK Film Council"
+    ],
+    "countries": [
+      "GB",
+      "US"
+    ],
+    "keywords": [
+      "based on novel or book",
+      "psychopath",
+      "mass murder",
+      "pregnancy",
+      "violence in schools",
+      "robin hood",
+      "connecticut",
+      "flashback",
+      "sociopath",
+      "murder",
+      "massacre",
+      "suburb",
+      "parenting",
+      "killing spree",
+      "prison visit",
+      "bow and arrow",
+      "school shooting",
+      "evil child",
+      "woman director",
+      "disturbed",
+      "angry",
+      "small community",
+      "desperate",
+      "teenage killer",
+      "mother son relationship",
+      "malicious",
+      "independent film",
+      "teenager",
+      "apathetic",
+      "audacious",
+      "baffled",
+      "bewildered"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/AtdYbs1SqYwFOLyi2v6ldVTawbn.jpg",
+    "query": "We Need to Talk About Kevin",
+    "source_item_types": [
+      "Rare Drop"
+    ]
+  },
+  {
+    "tmdb_id": 252,
+    "title": "Willy Wonka & the Chocolate Factory",
+    "original_title": "Willy Wonka & the Chocolate Factory",
+    "release_year": 1971,
+    "runtime": 100,
+    "vote_average": 7.484,
+    "vote_count": 4183,
+    "popularity": 12.4726,
+    "original_language": "en",
+    "genres": [
+      "Family",
+      "Fantasy",
+      "Comedy"
+    ],
+    "directors": [
+      "Mel Stuart"
+    ],
+    "writers": [
+      "Roald Dahl",
+      "Leslie Bricusse",
+      "Anthony Newley"
+    ],
+    "cast": [
+      "Peter Ostrum",
+      "Gene Wilder",
+      "Jack Albertson",
+      "Diana Sowle",
+      "Julie Dawn Cole"
+    ],
+    "production_companies": [
+      "Wolper Pictures"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "factory worker",
+      "factory",
+      "based on novel or book",
+      "chocolate",
+      "candy",
+      "overweight child",
+      "grandparent grandchild relationship",
+      "tv addicted person",
+      "affectation",
+      "chewing gum",
+      "musical",
+      "single",
+      "teacher",
+      "based on children's book",
+      "poor kid",
+      "eccentric man",
+      "grandfather grandson relationship",
+      "playful",
+      "irreverent",
+      "candy bar",
+      "absurd",
+      "whimsical",
+      "melodramatic",
+      "mocking",
+      "sarcastic"
+    ],
+    "belongs_to_collection": null,
+    "poster_path": "/vmpsZkrs4Uvkp9r1atL8B3frA63.jpg",
+    "query": "Willy Wonka & the Chocolate Factory",
+    "source_item_types": [
+      "Generalist / Versatility item"
+    ]
+  }
+]

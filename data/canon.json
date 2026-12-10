@@ -1,0 +1,319 @@
+{
+  "levelTitles": {
+    "1": { "title": "Fresh Spawn", "color": "#8b9bb4", "tagline": "Just stepped into the theater with a fresh ticket stub." },
+    "2": { "title": "Rookie", "color": "#64b5f6", "tagline": "Building your loadout around crowd-pleasing hits." },
+    "3": { "title": "Regular", "color": "#4dd0e1", "tagline": "A reliable moviegoer with a clear sense of taste." },
+    "4": { "title": "Specialist", "color": "#4db6ac", "tagline": "Focused picks with real personality and range." },
+    "5": { "title": "Adept", "color": "#81c784", "tagline": "Venturing beyond the front page into deeper cuts." },
+    "6": { "title": "Veteran", "color": "#ffd54f", "tagline": "Seasoned cinephile instincts with sharp curation." },
+    "7": { "title": "Elite", "color": "#ffb74d", "tagline": "High-craft taste spanning eras, borders, and auteurs." },
+    "8": { "title": "Master", "color": "#ff8a65", "tagline": "Deep-lore cinema build with formidable film literacy." },
+    "9": { "title": "Endgame", "color": "#e57373", "tagline": "Peak cinema loadout, or full-circle cosmic enlightenment." }
+  },
+  "tierDefinitions": {
+    "S": { "label": "S Tier", "color": "#ffd166", "description": "Apex versatility, ironclad defense, and elite synergy." },
+    "A": { "label": "A Tier", "color": "#06d6a0", "description": "Strong, balanced build with minimal exploitable gaps." },
+    "B": { "label": "B Tier", "color": "#4cc9f0", "description": "Solid loadout with a clear identity and a few soft spots." },
+    "C": { "label": "C Tier", "color": "#f78c6b", "description": "Specialized or narrow build that invites matchup counters." },
+    "F": { "label": "F Tier", "color": "#ef476f", "description": "Hyper-locked loadout: iconic commitment, zero variety." }
+  },
+  "auteursDeep": [
+    "stanley kubrick", "andrei tarkovsky", "ingmar bergman", "david lynch", "wong kar-wai",
+    "yasujirō ozu", "yasujiro ozu", "akira kurosawa", "jean-luc godard", "john cassavetes",
+    "werner herzog", "federico fellini", "michelangelo antonioni", "terrence malick",
+    "alejandro jodorowsky", "satoshi kon", "robert bresson", "carl theodor dreyer",
+    "agnès varda", "agnes varda", "françois truffaut", "francois truffaut", "luis buñuel",
+    "luis bunuel", "abbas kiarostami", "satyajit ray", "kenji mizoguchi", "masaki kobayashi",
+    "béla tarr", "bela tarr", "elem klimov", "jacques tati", "jean-pierre melville",
+    "edward yang", "hou hsiao-hsien", "tsai ming-liang", "sion sono", "paul thomas anderson",
+    "robert altman", "wim wenders", "rainer werner fassbinder", "pier paolo pasolini",
+    "luchino visconti", "vittorio de sica", "roberto rossellini", "alfred hitchcock",
+    "billy wilder", "orson welles", "john ford", "howard hawks", "bob fosse", "roman polanski",
+    "krzysztof kieślowski", "krzysztof kieslowski", "pedro almodóvar", "pedro almodovar",
+    "nobuhiko obayashi", "hirokazu kore-eda", "ryusuke hamaguchi", "céline sciamma",
+    "celine sciamma", "claire denis", "chabrol", "eric rohmer", "alain resnais",
+    "jacques demy", "seijun suzuki", "nagisa oshima", "mikio naruse", "koji wakamatsu",
+    "shinya tsukamoto", "takeshi kitano", "kiyoshi kurosawa", "apichatpong weerasethakul",
+    "zhang yimou", "chen kaige", "jia zhangke", "bi gan", "hal ashby", "sidney lumet",
+    "william friedkin", "brian de palma", "mike nichols", "nicholas ray", "max ophüls",
+    "jean renoir", "fritz lang", "f.w. murnau", "sergio leone", "dario argento",
+    "paul schrader", "michael mann", "john waters", "michael powell", "emeric pressburger",
+    "lars von trier", "michael haneke", "yorgos lanthimos", "jonathan glazer",
+    "david cronenberg", "gaspar noé", "gaspar noe", "mathieu kassovitz", "elaine may",
+    "kelly reichardt", "lynne ramsay", "jane campion", "peter weir", "bernardo bertolucci",
+    "paolo sorrentino", "ruben östlund", "thomas vinterberg", "aki kaurismäki",
+    "guru dutt", "ritwik ghatak", "jafar panahi", "asghar farhadi"
+  ],
+  "auteursMainstream": [
+    "martin scorsese", "quentin tarantino", "christopher nolan", "denis villeneuve",
+    "david fincher", "francis ford coppola", "steven spielberg", "ridley scott",
+    "james cameron", "wes anderson", "joel coen", "ethan coen", "bong joon-ho",
+    "park chan-wook", "hayao miyazaki", "isao takahata", "makoto shinkai", "jordan peele",
+    "damien chazelle", "greta gerwig", "edgar wright", "danny boyle", "guillermo del toro",
+    "alfonso cuarón", "alfonso cuaron", "alejandro gonzález iñárritu", "spike lee",
+    "darren aronofsky", "charlie kaufman", "spike jonze", "ari aster", "robert eggers",
+    "sean baker", "josh safdie", "benny safdie", "richard linklater", "george miller",
+    "sam raimi", "john carpenter", "tim burton", "peter jackson", "robert zemeckis",
+    "sofia coppola", "paul verhoeven", "tony scott", "barry jenkins", "ryan coogler",
+    "chloe zhao", "chloé zhao", "todd haynes", "milos forman", "miloš forman",
+    "kathryn bigelow", "john woo", "johnnie to", "stephen chow", "ang lee",
+    "luca guadagnino", "taika waititi", "anthony minghella", "frank darabont"
+  ],
+  "filmBroDirectors": [
+    "martin scorsese", "quentin tarantino", "christopher nolan", "denis villeneuve",
+    "david fincher", "francis ford coppola", "stanley kubrick", "paul thomas anderson",
+    "ridley scott", "brian de palma", "michael mann", "damien chazelle", "sam mendes",
+    "darren aronofsky", "todd phillips", "guy ritchie"
+  ],
+  "quirkyDirectors": [
+    "wes anderson", "charlie kaufman", "spike jonze", "edgar wright", "taika waititi",
+    "yorgos lanthimos", "michel gondry", "jean-pierre jeunet", "jared hess", "greta gerwig",
+    "noah baumbach", "hal hartley", "todd solondz"
+  ],
+  "starterPackTitles": [
+    "the shawshank redemption", "the godfather", "the godfather part ii", "the dark knight",
+    "pulp fiction", "fight club", "inception", "interstellar", "parasite", "goodfellas",
+    "the matrix", "forrest gump", "schindler's list", "star wars", "the empire strikes back",
+    "the lord of the rings: the return of the king", "the lord of the rings: the fellowship of the ring",
+    "the lord of the rings: the two towers", "saving private ryan", "spirited away", "whiplash",
+    "joker", "the wolf of wall street", "oppenheimer", "se7en", "seven", "the silence of the lambs",
+    "gladiator", "the prestige", "memento", "american psycho", "blade runner 2049", "dune",
+    "dune: part two", "everything everywhere all at once", "spider-man: into the spider-verse",
+    "spider-man: across the spider-verse", "la la land", "inglourious basterds", "django unchained",
+    "the departed", "taxi driver", "good will hunting", "the truman show", "eternal sunshine of the spotless mind",
+    "no country for old men", "there will be blood", "the social network", "avengers: infinity war",
+    "avengers: endgame", "back to the future", "jurassic park", "jaws", "the shining", "alien",
+    "aliens", "terminator 2: judgment day", "city of god", "oldboy", "your name.", "get out",
+    "knives out", "the batman", "12 angry men", "seven samurai", "2001: a space odyssey",
+    "a clockwork orange", "apocalypse now", "the green mile", "braveheart", "the lion king",
+    "ratatouille", "toy story", "wall-e", "up", "coco", "princess mononoke", "shrek", "shrek 2",
+    "scarface", "leon: the professional", "léon: the professional", "drive", "nightcrawler",
+    "the grand budapest hotel", "fantastic mr. fox", "gone girl", "prisoners", "arrival", "sicario"
+  ],
+  "psychedelicTitles": [
+    "the holy mountain", "el topo", "enter the void", "climax", "2001: a space odyssey",
+    "fear and loathing in las vegas", "mulholland drive", "eraserhead", "blue velvet",
+    "inland empire", "lost highway", "perfect blue", "paprika", "akira", "requiem for a dream",
+    "donnie darko", "house", "hausu", "suspiria", "videodrome", "altered states", "fantastic planet",
+    "pink floyd: the wall", "stalker", "solaris", "mirror", "love exposure", "midsommar",
+    "mandy", "everything everywhere all at once", "the matrix", "the neverending story",
+    "labyrinth", "excalibur", "3 women", "persona", "all that jazz", "the tree of life",
+    "being john malkovich", "eternal sunshine of the spotless mind", "brazil", "naked lunch",
+    "jacob's ladder", "belladonna of sadness", "angel's egg", "end of evangelion",
+    "the neon demon", "beau is afraid", "waking life", "a scanner darkly", "trainspotting",
+    "an american werewolf in london", "quadrophenia"
+  ],
+  "psychedelicKeywords": [
+    "psychedelic", "surrealism", "surreal", "hallucination", "acid", "lsd",
+    "fever dream", "avant-garde", "experimental", "existential", "drug abuse",
+    "altered state", "mindfuck", "dream sequence", "delusion", "esoteric", "occult"
+  ],
+  "redFlagTitles": [
+    "fight club", "the wolf of wall street", "american psycho", "joker", "taxi driver",
+    "nightcrawler", "drive", "blade runner 2049", "a clockwork orange", "scarface",
+    "whiplash", "scott pilgrim vs. the world", "(500) days of summer", "500 days of summer",
+    "requiem for a dream", "saltburn", "babylon", "marty supreme", "gone girl",
+    "pulp fiction", "reservoir dogs", "goodfellas", "there will be blood", "the social network",
+    "donnie darko", "spring breakers", "the king of comedy", "falling down"
+  ],
+  "early2000sComedyTitles": [
+    "wedding crashers", "mean girls", "superbad", "step brothers", "anchorman: the legend of ron burgundy",
+    "zoolander", "dodgeball: a true underdog story", "tropic thunder", "shaun of the dead",
+    "hot fuzz", "napoleon dynamite", "school of rock", "white chicks", "legally blonde",
+    "clueless", "borat", "office space", "old school", "elf", "shrek", "shrek 2",
+    "kung fu hustle", "freaky friday", "the 40-year-old virgin", "knocked up", "juno",
+    "little miss sunshine", "american pie", "scary movie", "miss congeniality", "10 things i hate about you"
+  ],
+  "comfortTitles": [
+    "freaky friday", "school of rock", "mrs. doubtfire", "home alone", "ratatouille",
+    "shrek", "shrek 2", "the princess bride", "it's a wonderful life", "clueless",
+    "mean girls", "legally blonde", "paddington", "paddington 2", "my neighbor totoro",
+    "kiki's delivery service", "the truman show", "back to the future", "chef",
+    "ferris bueller's day off", "when harry met sally...", "notting hill", "about time",
+    "almost famous", "10 things i hate about you", "how to train your dragon",
+    "the pursuit of happyness", "kung fu hustle", "coming to america", "forrest gump"
+  ],
+  "dadMovieTitles": [
+    "gladiator", "saving private ryan", "lincoln", "casablanca", "chinatown",
+    "the godfather", "the godfather part ii", "goodfellas", "jaws", "schindler's list",
+    "top gun", "top gun: maverick", "apollo 13", "ford v ferrari", "braveheart",
+    "master and commander: the far side of the world", "heat", "the hunt for red october",
+    "indiana jones and the last crusade", "raiders of the lost ark", "rio bravo",
+    "the good, the bad and the ugly", "tombstone", "unforgiven", "die hard",
+    "the shawshank redemption", "the deer hunter", "band of brothers", "oppenheimer",
+    "troy", "moneyball", "field of dreams", "old yeller"
+  ],
+  "momMovieTitles": [
+    "steel magnolias", "mamma mia!", "practical magic", "legally blonde", "mrs. doubtfire",
+    "the devil wears prada", "notting hill", "sense and sensibility", "pride & prejudice",
+    "little women", "fried green tomatoes", "sleepless in seattle", "you've got mail",
+    "dirty dancing", "pretty woman", "ghost", "terms of endearment", "stealing magnolias",
+    "bridget jones's diary", "thelma & louise", "eat pray love", "julie & julia",
+    "my big fat greek wedding", "the sound of music", "mary poppins"
+  ],
+  "millennialTitles": [
+    "donnie darko", "jennifer's body", "the perks of being a wallflower", "mean girls",
+    "superbad", "scott pilgrim vs. the world", "eternal sunshine of the spotless mind",
+    "500 days of summer", "(500) days of summer", "twilight", "harry potter and the prisoner of azkaban",
+    "shrek", "shrek 2", "the lord of the rings: the fellowship of the ring", "the matrix",
+    "school of rock", "freaky friday", "before i fall", "juno", "napoleon dynamite",
+    "spirited away", "coraline", "pitch perfect", "easy a", "the social network", "almost famous"
+  ],
+  "zoomerTitles": [
+    "everything everywhere all at once", "spider-man: into the spider-verse",
+    "spider-man: across the spider-verse", "dune", "dune: part two", "barbie",
+    "oppenheimer", "saltburn", "challengers", "past lives", "aftersun", "sinners",
+    "superman", "marty supreme", "bodies bodies bodies", "bottoms", "poor things",
+    "midsommar", "hereditary", "parasite", "knives out", "get out", "babylon",
+    "lady bird", "the worst person in the world", "twilight", "gone girl"
+  ],
+  "boomerTitles": [
+    "east of eden", "rebel without a cause", "a place in the sun", "the wild one",
+    "casablanca", "it's a wonderful life", "rio bravo", "the graduate", "sunset boulevard",
+    "psycho", "vertigo", "2001: a space odyssey", "the wizard of oz", "citizen kane",
+    "singin' in the rain", "rear window", "some like it hot", "lawrence of arabia",
+    "the sound of music", "butch cassidy and the sundance kid", "chinatown", "jaws"
+  ],
+  "pixarDirectors": [
+    "brad bird", "pete docter", "andrew stanton", "lee unkrich", "john lasseter",
+    "domee shi", "enrico casarosa", "dan scanlon", "josh cooley", "mark andrews"
+  ],
+  "rareDropTitles": [
+    "suddenly, last summer",
+    "red sorghum",
+    "the last detail",
+    "before i fall",
+    "quest for fire",
+    "we need to talk about kevin",
+    "the talented mr. ripley"
+  ],
+  "hangoutTitles": [
+    "once upon a time... in hollywood",
+    "once upon a time in hollywood",
+    "boogie nights",
+    "almost famous",
+    "do the right thing",
+    "dazed and confused",
+    "american graffiti",
+    "fast times at ridgemont high",
+    "the breakfast club"
+  ],
+  "edgelordTitles": [
+    "the babadook",
+    "drive",
+    "we need to talk about kevin",
+    "american psycho",
+    "nightcrawler",
+    "taxi driver",
+    "a clockwork orange",
+    "joker",
+    "saltburn"
+  ],
+  "videoGameZoomerTitles": [
+    "five nights at freddy's",
+    "the super mario bros. movie",
+    "a minecraft movie",
+    "sonic the hedgehog",
+    "sonic the hedgehog 2",
+    "sonic the hedgehog 3",
+    "uncharted",
+    "gran turismo"
+  ],
+  "jockTitles": [
+    "rudy",
+    "bull durham",
+    "rocky",
+    "creed",
+    "remember the titans",
+    "friday night lights",
+    "miracle",
+    "moneyball",
+    "any given sunday",
+    "field of dreams",
+    "hoosiers",
+    "happy gilmore",
+    "the longest yard"
+  ],
+  "plugAndPlayTitles": [
+    "raiders of the lost ark",
+    "indiana jones and the temple of doom",
+    "indiana jones and the last crusade",
+    "the matrix",
+    "the godfather",
+    "paris, texas",
+    "back to the future",
+    "seven samurai",
+    "the graduate",
+    "home alone"
+  ],
+  "prequelTitles": [
+    "star wars: episode iii - revenge of the sith",
+    "star wars: episode ii - attack of the clones",
+    "star wars: episode i - the phantom menace"
+  ],
+  "familyAnimationCompanies": [
+    "pixar",
+    "walt disney animation studios",
+    "walt disney pictures",
+    "dreamworks animation",
+    "studio ghibli",
+    "laika",
+    "aardman animations",
+    "illumination",
+    "sony pictures animation",
+    "cartoon saloon"
+  ],
+  "indieStudios": [
+    "a24",
+    "neon",
+    "annapurna pictures",
+    "searchlight pictures",
+    "fox searchlight pictures",
+    "focus features",
+    "plan b entertainment",
+    "killer films",
+    "mubi",
+    "janus films"
+  ],
+  "modernCanonDirectors": [
+    "denis villeneuve",
+    "christopher nolan",
+    "quentin tarantino",
+    "martin scorsese",
+    "david fincher",
+    "francis ford coppola",
+    "paul thomas anderson",
+    "stanley kubrick",
+    "bong joon-ho",
+    "park chan-wook",
+    "joel coen",
+    "ethan coen",
+    "ridley scott",
+    "wes anderson"
+  ],
+  "universalBelovedClassics": [
+    "the godfather",
+    "casablanca",
+    "seven samurai",
+    "back to the future",
+    "jaws",
+    "the matrix",
+    "paris, texas",
+    "raiders of the lost ark",
+    "indiana jones and the temple of doom",
+    "indiana jones and the last crusade"
+  ],
+  "epicKeywords": [
+    "ancient", "roman empire", "gladiator", "trojan war", "sword and sandal",
+    "epic", "medieval", "samurai", "world war", "sparta", "mythology", "knight"
+  ],
+  "techKeywords": [
+    "technology", "computer", "silicon valley", "hacker", "social network",
+    "artificial intelligence", "startup", "scientist", "physics", "nuclear",
+    "mathematics", "invention", "internet"
+  ],
+  "historyBiopicKeywords": [
+    "biography", "biopic", "based on true story", "historical", "world war ii",
+    "cold war", "politics", "president", "true story"
+  ]
+}

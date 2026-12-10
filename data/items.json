@@ -1,0 +1,1151 @@
+{
+  "15": {
+    "tmdb_id": 15,
+    "title": "Citizen Kane",
+    "types": [],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": true,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "85": {
+    "tmdb_id": 85,
+    "title": "Raiders of the Lost Ark",
+    "types": [
+      "Universal item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": true,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "Universal plug-and-play item that improves cross-build balance."
+  },
+  "87": {
+    "tmdb_id": 87,
+    "title": "Indiana Jones and the Temple of Doom",
+    "types": [
+      "Universal item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": true,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "Universal plug-and-play item that improves cross-build balance."
+  },
+  "89": {
+    "tmdb_id": 89,
+    "title": "Indiana Jones and the Last Crusade",
+    "types": [
+      "Universal item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": true,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "Universal plug-and-play item that improves cross-build balance."
+  },
+  "98": {
+    "tmdb_id": 98,
+    "title": "Gladiator",
+    "types": [
+      "Film Bro item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "103": {
+    "tmdb_id": 103,
+    "title": "Taxi Driver",
+    "types": [
+      "Film Bro item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "105": {
+    "tmdb_id": 105,
+    "title": "Back to the Future",
+    "types": [
+      "Shield item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [
+      "Pretentious Attack"
+    ],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "Defends arthouse or heavy builds against the Pretentious Attack."
+  },
+  "111": {
+    "tmdb_id": 111,
+    "title": "Scarface",
+    "types": [
+      "Film Bro item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "Frat Bro perk unlock."
+  },
+  "115": {
+    "tmdb_id": 115,
+    "title": "The Big Lebowski",
+    "types": [
+      "Shield item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [
+      "Pretentious Attack"
+    ],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": true,
+    "note": "Defends arthouse or heavy builds against the Pretentious Attack."
+  },
+  "122": {
+    "tmdb_id": 122,
+    "title": "The Lord of the Rings: The Return of the King",
+    "types": [
+      "Shield item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [
+      "Pretentious Attack"
+    ],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "Defends arthouse or heavy builds against the Pretentious Attack."
+  },
+  "155": {
+    "tmdb_id": 155,
+    "title": "The Dark Knight",
+    "types": [
+      "Film Bro item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "213": {
+    "tmdb_id": 213,
+    "title": "North by Northwest",
+    "types": [],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": true,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "238": {
+    "tmdb_id": 238,
+    "title": "The Godfather",
+    "types": [
+      "Universal item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": true,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "Universal plug-and-play item that improves cross-build balance."
+  },
+  "240": {
+    "tmdb_id": 240,
+    "title": "The Godfather Part II",
+    "types": [
+      "Film Bro item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "280": {
+    "tmdb_id": 280,
+    "title": "Terminator 2: Judgment Day",
+    "types": [],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": true,
+    "note": ""
+  },
+  "289": {
+    "tmdb_id": 289,
+    "title": "Casablanca",
+    "types": [
+      "Dad item",
+      "Classic item"
+    ],
+    "statBoosts": {
+      "Film History": 10
+    },
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "Strongest Dad item and golden-age anchor."
+  },
+  "346": {
+    "tmdb_id": 346,
+    "title": "Seven Samurai",
+    "types": [
+      "Cinephile item"
+    ],
+    "statBoosts": {
+      "Film History": 12
+    },
+    "shieldsAgainst": [
+      "Basic Attack"
+    ],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "Strong all-round classic that holds up against mid-level snobs."
+  },
+  "426": {
+    "tmdb_id": 426,
+    "title": "Vertigo",
+    "types": [],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": true,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "429": {
+    "tmdb_id": 429,
+    "title": "The Good, the Bad and the Ugly",
+    "types": [],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": true,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "539": {
+    "tmdb_id": 539,
+    "title": "Psycho",
+    "types": [],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": true,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "550": {
+    "tmdb_id": 550,
+    "title": "Fight Club",
+    "types": [
+      "Film Bro item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "567": {
+    "tmdb_id": 567,
+    "title": "Rear Window",
+    "types": [],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": true,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "603": {
+    "tmdb_id": 603,
+    "title": "The Matrix",
+    "types": [
+      "Universal item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": true,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "Universal plug-and-play item that improves cross-build balance."
+  },
+  "641": {
+    "tmdb_id": 641,
+    "title": "Requiem for a Dream",
+    "types": [
+      "Psychedelic item"
+    ],
+    "statBoosts": {
+      "Psychedelic Damage": 22
+    },
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "High psychedelic and surrealist damage."
+  },
+  "642": {
+    "tmdb_id": 642,
+    "title": "Butch Cassidy and the Sundance Kid",
+    "types": [],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": true,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "652": {
+    "tmdb_id": 652,
+    "title": "Troy",
+    "types": [
+      "Film Bro item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "655": {
+    "tmdb_id": 655,
+    "title": "Paris, Texas",
+    "types": [
+      "Universal item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": true,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "Universal plug-and-play item that improves cross-build balance."
+  },
+  "680": {
+    "tmdb_id": 680,
+    "title": "Pulp Fiction",
+    "types": [
+      "Film Bro item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "769": {
+    "tmdb_id": 769,
+    "title": "GoodFellas",
+    "types": [
+      "Film Bro item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "771": {
+    "tmdb_id": 771,
+    "title": "Home Alone",
+    "types": [
+      "Comfort item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "Versatility filler for Film Bro and Old Head builds."
+  },
+  "786": {
+    "tmdb_id": 786,
+    "title": "Almost Famous",
+    "types": [
+      "Hangout item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "788": {
+    "tmdb_id": 788,
+    "title": "Mrs. Doubtfire",
+    "types": [
+      "Comfort item"
+    ],
+    "statBoosts": {
+      "Happiness": 14
+    },
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "797": {
+    "tmdb_id": 797,
+    "title": "Persona",
+    "types": [
+      "Psychedelic item"
+    ],
+    "statBoosts": {
+      "Psychedelic Damage": 22
+    },
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "High psychedelic and surrealist damage."
+  },
+  "808": {
+    "tmdb_id": 808,
+    "title": "Shrek",
+    "types": [],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": true,
+    "note": ""
+  },
+  "809": {
+    "tmdb_id": 809,
+    "title": "Shrek 2",
+    "types": [],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": true,
+    "note": ""
+  },
+  "814": {
+    "tmdb_id": 814,
+    "title": "An American Werewolf in London",
+    "types": [
+      "Film School item",
+      "Horror item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "Film School credit item."
+  },
+  "829": {
+    "tmdb_id": 829,
+    "title": "Chinatown",
+    "types": [
+      "Dad item",
+      "Cinephile item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "Neo-noir staple that unlocks Cinephile Dad."
+  },
+  "925": {
+    "tmdb_id": 925,
+    "title": "Do the Right Thing",
+    "types": [
+      "Hangout item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "1018": {
+    "tmdb_id": 1018,
+    "title": "Mulholland Drive",
+    "types": [
+      "Psychedelic item"
+    ],
+    "statBoosts": {
+      "Psychedelic Damage": 22
+    },
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "High psychedelic and surrealist damage."
+  },
+  "1213": {
+    "tmdb_id": 1213,
+    "title": "The Talented Mr. Ripley",
+    "types": [
+      "Rare Drop"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": true,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "1578": {
+    "tmdb_id": 1578,
+    "title": "Raging Bull",
+    "types": [],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": true,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "1584": {
+    "tmdb_id": 1584,
+    "title": "The School of Rock",
+    "types": [
+      "Comfort item",
+      "Comedy item"
+    ],
+    "statBoosts": {
+      "Happiness": 14
+    },
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "Rock appreciation plus movie-night comfort."
+  },
+  "1878": {
+    "tmdb_id": 1878,
+    "title": "Fear and Loathing in Las Vegas",
+    "types": [
+      "Psychedelic item"
+    ],
+    "statBoosts": {
+      "Psychedelic Damage": 22
+    },
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "High psychedelic and surrealist damage."
+  },
+  "4995": {
+    "tmdb_id": 4995,
+    "title": "Boogie Nights",
+    "types": [
+      "Hangout item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "5176": {
+    "tmdb_id": 5176,
+    "title": "3:10 to Yuma",
+    "types": [],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": true,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "6114": {
+    "tmdb_id": 6114,
+    "title": "Bram Stoker's Dracula",
+    "types": [
+      "Gothic item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "7345": {
+    "tmdb_id": 7345,
+    "title": "There Will Be Blood",
+    "types": [],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": true,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "8327": {
+    "tmdb_id": 8327,
+    "title": "The Holy Mountain",
+    "types": [
+      "Psychedelic item"
+    ],
+    "statBoosts": {
+      "Psychedelic Damage": 22
+    },
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "High psychedelic and surrealist damage."
+  },
+  "8967": {
+    "tmdb_id": 8967,
+    "title": "The Tree of Life",
+    "types": [
+      "Arthouse item"
+    ],
+    "statBoosts": {
+      "Film Criticism": 12
+    },
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "Cinematography and poetic scale booster."
+  },
+  "9495": {
+    "tmdb_id": 9495,
+    "title": "The Crow",
+    "types": [
+      "Gothic item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "9522": {
+    "tmdb_id": 9522,
+    "title": "Wedding Crashers",
+    "types": [
+      "Shield item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [
+      "Pretentious Attack"
+    ],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "Defends arthouse or heavy builds against the Pretentious Attack."
+  },
+  "9603": {
+    "tmdb_id": 9603,
+    "title": "Clueless",
+    "types": [],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": true,
+    "note": ""
+  },
+  "10330": {
+    "tmdb_id": 10330,
+    "title": "Freaky Friday",
+    "types": [
+      "Comfort item"
+    ],
+    "statBoosts": {
+      "Happiness": 14
+    },
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "10494": {
+    "tmdb_id": 10494,
+    "title": "Perfect Blue",
+    "types": [
+      "Psychedelic item"
+    ],
+    "statBoosts": {
+      "Psychedelic Damage": 22
+    },
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "High psychedelic and surrealist damage."
+  },
+  "10625": {
+    "tmdb_id": 10625,
+    "title": "Mean Girls",
+    "types": [
+      "Shield item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [
+      "Pretentious Attack"
+    ],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": true,
+    "note": "Defends arthouse or heavy builds against the Pretentious Attack."
+  },
+  "11592": {
+    "tmdb_id": 11592,
+    "title": "Serial Mom",
+    "types": [
+      "Shield item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [
+      "Pretentious Attack"
+    ],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": true,
+    "note": "Defends arthouse or heavy builds against the Pretentious Attack."
+  },
+  "14698": {
+    "tmdb_id": 14698,
+    "title": "Suddenly, Last Summer",
+    "types": [
+      "Rare Drop"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": true,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "14886": {
+    "tmdb_id": 14886,
+    "title": "The Last Detail",
+    "types": [
+      "Rare Drop"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": true,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "17529": {
+    "tmdb_id": 17529,
+    "title": "True Grit",
+    "types": [],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": true,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "25623": {
+    "tmdb_id": 25623,
+    "title": "House",
+    "types": [
+      "Psychedelic item"
+    ],
+    "statBoosts": {
+      "Psychedelic Damage": 22
+    },
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "High psychedelic and surrealist damage."
+  },
+  "28422": {
+    "tmdb_id": 28422,
+    "title": "Love Exposure",
+    "types": [
+      "Arthouse item"
+    ],
+    "statBoosts": {
+      "Attention Span": 25
+    },
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "Attention Span booster (4-hour runtime)."
+  },
+  "34584": {
+    "tmdb_id": 34584,
+    "title": "The NeverEnding Story",
+    "types": [
+      "Psychedelic item"
+    ],
+    "statBoosts": {
+      "Psychedelic Damage": 22
+    },
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "High psychedelic and surrealist damage."
+  },
+  "36685": {
+    "tmdb_id": 36685,
+    "title": "The Rocky Horror Picture Show",
+    "types": [
+      "Gothic item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "37247": {
+    "tmdb_id": 37247,
+    "title": "The Graduate",
+    "types": [
+      "Classic item"
+    ],
+    "statBoosts": {
+      "Film History": 12
+    },
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "Film History booster from New Hollywood."
+  },
+  "41662": {
+    "tmdb_id": 41662,
+    "title": "3 Women",
+    "types": [
+      "Psychedelic item"
+    ],
+    "statBoosts": {
+      "Psychedelic Damage": 22
+    },
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "High psychedelic and surrealist damage."
+  },
+  "42006": {
+    "tmdb_id": 42006,
+    "title": "Red Sorghum",
+    "types": [
+      "Rare Drop"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": true,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "62204": {
+    "tmdb_id": 62204,
+    "title": "Quest for Fire",
+    "types": [
+      "Rare Drop"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": true,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "64690": {
+    "tmdb_id": 64690,
+    "title": "Drive",
+    "types": [
+      "Edgelord item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "Edgelord add-on item."
+  },
+  "71859": {
+    "tmdb_id": 71859,
+    "title": "We Need to Talk About Kevin",
+    "types": [
+      "Edgelord item",
+      "Rare Drop"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": true,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "Rare Edgelord add-on."
+  },
+  "72976": {
+    "tmdb_id": 72976,
+    "title": "Lincoln",
+    "types": [
+      "History item",
+      "Dad item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "History Buff item, open to accuracy complaints."
+  },
+  "106646": {
+    "tmdb_id": 106646,
+    "title": "The Wolf of Wall Street",
+    "types": [
+      "Film Bro item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "242224": {
+    "tmdb_id": 242224,
+    "title": "The Babadook",
+    "types": [
+      "Edgelord item",
+      "Horror item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "Edgelord starter item."
+  },
+  "244267": {
+    "tmdb_id": 244267,
+    "title": "I Origins",
+    "types": [
+      "Edgelord item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "Versatility filler for Edgelord builds."
+  },
+  "324857": {
+    "tmdb_id": 324857,
+    "title": "Spider-Man: Into the Spider-Verse",
+    "types": [
+      "Animation item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "Legendary modern animation."
+  },
+  "335984": {
+    "tmdb_id": 335984,
+    "title": "Blade Runner 2049",
+    "types": [
+      "Film Bro item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "397837": {
+    "tmdb_id": 397837,
+    "title": "Before I Fall",
+    "types": [
+      "Comfort item",
+      "Rare Drop"
+    ],
+    "statBoosts": {
+      "Happiness": 14
+    },
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": true,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "400617": {
+    "tmdb_id": 400617,
+    "title": "Phantom Thread",
+    "types": [
+      "Film School item",
+      "Arthouse item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "Film School staple."
+  },
+  "466272": {
+    "tmdb_id": 466272,
+    "title": "Once Upon a Time in... Hollywood",
+    "types": [
+      "Hangout item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": ""
+  },
+  "569094": {
+    "tmdb_id": 569094,
+    "title": "Spider-Man: Across the Spider-Verse",
+    "types": [
+      "Animation item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": "Legendary modern animation."
+  },
+  "1317288": {
+    "tmdb_id": 1317288,
+    "title": "Marty Supreme",
+    "types": [
+      "Film Bro item"
+    ],
+    "statBoosts": {},
+    "shieldsAgainst": [],
+    "universal": false,
+    "rareDrop": false,
+    "wildCard": false,
+    "quoteSpam": false,
+    "note": ""
+  }
+}
