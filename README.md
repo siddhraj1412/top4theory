@@ -26,7 +26,8 @@ Top 4 Theory is built for fun and is approximate. **Level** and **Tier** are ind
 - **Two-Layer Cache**: Framework-free in-memory LRU (`services/cache.js`) plus pluggable L2 adapter (`services/fileCacheAdapter.js` for `/tmp` file fallback or optional PostgreSQL via `config/schema.sql`). Movie details TTL 7 days, analysis TTL 24h, in-flight request deduplication.
 - **Static Canon Data**: Auteur tiers, starter-pack titles, studio/keyword lists, fitted model weights, and the Respec Lab pool ship in `data/canon.json`, `data/model.json`, and `data/respec_pool.json`.
 - **Shareable `/r/:id1-:id2-:id3-:id4` & OG Cards**: Canonical sorted TMDB IDs with server-rendered OG/Twitter tags, cached `1200x630` PNG previews (`/r/:ids/og.png` via `sharp`), and client-side `1080x1350` / `1080x1920` PNG downloads using TMDB poster image URLs directly.
-- **Low Pages Function usage**: Search waits for a short typing pause and caches recent queries and analyses in the browser session. Repeat analyses of the same four films avoid another Function call in that session. Tracking is client-only because the current tracking endpoint does not persist events. Search and first-time analysis still use Pages Functions to protect the TMDB key.
+- **Low Pages Function usage**: Search waits for a short typing pause and caches recent queries and analyses in the browser session. Repeat analyses of the same four films avoid another Function call in that session. Search and first-time analysis still use Pages Functions to protect the TMDB key; Google Analytics events are sent directly from the browser.
+- **Google Analytics 4**: The site uses measurement ID `G-R5MDJJEHGF`. It records page views plus search, movie selection, successful build generation, share method, and ViewNote link placement events. No Cloudflare environment variable is needed for GA4.
 
 ### Cloudflare Pages Setup
 

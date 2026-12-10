@@ -46,9 +46,8 @@ function loadPicksFromStorage() {
     // Empty start: pickers always start empty unless opened from /r/:ids
 }
 
-function trackViewNote(placement) {
-    // Analytics is intentionally client-only here: the Pages endpoint has no
-    // backing store, so a request would invoke a Worker without recording data.
+function trackEvent(eventName, params = {}) {
+    if (typeof window.gtag === 'function') window.gtag('event', eventName, params);
 }
 
 function cacheRecent(map, key, value, limit) {
@@ -154,6 +153,7 @@ function selectMovieFromSearch(movie) {
         }
     }
 
+    trackEvent('select_movie', { slot: activeSlot });
     applyMovieToSlot(activeSlot, movie, true);
     closeSearch();
     updateCounter();
@@ -253,6 +253,12 @@ async function analyzeTop4() {
         const [data] = await Promise.all([fetchPromise, minWaitPromise]);
 
         displayResults(data);
+        trackEvent('generate_build', {
+            build_name: data.analysis?.build?.displayName || data.analysis?.build?.name || 'unknown',
+            level: data.analysis?.level,
+            tier: data.analysis?.tier,
+            movie_count: movies.length
+        });
     } catch (error) {
         showError(error.message);
     } finally {
@@ -637,7 +643,7 @@ function loadProxyImage(posterPath) {
 
 async function downloadShareCard(width, height) {
     if (!currentResult) return;
-    trackViewNote('share_card');
+    trackEvent('share', { method: height > 1350 ? 'story' : 'card' });
 
     const { analysis, movies, orderedKey } = currentResult;
     const canvas = document.createElement('canvas');
@@ -859,11 +865,25 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
 
                 if (!Array.isArray(movies) || movies.length === 0) {
+                    trackEvent('search', { search_term: query, results_count: 0 });
                     resultsContainer.innerHTML = '<div class="no-results">No movies found. Try a different title.</div>';
                     searchItems = [];
                     highlightedIndex = -1;
                     return;
                 }
+
+                // Normalize older cached Cloudflare responses that returned
+                // TMDB's raw release_date/poster_path fields instead of the picker fields.
+                movies = movies.map(movie => ({
+                    ...movie,
+                    year: movie.year || movie.release_date?.slice(0, 4) || null,
+                    poster: movie.poster || (movie.poster_path
+                        ? `https://image.tmdb.org/t/p/w342${movie.poster_path}`
+                        : null)
+                }));
+                cacheRecent(searchResponseCache, cacheKey, movies, SEARCH_CACHE_LIMIT);
+                writeClientCache('search', cacheKey, movies);
+                trackEvent('search', { search_term: query, results_count: movies.length });
 
                 searchItems = movies.slice(0, 8);
                 highlightedIndex = 0;
@@ -918,6 +938,7 @@ document.addEventListener('DOMContentLoaded', () => {
             : window.location.href;
         try {
             await navigator.clipboard.writeText(shareUrl);
+            trackEvent('share', { method: 'copy_link' });
             const btn = document.getElementById('copyLinkBtn');
             btn.textContent = 'Copied!';
             setTimeout(() => { btn.textContent = 'Copy Link'; }, 1800);
@@ -937,6 +958,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 text: `${(currentResult.analysis.build.displayName || currentResult.analysis.build.name)}: ${currentResult.analysis.build.description}`,
                 url: shareUrl
             });
+            trackEvent('share', { method: 'native_share' });
         } catch {
             // Cancelled
         }
@@ -957,6 +979,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }, { passive: true });
 
     document.querySelectorAll('[data-vn-placement]').forEach(el => {
-        el.addEventListener('click', () => trackViewNote(el.dataset.vnPlacement));
+        el.addEventListener('click', () => trackEvent('viewnote_click', { placement: el.dataset.vnPlacement }));
     });
 });

@@ -1,6 +1,7 @@
 const { detailsPath, asMovie, includeSourceTitle } = require('../../core/sourceTitle');
 // Cloudflare Pages TMDB client using global fetch + AbortController + KV cache
 const TMDB_BASE = 'https://api.themoviedb.org/3';
+const TMDB_IMAGE_BASE = 'https://image.tmdb.org/t/p/w342';
 const TIMEOUT_MS = 4000;
 
 async function fetchWithTimeoutRetry(url, attempt = 0, authHeaders = {}) {
@@ -67,16 +68,22 @@ async function searchMovies(query, env) {
   const key = `tmdb:search:${norm}`;
   if (env.CACHE) {
     const cached = await env.CACHE.get(key, 'json');
-    if (cached) return includeSourceTitle(query, cached);
+    if (cached) return toPickerResults(query, cached);
   }
   const request = buildTmdbRequest('/search/movie', env);
   const url = new URL(request.url);
-  url.searchParams.set('query', query);
+  const dated = query.match(/^(.+?)\s+\(?((?:19|20)\d{2})\)?$/);
+  url.searchParams.set('query', dated ? dated[1] : query);
+  if (dated) url.searchParams.set('primary_release_year', dated[2]);
   url.searchParams.set('include_adult', 'false');
+  url.searchParams.set('language', 'en-US');
+  url.searchParams.set('page', '1');
   const data = await fetchWithTimeoutRetry(url.toString(), 0, request.authHeaders);
   const results = (data.results || []).slice(0, 12).map(m => ({
     id: m.id,
     title: m.title,
+    year: m.release_date ? m.release_date.slice(0, 4) : null,
+    poster: m.poster_path ? `${TMDB_IMAGE_BASE}${m.poster_path}` : null,
     release_date: m.release_date || '',
     poster_path: m.poster_path || null,
     vote_average: m.vote_average || 0
@@ -84,7 +91,16 @@ async function searchMovies(query, env) {
   if (env.CACHE) {
     await env.CACHE.put(key, JSON.stringify(results), { expirationTtl: 3600 });
   }
-  return includeSourceTitle(query, results);
+  return toPickerResults(query, results);
+}
+
+function toPickerResults(query, results) {
+  return includeSourceTitle(query, results).map(movie => ({
+    id: movie.id,
+    title: movie.title,
+    year: movie.year || movie.release_date?.slice(0, 4) || null,
+    poster: movie.poster || (movie.poster_path ? `${TMDB_IMAGE_BASE}${movie.poster_path}` : null)
+  }));
 }
 
 module.exports = {
